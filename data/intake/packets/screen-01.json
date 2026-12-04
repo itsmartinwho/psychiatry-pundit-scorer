@@ -1,0 +1,2068 @@
+{
+ "packet": "screen-01.json",
+ "note": "decision-model gate below 0.1: the screener decides admission only",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "owen-2522",
+   "forecaster": "owen",
+   "statement_date": "2026-03-28",
+   "quote": "this is the week the trajectory became hard to argue with.",
+   "context": "Psilocybin is on a trajectory from 'promising treatment' to actual treatment.",
+   "post_title": "Compass Pathways' second Phase 3 trial for psilocybin in treatment-resistant depression hit its primary endpoint this week.",
+   "source_url": "https://www.linkedin.com/posts/owen-muir-md-dfaacap-53345b7_psilocybin-treatmentresistantdepression-activity-7443648938521559040-mrIv",
+   "area_guess": "regulatory",
+   "horizon_text": "none",
+   "confidence_phrase": "hard to argue with",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; BORDERLINE: trajectory claim, no explicit event."
+  },
+  {
+   "id": "owen-2536",
+   "forecaster": "owen",
+   "statement_date": "2026-09-19",
+   "quote": "District Attorney Timothy Cruz is expected to address whether there will be a retrial",
+   "context": "Owen reports that at a September 29 status hearing the DA is expected to address a retrial in the Lindsay Clancy case.",
+   "post_title": "“I Thought We Had a Deal”: Part IV of the Lindsay Clancy Series",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/i-thought-we-had-a-deal-part-4-of",
+   "area_guess": "other",
+   "horizon_text": "On September 29",
+   "confidence_phrase": "is expected to",
+   "entities": [
+    "Timothy Cruz",
+    "Lindsay Clancy"
+   ],
+   "finder_note": "Scheduled-event expectation; whether a retrial happens is not predicted."
+  },
+  {
+   "id": "owen-2542",
+   "forecaster": "owen",
+   "statement_date": "2026-09-25",
+   "quote": "That sounds like it could save Medicare a bunch of money.",
+   "context": "Owen reacts to Firefly's claim that one 20-minute EEG can differentiate dementia, MCI and depression with 80% accuracy.",
+   "post_title": "Can We Measure ADHD...and Do Something About It?",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/can-we-measure-adhdand-do-something",
+   "area_guess": "payer_policy",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "Medicare",
+    "Firefly Neuroscience"
+   ],
+   "finder_note": "Hedged."
+  },
+  {
+   "id": "owen-2543",
+   "forecaster": "owen",
+   "statement_date": "2026-09-25",
+   "quote": "we’re really excited to take that data from Firefly and integrate it with all the data we’re getting from health information exchanges",
+   "context": "Owen says Radial plans to integrate Firefly EEG data with HIE, patient-report and clinician-assessment data to improve patient outcomes.",
+   "post_title": "Can We Measure ADHD...and Do Something About It?",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/can-we-measure-adhdand-do-something",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "we’re really excited to",
+   "entities": [
+    "Radial",
+    "Firefly Neuroscience"
+   ],
+   "finder_note": "Own organization (Radial); statement of intent rather than a dated call."
+  },
+  {
+   "id": "owen-2549",
+   "forecaster": "owen",
+   "statement_date": "2026-10-02",
+   "quote": "RAMHT is bringing the live “The Frontier Psychiatrists” brain medicine focused conversation to New York City November 12th!",
+   "context": "Author announces that his own event organization RAMHT will hold a live event in New York City on November 12.",
+   "post_title": "More Live-Action Newsletter Events: RAMHT Returns to NYC November 12th.",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/more-live-action-newsletter-events",
+   "area_guess": "company_market",
+   "horizon_text": "November 12th",
+   "confidence_phrase": "none",
+   "entities": [
+    "RAMHT",
+    "The Frontier Psychiatrists",
+    "New York City"
+   ],
+   "finder_note": "Scheduled event announcement about an own organization."
+  },
+  {
+   "id": "owen-2550",
+   "forecaster": "owen",
+   "statement_date": "2026-10-02",
+   "quote": "Stay tuned. We’ll be updating our agenda very soon.",
+   "context": "Author says the agenda for the RAMHT New York event will be updated soon.",
+   "post_title": "More Live-Action Newsletter Events: RAMHT Returns to NYC November 12th.",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/more-live-action-newsletter-events",
+   "area_guess": "other",
+   "horizon_text": "very soon",
+   "confidence_phrase": "We’ll",
+   "entities": [
+    "RAMHT"
+   ],
+   "finder_note": "Own-organization operational promise."
+  },
+  {
+   "id": "owen-2558",
+   "forecaster": "owen",
+   "statement_date": "2026-10-21",
+   "quote": "Coming in part III: the DARPA-funded one-day protocol, and why the Department of Defense wanted the robot.",
+   "context": "Author says the next installment of the Zeta Surgical interview will cover a DARPA-funded one-day TMS protocol and the Department of Defense's interest in the robot.",
+   "post_title": "Ten Thousand Points at Twenty Times a Second",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/ten-thousand-points-at-twenty-times",
+   "area_guess": "other",
+   "horizon_text": "Coming in part III",
+   "confidence_phrase": "none",
+   "entities": [
+    "Zeta Surgical",
+    "DARPA",
+    "Department of Defense"
+   ],
+   "finder_note": "Newsletter content promise."
+  },
+  {
+   "id": "owen-2560",
+   "forecaster": "owen",
+   "statement_date": "2026-10-22",
+   "quote": "If there’s a 10% chance of error in any one treatment, then across 20 treatments it will almost certainly happen to someone that day.",
+   "context": "Owen explains why a robot beats human technicians in a one-day TMS protocol with 30-minute intervals: a per-treatment error rate compounds across many treatments.",
+   "post_title": "Give Me a Robot and One Day",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/give-me-a-robot-and-one-day",
+   "area_guess": "practice_adoption",
+   "horizon_text": "that day",
+   "confidence_phrase": "almost certainly",
+   "entities": [
+    "Zeta Surgical",
+    "TMS"
+   ],
+   "finder_note": "Hypothetical probability argument; borderline truism."
+  },
+  {
+   "id": "owen-2561",
+   "forecaster": "owen",
+   "statement_date": "2026-10-22",
+   "quote": "A robot may cost more than a human up front, but the chance it gets screwed up drops dramatically",
+   "context": "Owen argues robotic TMS coil placement reduces error versus human technicians at scale, including on ships or bases.",
+   "post_title": "Give Me a Robot and One Day",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/give-me-a-robot-and-one-day",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "drops dramatically",
+   "entities": [
+    "Zeta Surgical",
+    "USS Lincoln"
+   ],
+   "finder_note": "General claim about robotic TMS delivery."
+  },
+  {
+   "id": "owen-2563",
+   "forecaster": "owen",
+   "statement_date": "2026-10-22",
+   "quote": "On November 12, we get the opportunity to hang out, dear readers, if you’re anywhere near New York City.",
+   "context": "Programming note announcing the next RAMHT event in New York City, an author-affiliated organization.",
+   "post_title": "Give Me a Robot and One Day",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/give-me-a-robot-and-one-day",
+   "area_guess": "company_market",
+   "horizon_text": "On November 12",
+   "confidence_phrase": "none",
+   "entities": [
+    "RAMHT"
+   ],
+   "finder_note": "Scheduled-event announcement for the author's own organization (CONTROL)."
+  },
+  {
+   "id": "owen-2568",
+   "forecaster": "owen",
+   "statement_date": "2026-10-27",
+   "quote": "If everyone here were, on average, a bit more mentally well, that can’t be bad for the rest of the world.",
+   "context": "Owen, on US influence, says a more mentally well US population would not be bad for the rest of the world.",
+   "post_title": "Horizons Dispatch: The Plasticity of Psychiatry III",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/horizons-dispatch-the-plasticity",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "can’t be bad",
+   "entities": [
+    "United States"
+   ],
+   "finder_note": "Weak hypothetical conditional; borderline."
+  },
+  {
+   "id": "owen-2569",
+   "forecaster": "owen",
+   "statement_date": "2026-10-27",
+   "quote": "Our next live action newsletter event is coming up, Nov. 12, in NYC!",
+   "context": "Closing announcement of the RAMHT/newsletter event in New York City with a full agenda, an author-affiliated organization.",
+   "post_title": "Horizons Dispatch: The Plasticity of Psychiatry III",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/horizons-dispatch-the-plasticity",
+   "area_guess": "company_market",
+   "horizon_text": "Nov. 12",
+   "confidence_phrase": "none",
+   "entities": [
+    "RAMHT",
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Scheduled-event announcement for the author's own organization (CONTROL)."
+  },
+  {
+   "id": "angermayer-0198",
+   "forecaster": "angermayer",
+   "statement_date": "2019-09-09",
+   "quote": "Together, we will bring long-overdue change and relief to patients in need.",
+   "context": "Pledges that the psychedelic research movement he is part of will bring change and relief to patients.",
+   "post_title": "The biggest revolution in mental health right now is, almost unbelievably, PSYCHEDELICS e.g. “magic mushrooms”. Hugely misunderstood so far. Powerful potential treatments against depression, anxiety, ",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_the-psychedelics-evangelist-a-german-financier-activity-6576829564218028032-Il5_",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "we will",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Borderline: pledge/intent rather than a checkable forecast."
+  },
+  {
+   "id": "angermayer-0199",
+   "forecaster": "angermayer",
+   "statement_date": "2020-04-30",
+   "quote": "Psychedelics will change the world",
+   "context": "Headline claim that psychedelics will change the world, in a post about psilocybin changing how mental health disorders are treated.",
+   "post_title": "Psychedelics will change the world",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_mental-health-care-company-compass-pathways-activity-6661763580167233536-_0u0",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Borderline: headline slogan with no observable event."
+  },
+  {
+   "id": "angermayer-0200",
+   "forecaster": "angermayer",
+   "statement_date": "2020-04-30",
+   "quote": "is the clearest proof yet that psychedelics are becoming mainstream",
+   "context": "Reads the USD 80m Compass round as proof that psychedelics are on the way to becoming mainstream.",
+   "post_title": "Psychedelics will change the world",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_mental-health-care-company-compass-pathways-activity-6661763580167233536-_0u0",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "the clearest proof yet",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Borderline: trend claim in present progressive."
+  },
+  {
+   "id": "angermayer-0201",
+   "forecaster": "angermayer",
+   "statement_date": "2020-11-23",
+   "quote": "It may take us some years, but we will succeed.",
+   "context": "atai and its team will succeed in ending the mental health crisis, though it may take some years.",
+   "post_title": "The latest #fundraising round for my #biotech platform ATAI Life Sciences AG just hit the news.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_peter-thiel-backs-berlin-start-up-making-activity-6736678283183702016-BQul",
+   "area_guess": "practice_adoption",
+   "horizon_text": "some years",
+   "confidence_phrase": "we will succeed",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Refers to the preceding sentence about putting an end to the mental health crisis."
+  },
+  {
+   "id": "angermayer-0204",
+   "forecaster": "angermayer",
+   "statement_date": "2021-03-09",
+   "quote": "The mental health market is (unfortunately) enormous and there will never be a one-size-fits-all solution.",
+   "context": "There will never be a single treatment that fits all mental health patients.",
+   "post_title": "An open letter to Tim Ferriss about the value of patents in the psychedelic world",
+   "source_url": "https://www.linkedin.com/pulse/open-letter-tim-ferriss-value-patents-psychedelic-angermayer",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "will never",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event"
+  },
+  {
+   "id": "angermayer-0207",
+   "forecaster": "angermayer",
+   "statement_date": "2021-03-09",
+   "quote": "In no way do I believe the for-profit medical model will negatively impact the lives of indigenous shamans.",
+   "context": "The for-profit medical model for psychedelics will not harm indigenous shamans.",
+   "post_title": "An open letter to Tim Ferriss about the value of patents in the psychedelic world",
+   "source_url": "https://www.linkedin.com/pulse/open-letter-tim-ferriss-value-patents-psychedelic-angermayer",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "In no way do I believe",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Negative call."
+  },
+  {
+   "id": "angermayer-0210",
+   "forecaster": "angermayer",
+   "statement_date": "2021-06-18",
+   "quote": "We have the potential to end the mental health crisis once and for all + to build a successful company by doing so.",
+   "context": "atai has the potential to end the mental health crisis and become a successful company.",
+   "post_title": "Today marks a massive milestone – not only for me personally, but especially for patients suffering from #mentalhealth issues: ATAI Life Sciences AG, the mental health biotech company I have founded t",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_mentalhealth-psychedelics-activity-6811671106601275392-4VlZ",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "We have the potential",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Borderline: potential claim on IPO day."
+  },
+  {
+   "id": "angermayer-0212",
+   "forecaster": "angermayer",
+   "statement_date": "2021-10-10",
+   "quote": "We cannot risk waiting until the inevitable happens and mental health issues multiple exponentially",
+   "context": "Mental health problems will inevitably multiply as technological change stresses people.",
+   "post_title": "Why the number of people needing mental health support is all 100% of the world’s population",
+   "source_url": "https://www.linkedin.com/pulse/why-number-people-needing-mental-health-support-all-100-angermayer",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "the inevitable",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Prevalence call; original wording \"multiple\" is his."
+  },
+  {
+   "id": "angermayer-0219",
+   "forecaster": "angermayer",
+   "statement_date": "2021-12-15",
+   "quote": "I truly believe this company has an incredible future and is well-positioned to make a huge, positive, and meaningful difference to one of humanity’s major challenges",
+   "context": "atai has an incredible future and will make a meaningful difference to the mental health crisis.",
+   "post_title": "Putting my money where my mouth is with atai Life Sciences",
+   "source_url": "https://www.linkedin.com/pulse/putting-my-money-where-mouth-atai-life-sciences-christian-angermayer",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I truly believe",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Promotional; no observable event."
+  },
+  {
+   "id": "angermayer-0229",
+   "forecaster": "angermayer",
+   "statement_date": "2022-11-28",
+   "quote": "I believe that our mind is as complex as it is beautiful and that there will never be a “one size fits all” solution",
+   "context": "There will never be a single mental health treatment that fits everyone.",
+   "post_title": "Thank you to The Sunday Times and Ben Spencer for one of the year’s most comprehensive and in-depth pieces of coverage about the healing potential of #psychedelics.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_are-psychedelic-drugs-the-answer-to-the-mental-activity-7002975376457015298-3d6U",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will never",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event"
+  },
+  {
+   "id": "angermayer-0230",
+   "forecaster": "angermayer",
+   "statement_date": "2023-03-29",
+   "quote": "I truly believe this company has an incredible future and is well-positioned to make a positive and meaningful difference to one of humanity’s major challenges",
+   "context": "atai has an incredible future and will make a meaningful difference to the mental health crisis.",
+   "post_title": "14 reasons why I am increasing my stake in atai Life Sciences",
+   "source_url": "https://www.linkedin.com/pulse/14-reasons-why-i-am-increasing-my-stake-atai-life-angermayer",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I truly believe",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Promotional; restates the December 2021 wording."
+  },
+  {
+   "id": "angermayer-0271",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "extending our runway into the second half of 2027 and enabling full-speed preparations for the Phase 3 trials of BPL-003",
+   "context": "atai's cash now lasts into the second half of 2027 and funds preparation of BPL-003 Phase 3 trials.",
+   "post_title": "Today is another great day for ATAI Life Sciences AG.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-and-beckley-psytech-announce-activity-7345759576874516480-Pwzg",
+   "area_guess": "company_market",
+   "horizon_text": "into the second half of 2027",
+   "confidence_phrase": "none",
+   "entities": [],
+   "finder_note": "source confidence medium; dated_event; Company runway guidance stated in first person plural."
+  },
+  {
+   "id": "angermayer-0284",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-18",
+   "quote": "Mental health is not a single disease category, and different root causes will require different therapeutic approaches.",
+   "context": "Different mental health conditions will need different treatments.",
+   "post_title": "Almost 10 years ago, I made the decision to bring psychedelics back into modern medicine. At the time, nearly every friend and business partner I spoke to responded with some version of: “You can’t do",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_psychedelic-medicines-a-time-for-stockpickers-activity-7429894264790110208-qoJ0",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event"
+  },
+  {
+   "id": "angermayer-0287",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-24",
+   "quote": "may soon find broader applications as targeted neuroplasticity enhancers",
+   "context": "Psychedelics may soon be used beyond mental health as neuroplasticity enhancers.",
+   "post_title": "What an extraordinary young woman. She intuitively grasps something that neuroscience increasingly supports: our patterns of thought meaningfully shape our lived reality.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_psychedelics-activity-7432007518656110593-y2kI",
+   "area_guess": "practice_adoption",
+   "horizon_text": "soon",
+   "confidence_phrase": "I believe ... may",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Hedged."
+  },
+  {
+   "id": "angermayer-0292",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-27",
+   "quote": "which, in my view, represent the future of mental healthcare",
+   "context": "Psychedelic therapies are the future of mental healthcare.",
+   "post_title": "With Deutsche Bank, a major global bulge bracket bank has initiated coverage of a psychedelic company - for the first time - and I’m proud to see that company is AtaiBeckley.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_deutsche-bank-initiates-atai-life-sciences-activity-7443278986727587840-mBtu",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "in my view",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event; Promotional; no observable event."
+  },
+  {
+   "id": "angermayer-0294",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-21",
+   "quote": "What matters most at this stage are not the specific details - implementation will ultimately depend on the FDA - but the broader signal.",
+   "context": "Implementation of the April 2026 executive order on psychedelics will depend on the FDA.",
+   "post_title": "On Saturday, the White House issued an executive order to accelerate access to medical psychedelics.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_white-house-issues-executive-order-to-accelerate-activity-7452317535342911491-ZUDh",
+   "area_guess": "regulatory",
+   "horizon_text": "none",
+   "confidence_phrase": "will ultimately",
+   "entities": [],
+   "finder_note": "source confidence high; undated_event"
+  },
+  {
+   "id": "angermayer-0298",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "We are entering a golden age of human enhancement, where individuals will seek to greatly improve their functional capabilities - at physical, cognitive, and emotional levels.",
+   "context": "Opening thesis: a coming era of human enhancement driven by demand for physical, cognitive and emotional improvement.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "golden age / none",
+   "confidence_phrase": "will",
+   "entities": [
+    "human enhancement"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0299",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "I believe that the effects of the trans movement are only just beginning to permeate society and impact different parts of it in unexpected ways.",
+   "context": "Claims the trans movement's societal effects are only starting.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe",
+   "entities": [
+    "trans movement"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0300",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "my prediction is that, once again, every person will ultimately experience greater personal freedom as a result of the trans movement",
+   "context": "Explicit prediction that everyone gains personal freedom from the trans movement.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "other",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "my prediction is",
+   "entities": [
+    "trans movement"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0301",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "I expect that the larger societal freedoms derived from those advancing the trans movement will ultimately extend to the ability to shape and enhance one's own body and mind according to individual desires and aspirations.",
+   "context": "Expects societal freedom to extend to bodily and mental enhancement.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "trans movement"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0302",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "I believe it will redefine the very essence of the pharmaceutical industry – from its core.",
+   "context": "Semaglutide's success, with shifting norms, will redefine the pharma industry.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe it will",
+   "entities": [
+    "semaglutide",
+    "pharmaceutical industry"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0303",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "medicine will increasingly serve as a tool for individuals (in consultation with their respective medical practitioners - see more below on this point) to modify, reshape, and enhance themselves",
+   "context": "Medicine shifts from treating sickness to enhancement.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "increasingly",
+   "confidence_phrase": "will",
+   "entities": [
+    "medicine"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0304",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "I anticipate that this transformation is going to hit us in different and distinct ‘waves’.",
+   "context": "Introduces the enhancement waves (sexual, muscle, cognitive, happiness, transhumanism).",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "I anticipate",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0306",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "Therapies designed to combat conditions such as sarcopenia (age-related muscle loss) or muscular dystrophy may one day serve a broader population seeking general health improvements.",
+   "context": "Muscle therapies for disease may be used by the general population; author's longevity companies work on this.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "one day",
+   "confidence_phrase": "may",
+   "entities": [
+    "Rejuveron Life Sciences",
+    "Cambrian Biopharma"
+   ],
+   "finder_note": "Author-affiliated companies in the context."
+  },
+  {
+   "id": "angermayer-0308",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "Older generations will be empowered to preserve their cognitive faculties for longer durations",
+   "context": "Enhancers will help older people preserve cognition.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Parkinson's",
+    "Alzheimer's"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0309",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "In the not-so-distant future, I envision capabilities like super hearing, telekinesis, and telepathy becoming attainable through BCI advancements.",
+   "context": "BCI enabling superhuman abilities; Blackrock Neurotech is an Apeiron portfolio company.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "other",
+   "horizon_text": "not-so-distant future",
+   "confidence_phrase": "I envision",
+   "entities": [
+    "Blackrock Neurotech",
+    "BCI"
+   ],
+   "finder_note": "Own portfolio."
+  },
+  {
+   "id": "angermayer-0310",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-23",
+   "quote": "We pledge to share a significant portion of our revenues with our athletes",
+   "context": "Enhanced Games (co-founded by author) commits to revenue sharing with athletes.",
+   "post_title": "The future is enhanced",
+   "source_url": "https://christianangermayer.substack.com/p/the-future-is-enhanced",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "We pledge",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Commitment; own organization."
+  },
+  {
+   "id": "angermayer-0312",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-27",
+   "quote": "I believe that this company has an incredibly bright future",
+   "context": "atai's future prospects.",
+   "post_title": "atai Life Sciences",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe",
+   "entities": [
+    "atai"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0316",
+   "forecaster": "angermayer",
+   "statement_date": "2024-02-27",
+   "quote": "Ibogaine has the potential to be ‘disease modifying’ in substance-use-disorders",
+   "context": "Ibogaine potential in SUD.",
+   "post_title": "atai Life Sciences",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences",
+   "area_guess": "clinical_trial",
+   "horizon_text": "none",
+   "confidence_phrase": "has the potential",
+   "entities": [
+    "ibogaine"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0318",
+   "forecaster": "angermayer",
+   "statement_date": "2024-03-30",
+   "quote": "Robots, AI, and other technological innovations will make the vast majority of jobs redundant.",
+   "context": "AI and robots make most jobs redundant.",
+   "post_title": "Your mental health immune system ",
+   "source_url": "https://christianangermayer.substack.com/p/your-mental-health-immune-system",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "AI",
+    "robots"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0320",
+   "forecaster": "angermayer",
+   "statement_date": "2024-03-30",
+   "quote": "I also believe we will be able to push life expectancy well beyond 100 years – combined with extending health spans too.",
+   "context": "Life expectancy beyond 100; author co-founded Cambrian Biopharma and Rejuveron.",
+   "post_title": "Your mental health immune system ",
+   "source_url": "https://christianangermayer.substack.com/p/your-mental-health-immune-system",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I also believe we will",
+   "entities": [
+    "Cambrian Biopharma",
+    "Rejuveron Life Sciences"
+   ],
+   "finder_note": "Affiliated companies."
+  },
+  {
+   "id": "angermayer-0321",
+   "forecaster": "angermayer",
+   "statement_date": "2024-03-30",
+   "quote": "I also intend to fund much more research in the resilience space in the future",
+   "context": "Intention to fund resilience research.",
+   "post_title": "Your mental health immune system ",
+   "source_url": "https://christianangermayer.substack.com/p/your-mental-health-immune-system",
+   "area_guess": "other",
+   "horizon_text": "in the future",
+   "confidence_phrase": "I also intend",
+   "entities": [
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Intention, own organization."
+  },
+  {
+   "id": "angermayer-0324",
+   "forecaster": "angermayer",
+   "statement_date": "2024-06-05",
+   "quote": "I believe those risks are manageable when they are properly researched, understood, and characterized.",
+   "context": "MDMA risks manageable.",
+   "post_title": "Activists are not necessarily drug developers",
+   "source_url": "https://christianangermayer.substack.com/p/activists-are-not-necessarily-drug",
+   "area_guess": "clinical_trial",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe",
+   "entities": [
+    "MDMA"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0327",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "storing value is paramount in the coming decades of high inflation and more rate sensitive markets",
+   "context": "Expects decades of high inflation and rate-sensitive markets.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "coming decades",
+   "confidence_phrase": "none",
+   "entities": [
+    "inflation"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0328",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "These characteristics position Bitcoin, in my opinion, to become the best long-term store of value over time",
+   "context": "Bitcoin becomes best long-term store of value.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "over time",
+   "confidence_phrase": "in my opinion ... to become",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0329",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "I believe Bitcoin will exhibit price stability and an increase in purchasing power parity more akin to gold.",
+   "context": "Bitcoin price stability and purchasing power rise.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "as institutional adoption increases",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "Bitcoin",
+    "gold"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0330",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "why I believe Bitcoin’s long-term price trajectory will continue to rise",
+   "context": "Bitcoin long-term price rise.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "long-term",
+   "confidence_phrase": "I believe ... will continue",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0331",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "it stands to reason that demand will only increase, driving price appreciation relative to USD",
+   "context": "Bitcoin demand and price appreciation as nations adopt.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "stands to reason ... will",
+   "entities": [
+    "Bitcoin",
+    "Strategic Bitcoin Reserve",
+    "USD"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0333",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "Bitcoin can, and likely will, have short term price fluctuations",
+   "context": "Short-term volatility.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "short term",
+   "confidence_phrase": "likely will",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0334",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "atai will invest an initial position of $5M in Bitcoin which is not anticipated to impact drug development timelines or current operational runway",
+   "context": "atai $5M Bitcoin position not impacting runway.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "not anticipated",
+   "entities": [
+    "atai",
+    "Bitcoin"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0335",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "Bitcoin is an innovative financial tool which I believe will help the company to fulfill its mission even better",
+   "context": "Bitcoin helps atai fulfil its mission.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe will",
+   "entities": [
+    "atai",
+    "Bitcoin"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0336",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "atai is and always will be a biotech company",
+   "context": "atai remains a biotech.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "company_market",
+   "horizon_text": "always",
+   "confidence_phrase": "always will be",
+   "entities": [
+    "atai"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0337",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-20",
+   "quote": "in my next one coming out in a few days I will focus more on the philosophical alignment between Bitcoin and psychedelics",
+   "context": "Next post in a few days.",
+   "post_title": "Why Bitcoin can be a valid part of a corporate treasury – especially in the biotech sector ",
+   "source_url": "https://christianangermayer.substack.com/p/why-bitcoin-can-be-a-valid-part-of",
+   "area_guess": "other",
+   "horizon_text": "in a few days",
+   "confidence_phrase": "I will",
+   "entities": [
+    "Bitcoin",
+    "psychedelics"
+   ],
+   "finder_note": "Own newsletter."
+  },
+  {
+   "id": "angermayer-0338",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-27",
+   "quote": "we believe we will one day leave behind the constraints of our human body entirely, and will be free to explore the endless possibilities in our minds",
+   "context": "BCI via Blackrock Neurotech will free people from the body.",
+   "post_title": "What psychedelics and Bitcoin have in common",
+   "source_url": "https://christianangermayer.substack.com/p/what-psychedelics-and-bitcoin-have",
+   "area_guess": "other",
+   "horizon_text": "one day",
+   "confidence_phrase": "we believe we will",
+   "entities": [
+    "Blackrock Neurotech",
+    "Tether",
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Own portfolio."
+  },
+  {
+   "id": "angermayer-0339",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-27",
+   "quote": "we ultimately aim to free humanity from the scourge of aging",
+   "context": "Longevity goal with Cambrian Bio and Centenara Labs.",
+   "post_title": "What psychedelics and Bitcoin have in common",
+   "source_url": "https://christianangermayer.substack.com/p/what-psychedelics-and-bitcoin-have",
+   "area_guess": "other",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "aim",
+   "entities": [
+    "Cambrian Bio",
+    "Centenara Labs",
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Aspiration; own portfolio."
+  },
+  {
+   "id": "angermayer-0342",
+   "forecaster": "angermayer",
+   "statement_date": "2025-03-27",
+   "quote": "Zaheer and I will be on stage again at Token 2049 in Dubai at the end of April.",
+   "context": "Scheduled appearance.",
+   "post_title": "What psychedelics and Bitcoin have in common",
+   "source_url": "https://christianangermayer.substack.com/p/what-psychedelics-and-bitcoin-have",
+   "area_guess": "other",
+   "horizon_text": "end of April",
+   "confidence_phrase": "will",
+   "entities": [
+    "Token 2049",
+    "Split Capital"
+   ],
+   "finder_note": "Scheduled event, not a market call."
+  },
+  {
+   "id": "angermayer-0343",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "Human labour as we know it will cease to exist",
+   "context": "Author's opening thesis on AI: human labour will disappear, which motivates Apeiron's new Natural Resources (Tech) division.",
+   "post_title": "Adding Natural Resources (Tech) to Apeiron’s investment universe - starting with Uranium",
+   "source_url": "https://christianangermayer.substack.com/p/adding-natural-resources-tech-to",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Apeiron Investment Group",
+    "AI"
+   ],
+   "finder_note": "Undated, sweeping claim; Apeiron is the author's own organization."
+  },
+  {
+   "id": "angermayer-0344",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "I deeply believe that AI & Robotics combined will eliminate the need for human labour.",
+   "context": "Restates the claim that AI plus robotics removes the need for human work; UBI recipients will spend on real-life goods and experiences.",
+   "post_title": "Adding Natural Resources (Tech) to Apeiron’s investment universe - starting with Uranium",
+   "source_url": "https://christianangermayer.substack.com/p/adding-natural-resources-tech-to",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I deeply believe ... will",
+   "entities": [
+    "AI",
+    "robotics",
+    "UBI"
+   ],
+   "finder_note": "Overlaps with previous statement."
+  },
+  {
+   "id": "angermayer-0345",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "I also believe AI will kick off an unimaginable economic boom",
+   "context": "AI will start a boom from data centers to a broad re-industrialization of the West, driving demand for natural resources.",
+   "post_title": "Adding Natural Resources (Tech) to Apeiron’s investment universe - starting with Uranium",
+   "source_url": "https://christianangermayer.substack.com/p/adding-natural-resources-tech-to",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I also believe ... will",
+   "entities": [
+    "AI",
+    "Northern Data",
+    "data centers"
+   ],
+   "finder_note": "Northern Data is an Apeiron investment."
+  },
+  {
+   "id": "angermayer-0346",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "which will imho prove to be not only much more resilient to AI than for example software and biotech, but to be actually massively boosted by it",
+   "context": "Hard-asset businesses (hospitality, sports, entertainment, natural resources) will be more resilient to AI than software and biotech and actually boosted by AI.",
+   "post_title": "Adding Natural Resources (Tech) to Apeiron’s investment universe - starting with Uranium",
+   "source_url": "https://christianangermayer.substack.com/p/adding-natural-resources-tech-to",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will imho prove",
+   "entities": [
+    "Apeiron Investment Group",
+    "AI",
+    "software",
+    "biotech"
+   ],
+   "finder_note": "Claims about Apeiron's own investment divisions."
+  },
+  {
+   "id": "angermayer-0350",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "Nuclear energy is already a cornerstone of our electric grid, and it’s poised to grow dramatically.",
+   "context": "Claim that nuclear power will expand substantially, with SMRs and life extensions; links to 3x expansion needed by mid-century.",
+   "post_title": "Adding Natural Resources (Tech) to Apeiron’s investment universe - starting with Uranium",
+   "source_url": "https://christianangermayer.substack.com/p/adding-natural-resources-tech-to",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "poised to",
+   "entities": [
+    "nuclear power",
+    "SMRs"
+   ],
+   "finder_note": "Related: OECD/WNA say 3X expansion is needed (needs, not predicts)."
+  },
+  {
+   "id": "angermayer-0356",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-02",
+   "quote": "which should enable it to ultimately protect the fruits of its labour",
+   "context": "atai's patent and IP portfolio should protect its future commercial returns.",
+   "post_title": "ATAI acquires Beckley — establishing the clear leader in psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-acquires-beckley-establishing",
+   "area_guess": "company_market",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "should",
+   "entities": [
+    "atai Life Sciences"
+   ],
+   "finder_note": "Own organization; soft claim."
+  },
+  {
+   "id": "angermayer-0358",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-02",
+   "quote": "I have easily and happily agreed to a 12-month voluntary lockup",
+   "context": "Author commits not to sell atai shares for 12 months, mirroring lockups on new shares to Beckley shareholders.",
+   "post_title": "ATAI acquires Beckley — establishing the clear leader in psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-acquires-beckley-establishing",
+   "area_guess": "company_market",
+   "horizon_text": "12-month",
+   "confidence_phrase": "none",
+   "entities": [
+    "atai Life Sciences",
+    "Beckley Psytech"
+   ],
+   "finder_note": "Commitment rather than a forecast; borderline."
+  },
+  {
+   "id": "angermayer-0359",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-09",
+   "quote": "demand for copper is set to surge while new supply struggles to keep up",
+   "context": "Copper demand will surge against constrained supply, creating an asymmetric opportunity.",
+   "post_title": "Feeding the AI Boom: Why Apeiron is Betting Big on Copper",
+   "source_url": "https://christianangermayer.substack.com/p/feeding-the-ai-boom-why-apeiron-is",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "is set to",
+   "entities": [
+    "copper",
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Apeiron's Super Copper thesis; own organization."
+  },
+  {
+   "id": "angermayer-0363",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-09",
+   "quote": "supply is so fundamentally tight that prices likely have a floor",
+   "context": "Downside scenarios such as a short-term slowdown are buffered because copper prices likely have a floor.",
+   "post_title": "Feeding the AI Boom: Why Apeiron is Betting Big on Copper",
+   "source_url": "https://christianangermayer.substack.com/p/feeding-the-ai-boom-why-apeiron-is",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "likely",
+   "entities": [
+    "copper"
+   ],
+   "finder_note": "Own-organization thesis."
+  },
+  {
+   "id": "angermayer-0364",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-09",
+   "quote": "These are decade-long drivers for copper demand that are unlikely to reverse.",
+   "context": "Electrification-driven copper demand will persist for a decade or more.",
+   "post_title": "Feeding the AI Boom: Why Apeiron is Betting Big on Copper",
+   "source_url": "https://christianangermayer.substack.com/p/feeding-the-ai-boom-why-apeiron-is",
+   "area_guess": "company_market",
+   "horizon_text": "decade-long",
+   "confidence_phrase": "unlikely to reverse",
+   "entities": [
+    "copper",
+    "EVs"
+   ],
+   "finder_note": "Own-organization thesis."
+  },
+  {
+   "id": "angermayer-0367",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-09",
+   "quote": "even if prices rise, supply will lag, potentially keeping the market tighter for longer",
+   "context": "Copper supply is inelastic; new mines take 15-20 years, so the market stays tight.",
+   "post_title": "Feeding the AI Boom: Why Apeiron is Betting Big on Copper",
+   "source_url": "https://christianangermayer.substack.com/p/feeding-the-ai-boom-why-apeiron-is",
+   "area_guess": "company_market",
+   "horizon_text": "next decade / tighter for longer",
+   "confidence_phrase": "will lag, potentially",
+   "entities": [
+    "copper"
+   ],
+   "finder_note": "Own-organization thesis."
+  },
+  {
+   "id": "angermayer-0369",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-09",
+   "quote": "Copper is going to be a cornerstone of the global economy’s shift to sustainability and high-tech infrastructure.",
+   "context": "Concluding view on copper's future role.",
+   "post_title": "Feeding the AI Boom: Why Apeiron is Betting Big on Copper",
+   "source_url": "https://christianangermayer.substack.com/p/feeding-the-ai-boom-why-apeiron-is",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "is going to",
+   "entities": [
+    "copper"
+   ],
+   "finder_note": "Own-organization thesis."
+  },
+  {
+   "id": "angermayer-0371",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "AI will make all of this even worse",
+   "context": "AI will worsen mental health burdens; pace of change will 10x.",
+   "post_title": "atai Life Sciences – Strong Phase 2b topline data for BPL-003 (5-MeO-DMT) and further strategic backing ",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-outstanding-phase",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": "Compound with the following numeric claim."
+  },
+  {
+   "id": "angermayer-0372",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "the pace of change will 10x and more over the next years due to AI",
+   "context": "Pace of technological change will accelerate tenfold or more due to AI.",
+   "post_title": "atai Life Sciences – Strong Phase 2b topline data for BPL-003 (5-MeO-DMT) and further strategic backing ",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-outstanding-phase",
+   "area_guess": "other",
+   "horizon_text": "over the next years",
+   "confidence_phrase": "will 10x and more",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": "Numeric, loosely defined."
+  },
+  {
+   "id": "angermayer-0377",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "I will be there for atai in the future, whenever atai needs my support.",
+   "context": "Author commits to support atai financially in future.",
+   "post_title": "atai Life Sciences – Strong Phase 2b topline data for BPL-003 (5-MeO-DMT) and further strategic backing ",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-outstanding-phase",
+   "area_guess": "company_market",
+   "horizon_text": "in the future",
+   "confidence_phrase": "I will",
+   "entities": [
+    "atai Life Sciences",
+    "Ferring"
+   ],
+   "finder_note": "Commitment, borderline; own organization."
+  },
+  {
+   "id": "angermayer-0379",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "I firmly believe that psychedelics have the potential to heal millions and to fundamentally transform mental health treatment.",
+   "context": "Concluding summary claim on psychedelics' long-run impact.",
+   "post_title": "atai Life Sciences – Strong Phase 2b topline data for BPL-003 (5-MeO-DMT) and further strategic backing ",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-outstanding-phase",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "I firmly believe ... potential",
+   "entities": [
+    "psychedelics"
+   ],
+   "finder_note": "Hedged, broad."
+  },
+  {
+   "id": "angermayer-0380",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-01",
+   "quote": "one that I believe will yield rich returns – both financial and emotional – for all stakeholders involved",
+   "context": "atai as the greatest endeavour of the author's life; expects rich returns for stakeholders.",
+   "post_title": "atai Life Sciences – Strong Phase 2b topline data for BPL-003 (5-MeO-DMT) and further strategic backing ",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-outstanding-phase",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will yield",
+   "entities": [
+    "atai Life Sciences"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0381",
+   "forecaster": "angermayer",
+   "statement_date": "2025-08-04",
+   "quote": "Psychedelics may change that.",
+   "context": "Psychedelics may relieve the mental health crisis with durable effects and fewer side effects.",
+   "post_title": "The Psychedelic Sector Today: Momentum, Milestones, and What Lies Ahead",
+   "source_url": "https://christianangermayer.substack.com/p/the-psychedelic-sector-today-momentum",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "may",
+   "entities": [
+    "psychedelics"
+   ],
+   "finder_note": "Hedged, broad."
+  },
+  {
+   "id": "angermayer-0385",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-29",
+   "quote": "their greatest impact will be in markets where access to dollars is most limited",
+   "context": "Stablecoins' greatest impact will be in markets with limited dollar access.",
+   "post_title": "Plasma mainnet goes live - redefining how money moves",
+   "source_url": "https://christianangermayer.substack.com/p/plasma-mainnet-goes-live-redefining",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will be",
+   "entities": [
+    "stablecoins",
+    "Plasma"
+   ],
+   "finder_note": "Author is a founding investor in Plasma."
+  },
+  {
+   "id": "angermayer-0387",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-29",
+   "quote": "gives me confidence Plasma will quickly establish itself among the top blockchains globally",
+   "context": "Author expects Plasma to quickly become one of the top blockchains.",
+   "post_title": "Plasma mainnet goes live - redefining how money moves",
+   "source_url": "https://christianangermayer.substack.com/p/plasma-mainnet-goes-live-redefining",
+   "area_guess": "company_market",
+   "horizon_text": "quickly",
+   "confidence_phrase": "gives me confidence ... will quickly",
+   "entities": [
+    "Plasma",
+    "XPL"
+   ],
+   "finder_note": "Author is a founding investor."
+  },
+  {
+   "id": "angermayer-0389",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-21",
+   "quote": "The same clinic-based model could be leveraged by other rapid acting",
+   "context": "Spravato's clinic-based model could be used by other rapid-acting psychedelic therapeutics.",
+   "post_title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "SPRAVATO",
+    "J&J"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0391",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-21",
+   "quote": "Open-Label Extension data for BPL-003",
+   "context": "Item in expected catalysts list: BPL-003 open-label extension data.",
+   "post_title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "area_guess": "clinical_trial",
+   "horizon_text": "Over the next months",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "atai Life Sciences",
+    "BPL-003"
+   ],
+   "finder_note": "Own organization; no date given."
+  },
+  {
+   "id": "angermayer-0395",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-21",
+   "quote": "I have NO interest in selling out.",
+   "context": "Author will not sell his atai stake.",
+   "post_title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "NO interest",
+   "entities": [
+    "atai Life Sciences"
+   ],
+   "finder_note": "Statement of intent; own organization."
+  },
+  {
+   "id": "angermayer-0396",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-21",
+   "quote": "I see a real possibility that, in the coming years, humanity may drift toward a kind of collective instability - even madness.",
+   "context": "Societal mental-health destabilisation tied to AI.",
+   "post_title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "area_guess": "other",
+   "horizon_text": "in the coming years",
+   "confidence_phrase": "real possibility ... may",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0397",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-18",
+   "quote": "Commercial Viability Will Determine the Winners",
+   "context": "Section heading: commercial viability (delivery, duration) decides psychedelic winners.",
+   "post_title": "Psychedelic Medicines - a Time for Stockpickers",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelic-medicines-a-time-for",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "Will",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0399",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-18",
+   "quote": "With its growing patent portfolio, AtaiBeckley has built a robust defensive moat that it will defend vigorously.",
+   "context": "AtaiBeckley will defend its IP.",
+   "post_title": "Psychedelic Medicines - a Time for Stockpickers",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelic-medicines-a-time-for",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "AtaiBeckley"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0403",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "that we will likely get a positive outcome, and that a post-A(G)I world will be amazing",
+   "context": "Author's gut feeling about AI outcome.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will likely / will be",
+   "entities": [
+    "AI",
+    "AGI"
+   ],
+   "finder_note": "Self-described gut feeling, non-expert."
+  },
+  {
+   "id": "angermayer-0404",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "as profound then as AI, robotics, and other exponential technologies will be for us over the next 10–20 years",
+   "context": "AI and robotics will transform everyday life as profoundly as telephone/electricity/automobile did.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "over the next 10–20 years",
+   "confidence_phrase": "will be",
+   "entities": [
+    "AI",
+    "robotics"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0407",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "productivity gains may allow governments and corporations to provide a universal basic income",
+   "context": "Possible UBI funded by productivity gains.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "payer_policy",
+   "horizon_text": "none",
+   "confidence_phrase": "may",
+   "entities": [
+    "universal basic income"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0408",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "They are already today among the leading causes of disability worldwide and will only grow in numbers.",
+   "context": "Mental health issues (addiction, anxiety, depression) will keep rising.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will only grow",
+   "entities": [
+    "mental health"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0409",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "this fear, which is building up again, cannot last forever without snapping",
+   "context": "Societal fear around AI transition will eventually snap.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "cannot ... without",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0410",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "a societal “snap” could be even more devastating than the last two World Wars",
+   "context": "A societal snap could exceed WWI/WWII devastation.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0413",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "I believe that without psychedelics, an AI-driven future might fail",
+   "context": "Psychedelics needed for successful AI-era transition.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "might",
+   "entities": [
+    "psychedelics",
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0414",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-19",
+   "quote": "Psychedelics - and, by extension, AtaiBeckley - could play a critical role in unlocking a future defined by abundance, resilience, and human flourishing.",
+   "context": "Psychedelics and AtaiBeckley could play critical role.",
+   "post_title": "Psychedelics: The Missing Tool for a Prosperous and Human AI Future",
+   "source_url": "https://christianangermayer.substack.com/p/psychedelics-the-missing-tool-for",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "AtaiBeckley"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0418",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "I expect it to be one of the most exciting global sporting events of the year.",
+   "context": "Enhanced Games will be among the most exciting events of 2026.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "other",
+   "horizon_text": "of the year",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0420",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "Enhanced Group is built around three mutually reinforcing engines that will create a positive flywheel effect",
+   "context": "Three business engines create a flywheel.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0421",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "We plan to monetize this attention through media rights, sponsorships, and partnerships.",
+   "context": "Monetization plan.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "plan",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization; plan."
+  },
+  {
+   "id": "angermayer-0426",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "We expect this to allow us to collect comprehensive data on",
+   "context": "Athlete data collection expected from clinical study.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "We expect",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization; list heading."
+  },
+  {
+   "id": "angermayer-0427",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "This dataset can potentially differentiate Enhanced in several key ways",
+   "context": "Dataset gives competitive differentiation.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "can potentially",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0428",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "I am confident that applying this playbook can potentially create a powerful economic opportunity and moat for Enhanced Group.",
+   "context": "Patent-style data/protocol playbook creates a moat.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I am confident ... can potentially",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0430",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-16",
+   "quote": "One thing I can promise: the world of sport will not be the same after the first Enhanced Games.",
+   "context": "Sport will change after first Games.",
+   "post_title": "A New Era of Sport Begins: Enhanced Ltd, the Company Behind the Enhanced Games and the “Live Enhanced” Telehealth Platform is Set to Go Public ",
+   "source_url": "https://christianangermayer.substack.com/p/a-new-era-of-sport-begins-enhanced",
+   "area_guess": "other",
+   "horizon_text": "after the first Enhanced Games",
+   "confidence_phrase": "I can promise ... will not",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0431",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-20",
+   "quote": "Now, they are coming back - with force.",
+   "context": "Psychedelics returning to the medical realm after the executive order.",
+   "post_title": "White House Issues Executive Order to Accelerate Access to Psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/white-house-issues-executive-order",
+   "area_guess": "regulatory",
+   "horizon_text": "none",
+   "confidence_phrase": "are coming back",
+   "entities": [
+    "psychedelics",
+    "Controlled Substances Act"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0432",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-20",
+   "quote": "I strongly believe the world will benefit from the full spectrum of psychedelic compounds that demonstrate medical and commercial value.",
+   "context": "World will benefit from many compounds.",
+   "post_title": "White House Issues Executive Order to Accelerate Access to Psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/white-house-issues-executive-order",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I strongly believe ... will",
+   "entities": [
+    "psychedelics"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0434",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-20",
+   "quote": "I even believe that psychedelics can play an important role in helping humanity transition safely and responsibly into an AI-driven future.",
+   "context": "Psychedelics help AI transition.",
+   "post_title": "White House Issues Executive Order to Accelerate Access to Psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/white-house-issues-executive-order",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "can play",
+   "entities": [
+    "psychedelics",
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0435",
+   "forecaster": "angermayer",
+   "statement_date": "2026-04-20",
+   "quote": "The future is truly psychedelic!",
+   "context": "Closing slogan; psychedelic future.",
+   "post_title": "White House Issues Executive Order to Accelerate Access to Psychedelics",
+   "source_url": "https://christianangermayer.substack.com/p/white-house-issues-executive-order",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "is truly",
+   "entities": [
+    "psychedelics"
+   ],
+   "finder_note": "Slogan."
+  },
+  {
+   "id": "angermayer-0437",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "I currently have no intention of selling my shares - ever",
+   "context": "Author will not sell Enhanced and ATAI shares.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "ever",
+   "confidence_phrase": "no intention",
+   "entities": [
+    "Enhanced Group",
+    "AtaiBeckley",
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Own organizations; intent."
+  },
+  {
+   "id": "angermayer-0441",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "I believe premium live sports content will become more valuable - not less - in the age of AI.",
+   "context": "Live sports content gains value with AI.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0442",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "I believe demand for live entertainment and sports will increase meaningfully over the coming decades.",
+   "context": "Demand for live sports grows.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "over the coming decades",
+   "confidence_phrase": "I believe ... will",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0443",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "people will likely have more leisure time",
+   "context": "AI automation gives people more leisure.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will likely",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0446",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "More than 400 influencers and streamers will attend",
+   "context": "Influencer attendance at Games.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "other",
+   "horizon_text": "May 24",
+   "confidence_phrase": "will attend",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0448",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "I believe we are just at the beginning of a global, decade-long megatrend of human enhancement and consumer biotech.",
+   "context": "Decade-long human enhancement megatrend.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "decade-long",
+   "confidence_phrase": "I believe",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0452",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "the company intends to capture a meaningful share of that opportunity.",
+   "context": "Enhanced aims for share of $80B regulated US peptide demand.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "intends",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0458",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-19",
+   "quote": "At maximum, it may eventually contribute to:",
+   "context": "Athlete data may yield new protocols, formulations and IP.",
+   "post_title": "Enhanced Games: Building the Future of Sports and Human Enhancement",
+   "source_url": "https://christianangermayer.substack.com/p/enhanced-games-building-the-future",
+   "area_guess": "company_market",
+   "horizon_text": "eventually",
+   "confidence_phrase": "may",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization; list heading."
+  },
+  {
+   "id": "angermayer-0463",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-28",
+   "quote": "And we will continue building while simultaneously educating both extremes of the debate.",
+   "context": "Enhanced will continue building.",
+   "post_title": "The Inaugural Enhanced Games – Review and Outlook",
+   "source_url": "https://christianangermayer.substack.com/p/the-inaugural-enhanced-games-review",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization; plan."
+  },
+  {
+   "id": "angermayer-0465",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "Over time, I believe humans will routinely live happy and healthy lives for many hundreds of years.",
+   "context": "Long-run longevity prediction.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "other",
+   "horizon_text": "Over time",
+   "confidence_phrase": "I believe ... will",
+   "entities": [],
+   "finder_note": "Very long horizon."
+  },
+  {
+   "id": "angermayer-0466",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "Every major technological revolution has brought fear and disruption during the transition before ultimately creating greater prosperity. I believe AI will be no different.",
+   "context": "Author predicts AI will follow the historical pattern of disruption followed by greater prosperity.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": "none"
+  },
+  {
+   "id": "angermayer-0467",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "I believe psychedelics may prove to be one of the most powerful tools to help humanity navigate that transition.",
+   "context": "Psychedelics as a tool for navigating the AI transition.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... may",
+   "entities": [
+    "psychedelics",
+    "AI"
+   ],
+   "finder_note": "Hedged."
+  },
+  {
+   "id": "angermayer-0468",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "a topic I intend to devote more of my time, attention, and capital to in the years ahead.",
+   "context": "Author states intent to devote more time and capital to psychedelics as a tool for navigating the AI transition.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "company_market",
+   "horizon_text": "in the years ahead",
+   "confidence_phrase": "I intend",
+   "entities": [
+    "psychedelics"
+   ],
+   "finder_note": "Statement of personal intent, not an external-world prediction."
+  },
+  {
+   "id": "angermayer-0469",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "we are entering the most extraordinary period in human history, where AI, biotechnology and other exponential technologies will enable humanity to become healthier, wiser, freer and more capable than ever before.",
+   "context": "Broad optimistic prediction about the AI and biotech era.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "AI",
+    "biotechnology"
+   ],
+   "finder_note": "Very broad; unlikely to be scoreable."
+  },
+  {
+   "id": "angermayer-0470",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "You will hear from them very soon.",
+   "context": "Author says he has been building two AI and robotics companies in stealth for nearly two years and that they will be announced very soon; Apeiron is increasing investment in AI and robotics.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "company_market",
+   "horizon_text": "very soon",
+   "confidence_phrase": "will",
+   "entities": [
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Own organization; announcement timing call."
+  },
+  {
+   "id": "angermayer-0471",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "over the next decade, I want to continue deploying my time, talent and capital",
+   "context": "Author states intent to keep deploying capital where science is compelling but the mainstream is not yet ready.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "company_market",
+   "horizon_text": "over the next decade",
+   "confidence_phrase": "I want to",
+   "entities": [],
+   "finder_note": "Statement of intent; borderline."
+  },
+  {
+   "id": "angermayer-0472",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "Brain-computer interfaces could one day offer freedom from the limitations imposed by our physical bodies, allowing us to create worlds beyond our imagination.",
+   "context": "BCI capability call in a list of freedoms offered by the author's fields of interest.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "other",
+   "horizon_text": "one day",
+   "confidence_phrase": "could",
+   "entities": [
+    "Blackrock Neurotech"
+   ],
+   "finder_note": "Hedged; portfolio company Blackrock Neurotech is discussed nearby."
+  }
+ ]
+}

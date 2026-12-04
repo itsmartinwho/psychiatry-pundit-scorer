@@ -17,7 +17,11 @@
     "data:archive": "tsx scripts/fetch-archive.ts",
     "data:posts": "tsx scripts/fetch-posts.ts",
     "data:receiver": "tsx scripts/paid-receiver.ts",
-    "data:coverage": "tsx scripts/coverage.ts"
+    "data:coverage": "tsx scripts/coverage.ts",
+    "data:gate": "tsx scripts/pipeline/gate.ts",
+    "data:watch": "tsx scripts/pipeline/watch-outcomes.ts",
+    "data:round": "tsx scripts/pipeline/round.ts",
+    "data:x": "tsx scripts/fetch-x.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

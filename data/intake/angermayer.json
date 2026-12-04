@@ -237,7 +237,7 @@
   "phrase": "I expect",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -275,7 +275,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -351,7 +351,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase3_to_approval_psychiatry",
@@ -395,7 +395,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -645,7 +645,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase2_to_approval_all",
@@ -690,7 +690,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase2_to_approval_all",
@@ -853,7 +853,7 @@
   "phrase": "I personally believe that in a few years this will be hundreds of thousands",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -891,7 +891,7 @@
   "stated_number": null,
   "tags": [
    "denial",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "post_crl_eventual_approval",
@@ -973,7 +973,7 @@
   "phrase": "In my view, mental health will be the largest market in healthcare within 10 years",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1011,7 +1011,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1087,7 +1087,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase3_to_approval_psychiatry",
@@ -1131,7 +1131,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase2_to_approval_all",
@@ -1212,7 +1212,7 @@
   "phrase": "I believe - over time – that psychedelics can become first-line",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1288,7 +1288,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase3_to_approval_psychiatry",
@@ -1332,7 +1332,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1370,7 +1370,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1408,7 +1408,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1484,7 +1484,7 @@
   "phrase": "I personally believe psychedelic therapies have the potential to become first-line treatments",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1522,7 +1522,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "btd_to_approval",
@@ -1680,7 +1680,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "phase3_to_approval_psychiatry",
@@ -1878,7 +1878,7 @@
   "stated_number": null,
   "tags": [
    "denial",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1929,6 +1929,859 @@
   "coder": "A",
   "rule_version": "1.1.0",
   "intake_at": "2026-09-14",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0218",
+  "forecaster": "angermayer",
+  "statement_date": "2021-11-29",
+  "quote": "R-Ketamine in Treatment-Resistant Depression and RL-007 against Cognitive Impairment Associated with Schizophrenia – with Phase 2a data expected in late 2021.",
+  "context": "atai expects Phase 2a data (RL-007 in CIAS, alongside the R-ketamine programme) in late 2021.",
+  "source": {
+   "url": "https://www.linkedin.com/pulse/our-reasons-increase-stake-compass-pathways-christian-angermayer",
+   "title": "Our reasons to increase our stake in COMPASS Pathways",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0139",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2021-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "late 2021",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0249",
+  "forecaster": "angermayer",
+  "statement_date": "2024-06-05",
+  "quote": "IMO, there is still a strong chance that MDMA, with a properly conducted clinical Phase 3 trial program will get approved.",
+  "context": "MDMA still has a strong chance of approval if a properly conducted Phase 3 programme is run.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_activists-are-not-necessarily-drug-developers-activity-7204134619330355201-B9BB",
+   "title": "Here is my take on yesterday’s FDA Advisory Committee vote AGAINST Lykos/MAPS #MDMA therapy and what it means for ATAI Life Sciences AG and Compass Pathways:",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0001",
+  "condition_event_id": "E-0022",
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "a strong chance",
+  "stated_number": null,
+  "tags": [
+   "conditional",
+   "retrospective"
+  ],
+  "base_rate": {
+   "class": "negative_adcomm_to_approval",
+   "p_raw": 0.33,
+   "p": 0.33,
+   "halved": false,
+   "median_months": 12
+  },
+  "market_ref_id": "M-001",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0260",
+  "forecaster": "angermayer",
+  "statement_date": "2025-03-17",
+  "quote": "For the next 12 months, atai has FOUR very exciting, late-stage catalysts.",
+  "context": "atai will have four late-stage catalysts in the 12 months from March 2025.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-reports-fourth-quarter-activity-7307393177873772545-dd4B",
+   "title": "ATAI Life Sciences AG has released its annual report today.",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0100",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-17",
+  "deadline_origin": "anchor",
+  "deadline_text": "For the next 12 months",
+  "panel": "dated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "has FOUR very exciting, late-stage catalysts",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0263",
+  "forecaster": "angermayer",
+  "statement_date": "2025-05-13",
+  "quote": "Topline data for this study is anticipated in the first quarter of 2026.",
+  "context": "EMP-01 Phase 2 topline data in social anxiety disorder is anticipated in Q1 2026.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-announces-first-patient-activity-7328018875676061700-FPE3",
+   "title": "Patients deserve access to new mental health treatments. MDMA is one of the most promising new therapies.",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0042",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in the first quarter of 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is anticipated",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0266",
+  "forecaster": "angermayer",
+  "statement_date": "2025-05-14",
+  "quote": "Dosed the first patient in the exploratory Phase 2 study of EMP-01 (oral R-MDMA) for the treatment of social anxiety; topline data anticipated in Q1’26",
+  "context": "EMP-01 Phase 2 topline data is anticipated in Q1 2026.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-reports-first-quarter-activity-7328438727914008576-sLfU",
+   "title": "Today, ATAI Life Sciences AG reported Q1 results.",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0042",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in Q1’26",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "anticipated",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0267",
+  "forecaster": "angermayer",
+  "statement_date": "2025-05-14",
+  "quote": "Continued enrollment in Elumina, a Phase 2 study of VLS-01 (buccal film DMT) in patients with TRD; topline data are anticipated in Q1’26",
+  "context": "VLS-01 Phase 2 (Elumina) topline data is anticipated in Q1 2026.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-reports-first-quarter-activity-7328438727914008576-sLfU",
+   "title": "Today, ATAI Life Sciences AG reported Q1 results.",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0098",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in Q1’26",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "are anticipated",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0275",
+  "forecaster": "angermayer",
+  "statement_date": "2025-07-02",
+  "quote": "Furthermore, BPL-003 might demonstrate even stronger efficacy with a two-dose induction regimen, which future data hopefully will confirm.",
+  "context": "A two-dose induction regimen of BPL-003 may show stronger efficacy in future data.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_i-know-a-blockbuster-drug-when-i-see-one-activity-7346167058851610626-89Zk",
+   "title": "I know a blockbuster drug when I see one!",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0106",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "might",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0276",
+  "forecaster": "angermayer",
+  "statement_date": "2025-09-23",
+  "quote": "I know a blockbuster drug when I see one - and this is one in the making!",
+  "context": "BPL-003 will become a blockbuster drug.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_atai-life-sciences-and-beckley-psytech-report-activity-7376234767085780992-eZJW",
+   "title": "In early July, ATAI Life Sciences AG reported great data for its BPL-003 (5-MeO-DMT).",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0105",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "I know a blockbuster drug when I see one - and this is one in the making",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0277",
+  "forecaster": "angermayer",
+  "statement_date": "2025-11-12",
+  "quote": "An End-of-Phase 2 meeting has been scheduled with the FDA for BPL-003 for the first quarter of 2026, which will provide guidance on the Phase 3 clinical program",
+  "context": "The BPL-003 End-of-Phase 2 meeting with the FDA takes place in Q1 2026 and will yield guidance on the Phase 3 programme.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_ataibeckley-reports-third-quarter-2025-financial-activity-7394383929375395840-tHCI",
+   "title": "AtaiBeckley just reported Q3 results - and I couldn’t be prouder of what our team has achieved.",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0114",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "for the first quarter of 2026",
+  "panel": "dated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "has been scheduled ... will provide guidance",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0290",
+  "forecaster": "angermayer",
+  "statement_date": "2026-03-06",
+  "quote": "And the next potential blockbuster is already on the horizon: VLS-01 (buccal film DMT) Phase 2 topline data readout is anticipated in H2 2026 and I am very excited for it.",
+  "context": "VLS-01 Phase 2 topline data is anticipated in H2 2026.",
+  "source": {
+   "url": "https://www.linkedin.com/posts/christian-angermayer_ataibeckley-reports-fourth-quarter-and-full-activity-7435678870202150912-jLV4",
+   "title": "So proud of and happy with what we have achieved with AtaiBeckley in 2025 and the first two months of this year:",
+   "type": "own_post",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0098",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in H2 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is anticipated",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0392",
+  "forecaster": "angermayer",
+  "statement_date": "2025-10-21",
+  "quote": "Phase 2 data for R-MDMA (EMP-01) in SAD anticipated in Q1 2026.",
+  "context": "Catalyst list: Phase 2 data for R-MDMA in social anxiety disorder.",
+  "source": {
+   "url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "type": "substack_post",
+   "post_slug": "atai-life-sciences-the-leader-in",
+   "audience": "everyone",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0042",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "Q1 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "anticipated",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0394",
+  "forecaster": "angermayer",
+  "statement_date": "2025-10-21",
+  "quote": "I can see the potential for further partnerships with other pharma companies down the road",
+  "context": "Further pharma partnerships for atai at company or drug level.",
+  "source": {
+   "url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "type": "substack_post",
+   "post_slug": "atai-life-sciences-the-leader-in",
+   "audience": "everyone",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0110",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": "down the road",
+  "panel": "undated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "I can see the potential",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0401",
+  "forecaster": "angermayer",
+  "statement_date": "2026-02-18",
+  "quote": "I therefore expect multiple major index inclusions over the coming months",
+  "context": "AtaiBeckley will join several major indices after re-domiciling.",
+  "source": {
+   "url": "https://christianangermayer.substack.com/p/psychedelic-medicines-a-time-for",
+   "title": "Psychedelic Medicines - a Time for Stockpickers",
+   "type": "substack_post",
+   "post_slug": "psychedelic-medicines-a-time-for",
+   "audience": "everyone",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0059",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": "over the coming months",
+  "panel": "undated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "I expect",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0506",
+  "forecaster": "angermayer",
+  "statement_date": "2025-09-12",
+  "quote": "$ATAI is expected to release Open Label Extension (OLE) data for BPL-003 (5-MeO-DMT) by the end of the month.",
+  "context": "atai expected to release BPL-003 OLE data by end of September 2025.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/1966524783325045093",
+   "title": "Only 12 more trading days left in September, and $ATAI is expected to release Open Label Extension (OLE) data for BPL-00",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0108",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2025-09-30",
+  "deadline_origin": "anchor",
+  "deadline_text": "by the end of the month",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0538",
+  "forecaster": "angermayer",
+  "statement_date": "2025-11-17",
+  "quote": "Topline data from this study are expected in Q1 2026.",
+  "context": "EMP-01 Phase 2a topline timing.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/1990471213509222610",
+   "title": "Last week, @ataibeckley reported its Q3 results. This year has been incredibly successful so far, and I’m extremely prou",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0042",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-03-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in Q1 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "are expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0551",
+  "forecaster": "angermayer",
+  "statement_date": "2026-01-08",
+  "quote": "Trading is expected to resume shortly.",
+  "context": "European trading of ATAI suspended; expected to resume.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2009271456643854789",
+   "title": "Important information for all German and European AtaiBeckley shareholders:\n\n@ataibeckley's main and primary listing is ",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0143",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": "shortly",
+  "panel": "undated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0574",
+  "forecaster": "angermayer",
+  "statement_date": "2026-02-26",
+  "quote": "VLS-01 (buccal DMT) – Phase 2 readout expected in the second half of the year",
+  "context": "VLS-01 timing.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2027006745168519535",
+   "title": "And just like that… @ataibeckley has its 3rd lead drug / EMP-01 with positive topline results for Social Anxiety Disorde",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0098",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in the second half of the year",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0598",
+  "forecaster": "angermayer",
+  "statement_date": "2026-03-24",
+  "quote": "I expect further index inclusions in the second quarter, when several major rebalancings will take place.",
+  "context": "atai index inclusion Q2.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2036467537387409617",
+   "title": "AtaiBeckley’s redomiciliation to the US is already paying off. \nI expect further index inclusions in the second quarter,",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0059",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-06-30",
+  "deadline_origin": "anchor",
+  "deadline_text": "in the second quarter",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "I expect",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0621",
+  "forecaster": "angermayer",
+  "statement_date": "2026-04-22",
+  "quote": "which is at least one reason why MDMA hasn’t made it into the medical world yet. And maybe never will.",
+  "context": "Racemic MDMA may never reach medical use.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2046944993923809714",
+   "title": "What incredible news to wake up to!\n\nSome weeks ago, @ataibeckley reported positive topline results for EMP-01 (oral R-M",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0001",
+  "condition_event_id": null,
+  "asserts": false,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "maybe never will",
+  "stated_number": null,
+  "tags": [
+   "denial",
+   "prospective"
+  ],
+  "base_rate": {
+   "class": "post_crl_eventual_approval",
+   "p_raw": 0.64,
+   "p": 0.64,
+   "halved": false,
+   "median_months": 14
+  },
+  "market_ref_id": "M-003",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0646",
+  "forecaster": "angermayer",
+  "statement_date": "2026-06-02",
+  "quote": "$ATAI is expected to be added to the Russell index family at the next rebalancing on June 26, 2026.",
+  "context": "Russell inclusion.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2061765854862152025",
+   "title": "Just a heads-up on what I believe are the two biggest milestones for @ataibeckley in the remainder of the year (hard to ",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "company_market",
+  "event_id": "E-0059",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-06-26",
+  "deadline_origin": "stated",
+  "deadline_text": "at the next rebalancing on June 26, 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0648",
+  "forecaster": "angermayer",
+  "statement_date": "2026-06-02",
+  "quote": "the VLS-01 (DMT) Phase 2b readout expected in the second half of 2026",
+  "context": "VLS-01 readout.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2061765854862152025",
+   "title": "Just a heads-up on what I believe are the two biggest milestones for @ataibeckley in the remainder of the year (hard to ",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "clinical_trial",
+  "event_id": "E-0098",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2026-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "expected in the second half of 2026",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "expected",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "angermayer-0663",
+  "forecaster": "angermayer",
+  "statement_date": "2026-06-17",
+  "quote": "The first approvals are right around the corner.",
+  "context": "First psychedelic approvals imminent.",
+  "source": {
+   "url": "https://x.com/C_Angermayer/status/2067216129379225909",
+   "title": "I increasingly feel about psychedelic medicine the way many people felt about AI a decade ago.\n\nThe science is real.\n\nTh",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0024",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": "right around the corner",
+  "panel": "undated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "are right around the corner",
+  "stated_number": null,
+  "tags": [
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": "M-005",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
   "hindsight_scan": "clean",
   "version": 1,
   "history": []

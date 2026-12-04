@@ -1,0 +1,200 @@
+{
+ "packet": "tiebreak-10.json",
+ "note": "admission splits between coder A and coder B: coder C decides",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   },
+   {
+    "entity": "SWIFT trial",
+    "role": "site investigator and co-author of its papers (BrainsWay accelerated Deep TMS)",
+    "aliases": [
+     "SWIFT"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "owen-2556",
+   "forecaster": "owen",
+   "statement_date": "2026-10-13",
+   "quote": "That paper will be published shortly!",
+   "context": "Owen says the SWIFT trial paper (accelerated TMS, Brainsway, 12-month durability data) will be published shortly.",
+   "post_title": "The Debt Collector Who Occupied Wall Street",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-debt-collector-who-occupied-wall",
+   "area_guess": "clinical_trial",
+   "horizon_text": "shortly",
+   "confidence_phrase": "will",
+   "entities": [
+    "SWIFT trial",
+    "Brainsway"
+   ],
+   "finder_note": "Publication timing call by an investigator."
+  },
+  {
+   "id": "angermayer-0248",
+   "forecaster": "angermayer",
+   "statement_date": "2024-03-04",
+   "quote": "2024 is the year of psychedelics, with MDMA and psilocybin in the home stretch for FDA approval.",
+   "context": "MDMA and psilocybin are close to FDA approval, making 2024 the year of psychedelics.",
+   "post_title": "2024 is the year of psychedelics, with MDMA and psilocybin in the home stretch for FDA approval.",
+   "source_url": "https://www.linkedin.com/posts/christian-angermayer_investing-future-activity-7170432464740343808-o4DS",
+   "area_guess": "regulatory",
+   "horizon_text": "2024",
+   "confidence_phrase": "none",
+   "entities": [],
+   "finder_note": "source confidence high; dated_event"
+  },
+  {
+   "id": "angermayer-0390",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-21",
+   "quote": "I expect a lot more news flow",
+   "context": "Over the next months author expects more atai news: open-label extension data for BPL-003 (list heading for the next three items).",
+   "post_title": "atai Life Sciences: The Leader in Psychedelic Therapeutics",
+   "source_url": "https://christianangermayer.substack.com/p/atai-life-sciences-the-leader-in",
+   "area_guess": "clinical_trial",
+   "horizon_text": "Over the next months",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "atai Life Sciences",
+    "BPL-003"
+   ],
+   "finder_note": "Own organization; list heading."
+  }
+ ]
+}

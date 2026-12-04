@@ -291,11 +291,25 @@
  },
  {
   "event_id": "E-0007",
-  "state": "not_occurred",
-  "date": null,
-  "checked_through": "2026-09-13",
+  "state": "occurred",
+  "date": "2026-12-02",
+  "checked_through": "2026-12-04",
   "realized_value": null,
   "evidence": [
+   {
+    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+    "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations (final rule, 91 FR 77660, Docket No. DEA-407, RIN 1117-AB40; effective 2027-01-01)",
+    "publisher": "Federal Register (Drug Enforcement Administration, Department of Justice)",
+    "date": "2026-12-02",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=drug-enforcement-administration&conditions%5Bterm%5D=telemedicine&conditions%5Btype%5D%5B%5D=RULE&order=newest&per_page=10",
+    "title": "Federal Register API: DEA documents of type Rule matching 'telemedicine' (14 documents, newest 2026-12-02, the special registration final rule)",
+    "publisher": "Office of the Federal Register (federalregister.gov API)",
+    "date": "2026-12-02",
+    "accessed": "2026-12-04"
+   },
    {
     "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=drug-enforcement-administration&conditions%5Bterm%5D=telemedicine&conditions%5Btype%5D%5B%5D=RULE&order=newest&per_page=40",
     "title": "Federal Register API: DEA documents of type Rule matching 'telemedicine' (13 documents, newest 2026-06-09; no special-registration final rule)",
@@ -323,10 +337,10 @@
     "accessed": "2026-09-13"
    }
   ],
-  "note": "Not occurred as of 2026-09-13. No DEA final rule published in the Federal Register lets a practitioner prescribe controlled substances to patients in a state where the practitioner holds no registration at a physical location. The Federal Register API (DEA, type Rule, term telemedicine) lists 13 documents, newest 2026-06-09; the only telemedicine rules since 2023 are four temporary extensions of the COVID-19 flexibilities (latest 2025-12-31, in force through 2026-12-31), excluded by the criterion as emergency exceptions, and the January 2025 buprenorphine and VA rules, which do not change per-state registration. The 'Special Registrations for Telemedicine and Limited State Telemedicine Registrations' rule is still a proposed rule (2025-01-17); it entered OIRA review on 2026-08-25 with final action expected in November 2026. No enacted statute found (TREATS Act still a bill).",
-  "resolver": "R1",
-  "resolved_at": "2026-09-13",
-  "version": 1
+  "note": "Not occurred as of 2026-09-13. No DEA final rule published in the Federal Register lets a practitioner prescribe controlled substances to patients in a state where the practitioner holds no registration at a physical location. The Federal Register API (DEA, type Rule, term telemedicine) lists 13 documents, newest 2026-06-09; the only telemedicine rules since 2023 are four temporary extensions of the COVID-19 flexibilities (latest 2025-12-31, in force through 2026-12-31), excluded by the criterion as emergency exceptions, and the January 2025 buprenorphine and VA rules, which do not change per-state registration. The 'Special R | overturned on recheck: Overturn. DEA published the final rule 'Special Registrations for Telemedicine and Limited State Telemedicine Registrations' on 2026-12-02 (91 FR 77660, doc 2026-24421; effective 2027-01-01). It is permanent, not an emergency extension. A s",
+  "resolver": "R1+X1",
+  "resolved_at": "2026-12-04",
+  "version": 2
  },
  {
   "event_id": "E-0008",
@@ -1202,53 +1216,56 @@
   "event_id": "E-0028",
   "state": "not_occurred",
   "date": null,
-  "checked_through": "2026-09-13",
-  "realized_value": 2759233137,
+  "checked_through": "2026-12-04",
+  "realized_value": 3080000000,
   "evidence": [
    {
-    "url": "https://www.sec.gov/Archives/edgar/data/0002081043/000119312526344720/atai-20260630.htm",
-    "title": "AtaiBeckley Inc. Form 10-Q for the quarter ended June 30, 2026 (cover page: 370,864,669 shares outstanding as of August 7, 2026)",
-    "publisher": "AtaiBeckley Inc. via SEC EDGAR",
-    "date": "2026-08-07",
-    "accessed": "2026-09-13"
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001840904/dei/EntityCommonStockSharesOutstanding.json",
+    "title": "XBRL cover-page shares outstanding, atai Life Sciences N.V. / Atai Beckley N.V. (CIK 1840904), 2021-2025 periodic filings",
+    "publisher": "SEC EDGAR",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://finance.yahoo.com/quote/ATAI/history/",
-    "title": "AtaiBeckley Inc. (ATAI) stock historical prices and data",
-    "publisher": "Yahoo Finance",
-    "accessed": "2026-09-13"
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002081043/dei/EntityCommonStockSharesOutstanding.json",
+    "title": "XBRL cover-page shares outstanding, AtaiBeckley Inc. (CIK 2081043), 2026 periodic filings",
+    "publisher": "SEC EDGAR",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://stockanalysis.com/stocks/atai/history/",
-    "title": "AtaiBeckley (ATAI) stock price history",
-    "publisher": "Stock Analysis",
-    "accessed": "2026-09-13"
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=ataibeckley&type=&dateb=&owner=include&count=40&action=getcompany",
+    "title": "EDGAR filing index, AtaiBeckley Inc. (Form 25-NSE filed 2026-09-11; Form 15-12G filed 2026-09-21)",
+    "publisher": "SEC EDGAR",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
     "url": "https://stockanalysis.com/stocks/atai/market-cap/",
-    "title": "AtaiBeckley (ATAI) market cap and net worth history",
-    "publisher": "Stock Analysis",
-    "accessed": "2026-09-13"
+    "title": "Atai Life Sciences (ATAI) market cap history; delisted 2026-09-11, acquired by LLY",
+    "publisher": "StockAnalysis",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.sec.gov/Archives/edgar/data/0002081043/000114036126028604/ef20078103_ex99-1.htm",
-    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions (Form 8-K Exhibit 99.1)",
-    "publisher": "AtaiBeckley Inc. / Eli Lilly via SEC EDGAR",
-    "date": "2026-07-16",
-    "accessed": "2026-09-13"
+    "url": "https://www.macrotrends.net/stocks/charts/ATAI/atai-life-sciences/stock-price-history",
+    "title": "Atai Life Sciences stock price history (all-time high close 19.89 on 2021-06-21)",
+    "publisher": "Macrotrends",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.investing.com/news/company-news/lilly-completes-acquisition-of-ataibeckley-for-mental-health-drugs-93CH-4897978",
-    "title": "Lilly completes acquisition of AtaiBeckley for mental health drugs",
-    "publisher": "Investing.com",
+    "url": "https://finviz.com/news/391233/lilly-completes-acquisition-of-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions",
+    "title": "Lilly completes acquisition of AtaiBeckley",
+    "publisher": "Eli Lilly and Company (PR Newswire via Finviz)",
     "date": "2026-09-11",
-    "accessed": "2026-09-13"
+    "accessed": "2026-12-04"
    }
   ],
-  "note": "Series: Nasdaq close multiplied by the share count on the latest 10-Q cover (370,864,669 as of 2026-08-07). The highest close in the final months of trading was $7.44 on 2026-08-25, giving $2.76B (stored as realized_value); the last closes before Lilly's $6.75-cash-plus-CVR takeover closed on 2026-09-11 were $7.35 (2026-09-10 and 09-11), giving $2.73B. Earlier history is far lower: IPO-day cap $2.29B on 2021-06-18 and year-end caps of $1.22B (2021), $0.44B (2022), $0.23B (2023), $0.22B (2024) and $1.49B (2025). No close ever reached $10B. Closing prices come from Yahoo Finance and Stock Analysis, which both report Nasdaq closes (nasdaq.com timed out). ATAI stopped trading after the acquisition with no successor listing, so no later close can change this result.",
+  "note": "No close reached US$10B. ATAI traded on Nasdaq from 2021-06-18 to 2026-09-10; Lilly closed its cash acquisition on 2026-09-11 (Form 25-NSE that day), no successor listing. Largest cover-page share count in any periodic filing: 370,864,669 (10-Q filed 2026-08-11); all-time high close $19.89 (intraday $22.91), so even the two maxima multiplied give about $8.5B. Actual peak about $3.1B in June 2021 (19.89 x 154.8M shares; realized_value, approximate); last close cap $2.73B. Macrotrends page came from search results; it blocked a direct fetch.",
   "resolver": "R1",
-  "resolved_at": "2026-09-13",
-  "version": 1
+  "resolved_at": "2026-12-04",
+  "version": 2
  },
  {
   "event_id": "E-0029",
@@ -1463,72 +1480,97 @@
   "event_id": "E-0033",
   "state": "not_occurred",
   "date": null,
-  "checked_through": "2026-09-13",
+  "checked_through": "2026-12-04",
   "realized_value": null,
   "evidence": [
    {
-    "url": "https://www.courtlistener.com/api/rest/v4/search/?type=r&q=%28%22pre-payment+review%22+OR+%22prepayment+review%22+OR+%22pre-payment+reviews%22+OR+%22prepayment+reviews%22%29+AND+%28parity+OR+MHPAEA%29+AND+%28UnitedHealthcare+OR+%22United+Behavioral+Health%22+OR+Optum+OR+%22UnitedHealth%22%29&filed_after=2021-09-01&order_by=dateFiled+desc",
-    "title": "CourtListener RECAP docket search: pre-payment review AND parity AND UnitedHealthcare / United Behavioral Health / Optum, filed after 2021-09-01 (4 dockets, none on point)",
-    "publisher": "Free Law Project (CourtListener)",
-    "accessed": "2026-09-13"
+    "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%22parity%22+%28Optum+OR+%22United+Behavioral+Health%22+OR+UnitedHealthcare+OR+%22United+Healthcare%22%29&type=r&order_by=dateFiled+desc&filed_after=08%2F01%2F2021",
+    "title": "RECAP docket search: pre-payment/prepayment review + parity + United/Optum names, filed after 2021-08-01 (5 cases, none with a United or Optum defendant on a parity claim over pre-payment review)",
+    "publisher": "CourtListener (Free Law Project)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.courtlistener.com/api/rest/v4/search/?type=r&q=%22United+Behavioral+Health%22+AND+%28parity+OR+MHPAEA%29&filed_after=2024-08-01&order_by=dateFiled+desc",
-    "title": "CourtListener RECAP docket search: United Behavioral Health AND parity, filed after 2024-08-01 (21 dockets, ERISA treatment-denial suits)",
-    "publisher": "Free Law Project (CourtListener)",
-    "accessed": "2026-09-13"
+    "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%28Optum+OR+%22United+Behavioral+Health%22%29&type=r&order_by=dateFiled+desc&filed_after=01%2F01%2F2024",
+    "title": "RECAP docket search: pre-payment/prepayment review + Optum or United Behavioral Health, filed after 2024-01-01 (6 cases, none a mental health parity action)",
+    "publisher": "CourtListener (Free Law Project)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.apaservices.org/practice/legal/managed/optum-pauses-prepayment-review",
+    "title": "Optum pauses prepayment review of psychologists' claims",
+    "publisher": "APA Services",
+    "date": "2024-10-25",
+    "accessed": "2026-12-04"
    },
    {
     "url": "https://news.delaware.gov/2025/09/17/450k-in-mental-health-parity-penalties-issued-to-unitedhealthcare/",
-    "title": "$450K in Mental Health Parity Penalties Issued to UnitedHealthcare",
+    "title": "$450K in mental health parity penalties issued to UnitedHealthcare",
     "publisher": "Delaware Department of Insurance",
     "date": "2025-09-17",
-    "accessed": "2026-09-13"
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://clearhealthcosts.com/blog/2025/03/insurers-wide-payment-reviews-drive-therapy-practices-to-despair/",
-    "title": "Insurers' wide payment reviews drive therapy practices to despair",
-    "publisher": "ClearHealthCosts",
-    "date": "2025-03-28",
-    "accessed": "2026-09-13"
+    "url": "https://mn.gov/commerce/news/?id=17-624065",
+    "title": "Minnesota Department of Commerce consent order with UnitedHealthcare over mental health parity",
+    "publisher": "Minnesota Department of Commerce",
+    "date": "2024-05-14",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/kantor--kantor-llp-new-suit-highlights-closing-window-for-thousands-denied-unitedhealthcare-mental-health-and-addiction-coverage-302900553.html",
+    "title": "Kantor & Kantor: new suit (J.B. v. United Behavioral Health, N.D. Cal. 3:26-cv-08713, filed 2026-08-20)",
+    "publisher": "Kantor & Kantor LLP (PR Newswire)",
+    "date": "2026-08-20",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20210812",
+    "title": "US Department of Labor, New York Attorney General settlements with United Behavioral Health, United Healthcare Insurance Co. (the 2021 matter, excluded)",
+    "publisher": "US Department of Labor",
+    "date": "2021-08-12",
+    "accessed": "2026-12-04"
    }
   ],
-  "note": "CourtListener RECAP searched for complaints naming UnitedHealthcare, United Behavioral Health or Optum with pre-payment/prepayment review and parity/MHPAEA, filed after the Aug 2021 DOL/NY AG settlement: none. Hits were unrelated: Neuromon Professionals v. UHC (D.N.J. 2:26-cv-05603, neuromonitoring reimbursement), Massachusetts v. UHC (D. Mass. 1:26-cv-12853, MassHealth upcoding) and ERISA treatment-denial suits vs UBH. Delaware DOI's 2025-09-17 $450,000 parity penalty on UnitedHealthcare cites preauthorization, step therapy, formulary definitions, MAT prior authorization and claims handling, not pre-payment review of MH/SUD claims, so it fails the criterion; no DOL/EBSA or NY AG action on pre-payment review found. News (ClearHealthCosts to 2025-03-28) reports Optum's Aug 2024 pre-payment reviews and a pause, no complaint filed. Not occurred as of 2026-09-13.",
+  "note": "No qualifying complaint or enforcement action found. CourtListener RECAP searches for pre-payment/prepayment review with parity terms return no post-2021 case naming UnitedHealthcare, UBH or Optum as defendant on that theory (nearest hits name Cigna, Aetna, Health Net, Anthem). Parity actions found against United do not name pre-payment review: Delaware penalties (Sept 2025), Minnesota consent order (May 2024), J.B. v. UBH (care guidelines, Aug 2026). APA groups sent Optum a letter in Oct 2024 but filed nothing. RECAP and state dockets are incomplete; the DOL newsroom blocked a fetch.",
   "resolver": "R1",
-  "resolved_at": "2026-09-13",
-  "version": 1
+  "resolved_at": "2026-12-04",
+  "version": 2
  },
  {
   "event_id": "E-0034",
   "state": "not_occurred",
   "date": null,
-  "checked_through": "2026-09-13",
+  "checked_through": "2026-12-04",
   "realized_value": null,
   "evidence": [
    {
     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216158",
-    "title": "Drugs@FDA: COBENFY (xanomeline and trospium chloride) NDA 216158, approval date(s) and history",
-    "publisher": "U.S. Food and Drug Administration",
-    "accessed": "2026-09-13"
+    "title": "Drugs@FDA: COBENFY (xanomeline tartrate; trospium chloride), NDA 216158, approval and supplement history",
+    "publisher": "US Food and Drug Administration",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cobenfy",
-    "title": "DailyMed: COBENFY (xanomeline and trospium chloride) capsules label, E.R. Squibb & Sons",
-    "publisher": "National Library of Medicine (DailyMed)",
-    "date": "2026-01-16",
-    "accessed": "2026-09-13"
+    "url": "https://www.psychiatrictimes.com/view/xanomeline-trospium-in-treatment-refractory-bipolar-i-disorder-with-psychosis",
+    "title": "Xanomeline-trospium in treatment-refractory bipolar I disorder with psychosis",
+    "publisher": "Psychiatric Times",
+    "date": "2026-08-05",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.sec.gov/Archives/edgar/data/0000014272/000001427226000008/a2026q1ex991.htm",
-    "title": "Bristol Myers Squibb first quarter 2026 results, Form 8-K Exhibit 99.1",
-    "publisher": "Bristol Myers Squibb via SEC EDGAR",
-    "accessed": "2026-09-13"
+    "url": "https://ctv.veeva.com/study/a-study-to-evaluate-the-efficacy-and-safety-of-karxt-for-the-treatment-of-manic-episodes-in-bipolar-1",
+    "title": "A study to evaluate the efficacy and safety of KarXT for the treatment of manic episodes in bipolar I disorder (BALSAM, phase 3, recruiting)",
+    "publisher": "Veeva Clinical Trials (registry mirror)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    }
   ],
-  "note": "Drugs@FDA for NDA 216158 lists a single action, ORIG-1 approved 2024-09-26 (schizophrenia), and no efficacy supplement. The current DailyMed label (updated 2026-01-16) states Cobenfy is indicated for the treatment of schizophrenia in adults only. BMS's Q1 2026 8-K exhibit reports only schizophrenia data for Cobenfy; the bipolar I mania phase 3 program remains in trials (secondary coverage places the readout in 2027) with no filing or approval. No bipolar I or II indication of any kind (manic, mixed, depressive or maintenance; monotherapy or adjunct) appears on the label, so the criterion is not met as of 2026-09-13.",
+  "note": "Drugs@FDA lists two actions for NDA 216158: the original approval of 2024-09-26 (schizophrenia) and SUPPL-5 of 2026-11-25, a container/carton labeling supplement. No efficacy supplement and no bipolar indication. The BMS phase 3 BALSAM mania trials are listed as still recruiting, and an August 2026 Psychiatric Times case report states the drug is not indicated for bipolar disorder. No BMS filing or approval announcement for bipolar disorder was found.",
   "resolver": "R1",
-  "resolved_at": "2026-09-13",
-  "version": 1
+  "resolved_at": "2026-12-04",
+  "version": 2
  },
  {
   "event_id": "E-0035",
@@ -2853,53 +2895,56 @@
   "event_id": "E-0067",
   "state": "not_occurred",
   "date": null,
-  "checked_through": "2026-09-13",
+  "checked_through": "2026-12-04",
   "realized_value": null,
   "evidence": [
    {
-    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm",
-    "title": "Drugs@FDA: FDA-Approved Drugs - basic searches for 'psilocybin', 'midomafetamine' and 'lysergide' each returned 'Your Drugs@FDA Search Did Not Return Any Results'",
-    "publisher": "US Food and Drug Administration",
-    "accessed": "2026-09-13"
-   },
-   {
-    "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
-    "title": "Novel Drug Approvals for 2026 (39 entries, none with a psilocybin, lysergide, midomafetamine or other psychedelic active ingredient)",
-    "publisher": "US Food and Drug Administration",
-    "date": "2026-09-11",
-    "accessed": "2026-09-13"
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+    "title": "openFDA Drugs@FDA query, active ingredient PSILOCYBIN: no matches (same result for MIDOMAFETAMINE and LYSERGIDE; control query for esketamine returns NDA 211243, data last updated 2026-12-04)",
+    "publisher": "US Food and Drug Administration (openFDA)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
-    "title": "Approved Risk Evaluation and Mitigation Strategies (REMS) - no REMS for a psilocybin, lysergide or midomafetamine product",
+    "title": "Approved Risk Evaluation and Mitigation Strategies (REMS@FDA): no psilocybin, midomafetamine or lysergide REMS listed",
     "publisher": "US Food and Drug Administration",
-    "accessed": "2026-09-13"
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=reportsSearch.process&rptName=1&reportSelectMonth=9&reportSelectYear=2026",
-    "title": "Drugs@FDA: Drug Approval Reports by Month - All Approvals and Tentative Approvals, September 2026 (no psilocybin, lysergide or midomafetamine product)",
-    "publisher": "US Food and Drug Administration",
-    "accessed": "2026-09-13"
+    "url": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
+    "title": "NDA submission complete: COMP360 psilocybin for treatment-resistant depression",
+    "publisher": "Psychiatric Times",
+    "date": "2026-11-09",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000059/q22026pressrelease.htm",
-    "title": "Compass Pathways Announces Second Quarter and First Half 2026 Financial Results and Business Highlights (Form 8-K exhibit): COMP360 rolling NDA, final modules expected Q4 2026",
-    "publisher": "Compass Pathways via SEC EDGAR",
-    "date": "2026-08-05",
-    "accessed": "2026-09-13"
+    "url": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+    "title": "Is psilocybin getting closer to FDA approval for treatment-resistant depression?",
+    "publisher": "UTHealth Houston, Department of Psychiatry",
+    "date": "2026-11-27",
+    "accessed": "2026-12-04"
    },
    {
-    "url": "https://www.globenewswire.com/news-release/2026/08/10/3342145/0/en/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda.html",
-    "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA (Resilient Pharmaceuticals has resubmitted the midomafetamine NDA)",
-    "publisher": "MAPS via GlobeNewswire",
+    "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd",
+    "title": "MDMA-assisted therapy NDA resubmitted to FDA for PTSD",
+    "publisher": "HCPLive",
     "date": "2026-08-10",
-    "accessed": "2026-09-13"
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.clinicaltrialsarena.com/news/definium-dt120-psychedelic-gad-anxiety-phase-iii/",
+    "title": "Definium DT120 phase III GAD results; NDA filing planned for H1 2027",
+    "publisher": "Clinical Trials Arena",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
    }
   ],
-  "note": "Criterion: for each psilocybin, LSD or MDMA product approved in the window, read the approved labeling and any REMS; TRUE on the first approval that permits a retail or community pharmacy to dispense for use outside a healthcare setting. As of 2026-09-13 no such product is approved: Drugs@FDA searches for psilocybin, midomafetamine and lysergide return no results, FDA Novel Drug Approvals 2026 (current 2026-09-11) lists none, and REMS@FDA has no REMS for such a product. There is no approved labeling or REMS to read, so the proposition is not true as of checked_through. Pending: Compass COMP360 rolling NDA (final modules Q4 2026) and Resilient's midomafetamine NDA resubmitted August 2026. Scoring note: the criterion voids the item (condition unmet) if no such product is approved by the deadline; this outcome records only the state as of 2026-09-13.",
+  "note": "No psilocybin, LSD or MDMA drug product is FDA-approved as of 2026-12-04, so no label or REMS permits retail-pharmacy dispensing. Drugs@FDA (openFDA, updated 2026-12-04) has no product with these active ingredients and REMS@FDA lists no such REMS. Compass completed its COMP360 NDA on 2026-11-09 (decision pending); Resilient resubmitted the MDMA NDA in Aug 2026 (pending); Definium plans a DT120 NDA in H1 2027. The criterion's presupposition (at least one approval) is unmet today, which the registry treats as void rather than FALSE.",
   "resolver": "R1",
-  "resolved_at": "2026-09-13",
-  "version": 1
+  "resolved_at": "2026-12-04",
+  "version": 2
  },
  {
   "event_id": "E-0068",
@@ -5336,6 +5381,340 @@
   "note": "No Johnson & Johnson report shows a calendar-2026 Spravato figure as of 2026-09-14, so the threshold has not been met. Calendar year 2026 is not complete and the full-year figure publishes with the Q4 and 10-K reports in early 2027. Reported so far: Spravato worldwide sales of US$584 million in Q2 2026 (Q2 2025: US$414 million) and US$1,052 million for the six months to June 2026 (six months 2025: US$734 million), per the Q2 2026 earnings release of 2026-07-15. realized_value stays null because the named series has not yet published a calendar-2026 number. This says nothing about the later full-year figure.",
   "resolver": "R2",
   "resolved_at": "2026-09-13",
+  "version": 1
+ },
+ {
+  "event_id": "E-0138",
+  "state": "not_occurred",
+  "date": null,
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
+    "title": "Approved Risk Evaluation and Mitigation Strategies (REMS@FDA): no psilocybin, midomafetamine or lysergide REMS listed",
+    "publisher": "US Food and Drug Administration",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MIDOMAFETAMINE%22&limit=3",
+    "title": "openFDA Drugs@FDA query, active ingredient MIDOMAFETAMINE: no matches (same result for PSILOCYBIN and LYSERGIDE; data last updated 2026-12-04)",
+    "publisher": "US Food and Drug Administration (openFDA)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+    "title": "Is psilocybin getting closer to FDA approval for treatment-resistant depression?",
+    "publisher": "UTHealth Houston, Department of Psychiatry",
+    "date": "2026-11-27",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "The named series does not exist yet: no psychedelic-assisted therapy product is FDA-approved as of 2026-12-04, so REMS@FDA has no certified-site list to count (the only related REMS is Spravato, esketamine, which the criterion does not name). The count of sites certified for an approved product is therefore zero by construction; realized_value is left null because no list has published. No certified-centre list for a psychedelic medicine approved by another regulator was found; Australia and Czechia run prescriber-access schemes, not product approvals. Not checked regulator by regulator.",
+  "resolver": "R1",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0139",
+  "state": "occurred",
+  "date": "2021-11-01",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://www.stocktitan.net/news/ATAI/atai-life-sciences-announces-supportive-interim-data-from-first-8-omd9y31zsnpa.html",
+    "title": "atai Life Sciences Announces Supportive Interim Data from First 8-Patient Cohort of Phase 2a Trial for Novel Treatment of Cognitive Impairment Associated with Schizophrenia",
+    "publisher": "atai Life Sciences (GlobeNewswire via Stock Titan)",
+    "date": "2021-11-01",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.biospace.com/atai-life-sciences-announces-successful-outcome-of-phase-2a-biomarker-trial-of-rl-007-in-cognitive-impairment-associated-with-schizophrenia",
+    "title": "atai Life Sciences Announces Successful Outcome of Phase 2a Biomarker Trial of RL-007 in Cognitive Impairment Associated with Schizophrenia",
+    "publisher": "atai Life Sciences (GlobeNewswire via BioSpace)",
+    "date": "2021-12-14",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://cm.healio.com/news/psychiatry/20211214/schizophrenia-drug-improves-cognitive-function-in-phase-2a-trial",
+    "title": "Schizophrenia drug improves cognitive function in phase 2a trial",
+    "publisher": "Healio",
+    "date": "2021-12-14",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "Two sponsor releases report data from the trial. On 2021-11-01 atai announced interim data from the first 8-patient cohort (qEEG and ERP changes described as consistent with improved cognition, qualitative only, no figures). On 2021-12-14 atai announced topline results for all 32 patients (pro-cognitive profile, dose-related qEEG changes). The criterion asks for the first public report of data and does not exclude interim data, so the date is 2021-11-01. If only the full-trial readout counts, the date is 2021-12-14.",
+  "resolver": "R1",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0140",
+  "state": "occurred",
+  "date": "2026-02-26",
+  "checked_through": "2026-12-04",
+  "realized_value": 4,
+  "evidence": [
+   {
+    "url": "https://finviz.com/news/61429/atai-life-sciences-announces-positive-topline-data-from-part-2-of-beckley-psytechs-phase-2a-study-of-bpl-003-in-combination-with-ssris-for-treatment-resistant-depression",
+    "title": "atai Life Sciences Announces Positive Topline Data from Part 2 of Beckley Psytech's Phase 2a Study of BPL-003 in Combination with SSRIs for Treatment-Resistant Depression",
+    "publisher": "atai Life Sciences (GlobeNewswire via Finviz)",
+    "date": "2025-05-20",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://finviz.com/news/92838/atai-life-sciences-and-beckley-psytech-announce-positive-topline-results-from-the-phase-2b-study-of-bpl-003-in-patients-with-treatment-resistant-depression",
+    "title": "atai Life Sciences and Beckley Psytech Announce Positive Topline Results from the Phase 2b Study of BPL-003 in Patients with Treatment-Resistant Depression",
+    "publisher": "atai Life Sciences (GlobeNewswire via Finviz)",
+    "date": "2025-07-01",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://markets.financialcontent.com/clarkebroadcasting.mymotherlode/article/gnwcq-2025-7-25-recognify-life-sciences-provides-update-on-phase-2b-trial-of-inidascamine-in-patients-with-cognitive-impairment-associated-with-schizophrenia",
+    "title": "Recognify Life Sciences Provides Update on Phase 2b Trial of Inidascamine in Patients with Cognitive Impairment Associated with Schizophrenia",
+    "publisher": "Recognify Life Sciences / atai Life Sciences (GlobeNewswire via FinancialContent)",
+    "date": "2025-07-25",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.financialcontent.com/article/gnwcq-2026-2-26-ataibeckley-announces-positive-topline-results-from-an-exploratory-phase-2a-trial-of-emp-01-oral-r-mdma-in-social-anxiety-disorder",
+    "title": "AtaiBeckley Announces Positive Topline Results from an Exploratory Phase 2a Trial of EMP-01 (Oral R-MDMA) in Social Anxiety Disorder",
+    "publisher": "AtaiBeckley Inc. (GlobeNewswire via FinancialContent)",
+    "date": "2026-02-26",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002081043&type=8-K&dateb=&owner=include&count=40",
+    "title": "EDGAR 8-K index, AtaiBeckley Inc. (8-K of 2026-02-26, items 7.01 and 9.01)",
+    "publisher": "SEC EDGAR",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.biospace.com/press-releases/ataibeckley-doses-last-patient-in-vls-01-phase-2b-trd-study-plans-phase-3-in-major-depressive-disorder",
+    "title": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder (topline expected Q4 2026)",
+    "publisher": "AtaiBeckley Inc. (via BioSpace)",
+    "date": "2026-07-06",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "Four Phase 2 topline releases in the window, each a different trial: BPL-003 Phase 2a Part 2 (2025-05-20), BPL-003 Phase 2b (2025-07-01), inidascamine/RL-007 Phase 2b (2025-07-25, missed) and EMP-01 Phase 2a (2026-02-26, the fourth). Judgement call: the first is one open-label 12-patient cohort of a multi-part Phase 2a; the sponsor titled it topline data and it is not an extension study, so it is counted. If it is excluded as a partial readout the count is 3 and the event is not_occurred. VLS-01 Phase 2b topline was guided to Q4 2026, outside the window; OLE and Part 3 reports not counted.",
+  "resolver": "R1",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0141",
+  "state": "not_occurred",
+  "date": null,
+  "checked_through": "2026-12-04",
+  "realized_value": 1696000000,
+  "evidence": [
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm",
+    "title": "Johnson & Johnson Form 8-K (filed 2026-01-21), Exhibit 99.2: Q4 and full-year 2025 sales of key products",
+    "publisher": "SEC EDGAR / Johnson & Johnson",
+    "date": "2026-01-21",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm",
+    "title": "Johnson & Johnson Form 8-K (filed 2026-10-13), Exhibit 99.2: Q3 and nine-month 2026 sales of key products",
+    "publisher": "SEC EDGAR / Johnson & Johnson",
+    "date": "2026-10-13",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q3-2026-results-raises-2026-guidance",
+    "title": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance",
+    "publisher": "Johnson & Johnson",
+    "date": "2026-10-13",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "No full calendar year in J&J's product-sales tables shows Spravato worldwide sales above US$3bn. Full-year 2025: US$1,696M (2024: US$1,077M). Latest report (Q3 2026 8-K, 13 Oct 2026): Q3 2026 US$624M, nine months 2026 US$1,676M. Full-year 2026 is not yet reported (due January 2027). realized_value is the latest reported full calendar year (2025), the highest to date.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0142",
+  "state": "occurred",
+  "date": "2025-12-31",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250010",
+    "title": "Premarket Approval (PMA) database record P250010: Proliv Rx System, Neurolief Ltd., decision date 12/31/2025",
+    "publisher": "FDA (CDRH PMA database)",
+    "date": "2026-12-04",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250010B.pdf",
+    "title": "P250010 Summary of Safety and Effectiveness Data (Proliv Rx System)",
+    "publisher": "FDA (CDRH)",
+    "date": "2025-12-31",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.prnewswire.com/il/news-releases/neurolief-receives-fda-pma-approval-for-first-at-home-brain-neuromodulation-therapy-for-adults-whose-depression-was-not-adequately-improved-by-antidepressants-302658106.html",
+    "title": "Neurolief Receives FDA PMA Approval for First At-Home Brain Neuromodulation Therapy for Adults Whose Depression Was Not Adequately Improved by Antidepressants",
+    "publisher": "Neurolief via PR Newswire",
+    "date": "2026-01-12",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "FDA PMA database lists P250010 (Proliv Rx System, Neurolief Ltd., product code JXK), received 26 Mar 2025, decision date 31 Dec 2025. The approval order statement gives the intended use as adjunctive treatment of MDD in adults who failed at least one antidepressant, 'for use at home or in clinic', prescription only. The criterion dates the event on the FDA database decision date (31 Dec 2025); Neurolief announced it on 12 Jan 2026. The SSED PDF and the PR Newswire page were returned by search and not opened.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0143",
+  "state": "occurred",
+  "date": "2026-02-23",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-02/67767645-xfra-b72-wiederaufnahme-resumption-029.htm",
+    "title": "XFRA B72: Wiederaufnahme/Resumption (ATAIBECKLEY INC. O.N., US04650F1012, from 23.02.2026 18:58 CET)",
+    "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+    "date": "2026-02-23",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351183-xetr-us04650f1012-aussetzung-suspension-029.htm",
+    "title": "XETR US04650F1012: Aussetzung/Suspension (ATAIBECKLEY INC. O.N., until further notice)",
+    "publisher": "Xetra Newsboard (Deutsche Boerse) via FinanzNachrichten.de",
+    "date": "2026-01-05",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351182-xfra-b72-aussetzung-suspension-029.htm",
+    "title": "XFRA B72: Aussetzung/Suspension",
+    "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+    "date": "2026-01-05",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/newsroom/Xetra-Frankfurt-Newsboard/XETR-ISIN-Change-4882550",
+    "title": "XETR: ISIN Change (Atai Beckley N.V. NL0015000DX5 to AtaiBeckley Inc. US04650F1012, exchange 1:1)",
+    "publisher": "Deutsche Boerse (Xetra/Frankfurt Newsboard)",
+    "date": "2026-01-02",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "Frankfurt Stock Exchange (XFRA) notice of 23 Feb 2026: trading in ATAIBECKLEY INC. (B72, US04650F1012) resumed from 23.02.2026 18:58 CET, after XFRA and Xetra suspended it 'until further notice' on 5 Jan 2026 following the ISIN change. Thin: this is a venue notice (the secondary source in the criterion) read through an aggregator copy; the Deutsche Boerse original was not found. No AtaiBeckley press release on the resumption was found. An earlier resumption on another European venue (e.g. Tradegate) was searched for and not found, but cannot be excluded.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0144",
+  "state": "occurred",
+  "date": "2026-05-22",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-additions-20260522.pdf",
+    "title": "Russell US Indexes Reconstitution: Russell 3000 Index - Additions (preliminary list, 22 May 2026)",
+    "publisher": "FTSE Russell (LSEG)",
+    "date": "2026-05-22",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-begins-june-2026-semi-annual-russell-us-indexes-reconstitution",
+    "title": "FTSE Russell Begins June 2026 Semi-Annual Russell US Indexes Reconstitution",
+    "publisher": "FTSE Russell (LSEG)",
+    "date": "2026-05-22",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.stocktitan.net/news/ATAI/atai-beckley-to-join-the-russell-indexes-expanding-visibility-across-9ldxns89dgga.html",
+    "title": "AtaiBeckley to Join the Russell Indexes, Expanding Visibility Across U.S. Equity Markets",
+    "publisher": "AtaiBeckley via GlobeNewswire (StockTitan copy)",
+    "date": "2026-06-25",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "FTSE Russell's preliminary reconstitution list of 22 May 2026 names ATAIBECKLEY INC (ATAI) as a Russell 3000 addition; AtaiBeckley's 25 Jun 2026 release confirms addition to both the Russell 2000 and Russell 3000, effective 29 Jun 2026. Both are on the criterion's list: two additions after 20 Feb 2026. Date caveat: the 22 May list names only the Russell 3000; the Russell 2000 is first named in the 25 Jun release. If both must be named, the date is 2026-06-25. Not counted: NBI (Dec 2025), S&P Total Market, S&P Completion and CRSP (Mar 2026). No S&P 600/400 or MSCI addition found.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0145",
+  "state": "occurred",
+  "date": "2026-03-03",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://finviz.com/news/327953/ataibeckley-announces-successful-end-of-phase-2-meeting-for-bpl-003-in-treatment-resistant-depression",
+    "title": "AtaiBeckley Announces Successful End-of-Phase 2 Meeting for BPL-003 in Treatment-Resistant Depression",
+    "publisher": "AtaiBeckley via GlobeNewswire (Finviz copy)",
+    "date": "2026-03-03",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126008178/ef20066741_ex99-1.htm",
+    "title": "AtaiBeckley Inc. Form 8-K (filed 2026-03-06), Exhibit 99.1: fourth quarter and full year 2025 results and business update",
+    "publisher": "SEC EDGAR / AtaiBeckley Inc.",
+    "date": "2026-03-06",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://ir.ataibeckley.com/news-releases/news-release-details/ataibeckley-announces-successful-end-phase-2-meeting-bpl-003",
+    "title": "AtaiBeckley Announces Successful End-of-Phase 2 Meeting for BPL-003 in Treatment-Resistant Depression",
+    "publisher": "AtaiBeckley",
+    "date": "2026-03-03",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "AtaiBeckley's press release of 3 Mar 2026 reports the outcome of the End-of-Phase 2 meeting for BPL-003 and cites the minutes: they 'show that the FDA indicated support' for the proposed pivotal programme and advancement into Phase 3 in TRD, with feedback on design and safety-database size. The 6 Mar 2026 8-K exhibit repeats the outcome. The FDA minutes themselves are not public; the criterion asks for the sponsor's report. The company IR page was returned by search but no longer resolves; the Finviz copy and the 8-K exhibit were read.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
+  "version": 1
+ },
+ {
+  "event_id": "E-0146",
+  "state": "occurred",
+  "date": "2026-10-30",
+  "checked_through": "2026-12-04",
+  "realized_value": null,
+  "evidence": [
+   {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42957088&rettype=abstract&retmode=text",
+    "title": "PubMed record PMID 42957088: Reddy MS, et al. Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study. Brain Stimul. 2026 Nov-Dec;19(6):103247. Epub 2026 Oct 30",
+    "publisher": "PubMed (NCBI E-utilities)",
+    "date": "2026-10-30",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://doi.org/10.1016/j.brs.2026.103247",
+    "title": "Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study",
+    "publisher": "Brain Stimulation (Elsevier)",
+    "date": "2026-10-30",
+    "accessed": "2026-12-04"
+   },
+   {
+    "url": "https://finviz.com/news/360432/brainsway-presents-first-swift-accelerated-deep-tms-12-month-durability-data-at-clinical-tms-society-annual-meeting",
+    "title": "BrainsWay Presents First SWIFT Accelerated Deep TMS 12-Month Durability Data at Clinical TMS Society Annual Meeting",
+    "publisher": "BrainsWay via GlobeNewswire (Finviz copy)",
+    "date": "2026-06-09",
+    "accessed": "2026-12-04"
+   }
+  ],
+  "note": "PubMed PMID 42957088 (indexed for MEDLINE): Brain Stimulation 2026;19(6):103247, Epub 30 Oct 2026, reports 12-month durability of accelerated iTBS vs standard H1-coil deep TMS (BrainsWay authors); 65 of 89 parent-trial completers, HDRS-21 remission 83.3% vs 88.0% at 12 months. The abstract does not use the name SWIFT; the match rests on BrainsWay's 9 Jun 2026 release, which describes the SWIFT durability study with the same cohort (65 of 89, 73%). Date is the PubMed Epub date; the publisher page (DOI) redirected and its online date was not read.",
+  "resolver": "R2",
+  "resolved_at": "2026-12-04",
   "version": 1
  }
 ]

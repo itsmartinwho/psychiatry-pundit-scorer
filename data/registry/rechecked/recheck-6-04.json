@@ -1,0 +1,48 @@
+{
+ "rechecker": "X4",
+ "run": "recheck-6-2026-12-04",
+ "rechecks": [
+  {
+   "event_id": "E-0124",
+   "challenged": "state",
+   "argument": "Tried to make it true: looked for any FDA-approved psilocybin product whose dispensed prescriptions could reach classic-antidepressant volume. openFDA Drugs@FDA (data updated 2026-12-04) still returns no product with psilocybin as active ingredient, and the NDC directory has none. Compass completed its COMP360 NDA only on 2026-11-09 (Psychiatric Times, HCPLive); no approval is reported as of today and launch is guided to H1 2027. With no approved product, no calendar year through 2025 can show dispensed psilocybin prescriptions, so the ratio is 0 for every published year. Weak point that remains: the IQVIA NPA is a subscription series and nobody read its tables; the zero is an inference from the absence of an approved product, which I judge airtight. Recorded state stands.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0134",
+   "challenged": "state",
+   "argument": "Tried to make it true via Colorado and anything after 2026-09-14. Read the final act text of Colorado HB26-1325 (effective 2026-08-12): the limited regulated natural medicine sales licence may transfer product to a participant 'only for purposes of consumption during a facilitated administration session' at the co-located healing center, and 'administration session' stays under facilitator supervision. So it is a supervised-use sale, excluded by the criterion. Checked later developments: MAPS Q3 2026 legislative wrap-up (2026-10-06) lists only research and trigger laws (Louisiana SB 43, California budget funding); November 2026 ballots carried no psychedelic access measure (Idaho HJR 4 rejected, Oregon local bans, Alaska initiative did not qualify). No federal or state licence to buy for unsupervised use was found as of 2026-12-04. Recorded state stands.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0139",
+   "challenged": "date",
+   "argument": "Attacked the date both ways. Earlier: SEC full-text search of atai filings (June-Dec 2021) for RL-007 with 'interim' returns only the IPO prospectus, 10-Qs and a 2021-11-15 8-K, no data release before November (hit list read, filings not opened); ClinicalTrials.gov NCT04822883 started 2021-04-26, completed 2021-10-28 and has no results posted, so it fixes no earlier date. The 2021-11-01 release (opened via Stock Titan copy, 9:00 AM EDT) is the first sponsor report. Later: the release gives no figures, only that qEEG and ERP in the first 8 patients showed changes consistent with improved cognition; one could argue that is not 'data' and the date is 2021-12-14 (32-patient topline). But the criterion excludes only timing, enrolment and completion announcements, and the release reports a direction of result from trial patients under the title 'interim data'. State is not in doubt on either reading. Recorded date stands; 2021-12-14 is the fallback if interim qualitative data are ruled out.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0142",
+   "challenged": "date",
+   "argument": "Attacked the date and the home-use element. openFDA PMA database (updated 2026-11-23): P250010, ProlivRx System, Neurolief Ltd., received 2025-03-26, decision 2025-12-31, code APPR; approval order statement says 'for use at home or in clinic'. Searching all Neurolief records gives one PMA and two 510(k)s: K203419 (2021-02-16) and K212106 (2021-08-02), both trade name 'Relivion', product code PCC, the migraine stimulator. An earlier date would need those to count as ProlivRx; they are a differently named product on a different regulation, and the criterion asks for an authorization for ProlivRx, so they do not move the date. The FDA accessdata page itself refused automated fetches (HTTP 400); the openFDA export of the same database was read instead, and the SSED snippet gives notice of approval 2025-12-31. Recorded state and date stand.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0143",
+   "challenged": "date",
+   "argument": "Attacked the date and the thin evidence. Opened the Frankfurt notice copy (FinanzNachrichten, published 2026-02-23 19:03): ATAIBECKLEY INC. O.N., B72, US04650F1012, resumed 'from 23.02.2026 18:58 CET'. Opened the Xetra suspension notice of 2026-01-05 (until further notice). Searched for an earlier resumption on Xetra, Tradegate, gettex, Stuttgart or Lang & Schwarz and for an AtaiBeckley statement: none found; the adjacent notice IDs hold no Xetra resumption for this ISIN. A wallstreet-online thread shows holders still unable to trade on 2026-02-06 and one user reporting shares tradable at Trade Republic only from 2026-03-04, which argues against an earlier date, not for one. Remaining weakness: no issuer release and no Deutsche Boerse original, only a venue notice via an aggregator, which the criterion accepts as a secondary source. Recorded state and date stand.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0146",
+   "challenged": "date",
+   "argument": "Attacked the match, an earlier paper, and the date. PubMed PMID 42957088 (MEDLINE, RCT): Brain Stimul 19(6):103247, 12-month durability of accelerated iTBS vs standard H1-coil deep TMS, 65 of 89 parent-trial completers, BrainsWay authors; this matches BrainsWay's SWIFT durability release of 2026-06-09. Earlier papers from the same trial (PMIDs 41672280, 41781301, 42628575; Feb, Mar, Aug 2026) report week-6 or suicidality outcomes, not 12-month data. Date: PubMed Epub, Europe PMC and OpenAlex all give 2026-10-30. Two hints of 2026-10-29: the PubMed record was created 2026-10-29 20:33 (NLM time) and Crossref lists the version-of-record licence start as 2026-10-29. The publisher page refused fetches (HTTP 403), so its 'available online' date was not read. The criterion names PubMed as the source, so the recorded date stands; a one-day earlier publisher date cannot be excluded.",
+   "verdict": "upheld",
+   "corrected": null
+  }
+ ]
+}

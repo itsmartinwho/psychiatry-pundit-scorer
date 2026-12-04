@@ -1,0 +1,62 @@
+{
+ "rechecker": "X3",
+ "run": "recheck-6-2026-12-04",
+ "rechecks": [
+  {
+   "event_id": "E-0050",
+   "challenged": "criterion",
+   "argument": "Argued a national payer already covers accelerated TMS. Checked 2026-12-04: Aetna CPB 0469 (last review 2026-07-17) and Evernorth EN0383 (eff. 2026-03-15) still list accelerated TMS/SAINT as experimental; the TRICARE West policy key (rev. 2026-08-25) lists SAINT as not covered; BrainsWay's 2026-10-13 release names no national payer; no pilot or network deal found. But BCBS Federal Employee Program policy 2.01.50 (annual effective date 2026-01-01, wording from the Dec 2021 revision), a nationwide plan the outcome does not address, says theta burst TMS 'may be considered medically necessary' for MDD and its Policy Guidelines say it 'may be administered using an accelerated protocol', naming SAINT (10 daily sessions, 5 days), with no accelerated exclusion. On its face this may meet clause (a) and would pre-date the statement; yet it names no site of service, and regional Blues with the same text exclude accelerated TMS. Needs a ruling. Optum's behavioral policy was not openable.",
+   "verdict": "escalated",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0067",
+   "challenged": "state",
+   "argument": "Argued that a psilocybin, LSD or MDMA product was approved with retail dispensing. Checked 2026-12-04: openFDA Drugs@FDA (last updated 2026-12-04) returns no product for psilocybin, midomafetamine or lysergide and no Compass, Resilient or Lykos application, while the esketamine control returns NDA 211243; the openFDA label set has none; the REMS@FDA list contains none of these names (Spravato is present). Compass's SEC filings since the NDA was completed on 2026-11-09 show no approval 8-K (the 2026-11-30 8-K is an officer change), and news searches find no FDA action on COMP360 or on the MDMA resubmission of August 2026. No approval exists, so no label or REMS permits retail dispensing. The recorded state stands; the presupposition (at least one approval) is still unmet, as the note says.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0072",
+   "challenged": "state",
+   "argument": "Argued that the DEA registered Craker or a UMass Amherst facility after the September check. Checked 2026-12-04: the Federal Register API for DEA documents naming 'Craker' or 'University of Massachusetts' with marihuana or bulk manufacturer returns nothing after 2020 (latest hits are the 2019 application notices and the 2020 cultivation rule; the 2009 denial stands); the DEA Diversion bulk-manufacturer Notice of Registration list, 2019 through its latest entry of 2026-11-09, has no UMass, Amherst or Craker entry. No registration was issued. Recorded state stands.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0078",
+   "challenged": "state",
+   "argument": "Argued that the FDA approved midomafetamine for PTSD since the 2026-09-14 check. Checked 2026-12-04: openFDA Drugs@FDA (last updated 2026-12-04) has no midomafetamine or MDMA product and no Resilient or Lykos application; the openFDA label set has none; the REMS@FDA list has no midomafetamine REMS. Searches find only the August 2026 resubmission (MAPS 2026-08-10, HCPLive, Psychedelic Alpha), with no action date, approval or second complete response reported since. With no approval there is no labeling or REMS to read, so the event is still unresolved under the criterion, which the registry records as not_occurred with a null date. That stands as of today.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0082",
+   "challenged": "evidence",
+   "argument": "Argued all three were reported accepted. MAPS's own posts: FDA agreed to Expanded Access (release 2020-01-17). On 2021-04-16 MAPS posted that FDA granted its formal-dispute appeal on the therapist study MT2, 'agreeing on all counts', including that 'clinical investigators should not be required to have a doctoral level degree'; the 2021-05-12 release repeats 'appropriate investigator qualifications' and says MAPS had sought master's-level licensed lead facilitators. The recorded note says MAPS reports the opposite of acceptance on credentials, citing only the 2020 release; it misses the 2021 posts. Read across posts, all three were reported accepted by 2021-04-16. Against: the credential win is scoped to MT2, the May 2021 release still calls qualifications 'an ongoing issue ... across studies', I found no report that the Expanded Access doctorate rule was lifted, and no single MAPS statement names all three. The criterion is ambiguous on scope and on separate reports.",
+   "verdict": "escalated",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0098",
+   "challenged": "state",
+   "argument": "Argued that the Elumina topline was reported in Q4 2026 as guided. Checked 2026-12-04: ClinicalTrials.gov NCT06524830 is Completed (primary completion 2026-07-30, study completion 2026-10-16, last update posted 2026-10-30) with no results posted; Lilly, owner since 2026-09-11, does not mention VLS-01 or any DMT readout in its Q3 release of 2026-10-29; repeated searches for a VLS-01/Elumina topline, publication or abstract return only the 2026-07-06 last-patient-dosed release and its Q4 2026 guidance. ir.atai.com no longer resolves, so the former sponsor site could not be read. No topline result is public. Recorded state stands; the guided window runs to 2026-12-31, so recheck soon.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0109",
+   "challenged": "state",
+   "argument": "Argued that the sponsor reported the primary endpoint (MADRS change at day 29) as met. Checked 2026-12-04: ClinicalTrials.gov NCT06524830 shows the trial Completed (last update posted 2026-10-30) with no results posting; Lilly's Q3 release of 2026-10-29 names the AtaiBeckley acquisition but no VLS-01 data; searches for a topline release, publication or conference report of the primary endpoint, met or missed, find nothing after the 2026-07-06 last-patient-dosed release. No primary-endpoint result in either direction has been reported, so neither TRUE nor the sponsor-reported-miss branch applies. Recorded state stands as of today.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0111",
+   "challenged": "state",
+   "argument": "Argued that a named body published a first-line psychedelic listing. Checked 2026-12-04: the VA/DoD MDD guideline page still shows the 2022 version (page updated 2025-11-14), whose work group recommended against psilocybin and MDMA outside trials; searches show the VA/DoD PTSD guideline neutral on psychedelics and negative on MDMA; CANMAT's 2023 MDD update and its psychedelics task force keep psilocybin to trials or special access; searches find no 2026 APA practice guideline, NICE guideline or WFSBP guideline listing a psychedelic first-line. The 2026 Monash/NHMRC MDMA guideline and the 2024 EPA paper are not from named bodies and place the treatment after first-line failure. No psychedelic is FDA-approved, which makes a first-line listing implausible. Recorded state stands.",
+   "verdict": "upheld",
+   "corrected": null
+  }
+ ]
+}

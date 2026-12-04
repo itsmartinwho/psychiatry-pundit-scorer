@@ -1,0 +1,3392 @@
+{
+ "gate_version": "1.0.0",
+ "model": "jev-latest",
+ "threshold": 0.1,
+ "scores": {
+  "angermayer-0198": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0199": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0200": {
+   "gate": 0.08,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0201": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0202": {
+   "gate": 0.34,
+   "p_admit": 0.19,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0203": {
+   "gate": 0.13,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0204": {
+   "gate": 0.08,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0205": {
+   "gate": 0.4,
+   "p_admit": 0.45,
+   "choice": "ADMIT"
+  },
+  "angermayer-0206": {
+   "gate": 0.23,
+   "p_admit": 0.27,
+   "choice": "VAGUE"
+  },
+  "angermayer-0207": {
+   "gate": 0.07,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0208": {
+   "gate": 0.14,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0209": {
+   "gate": 0.18,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0210": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0211": {
+   "gate": 0.24,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0212": {
+   "gate": 0.09,
+   "p_admit": 0.08,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0213": {
+   "gate": 0.1,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0214": {
+   "gate": 0.18,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "angermayer-0215": {
+   "gate": 0.27,
+   "p_admit": 0.17,
+   "choice": "VAGUE"
+  },
+  "angermayer-0216": {
+   "gate": 0.22,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0217": {
+   "gate": 0.2,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0218": {
+   "gate": 0.25,
+   "p_admit": 0.32,
+   "choice": "CONTROL"
+  },
+  "angermayer-0219": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0220": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0221": {
+   "gate": 0.22,
+   "p_admit": 0.14,
+   "choice": "CONTROL"
+  },
+  "angermayer-0222": {
+   "gate": 0.36,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "angermayer-0223": {
+   "gate": 0.18,
+   "p_admit": 0.07,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0224": {
+   "gate": 0.44,
+   "p_admit": 0.35,
+   "choice": "VAGUE"
+  },
+  "angermayer-0225": {
+   "gate": 0.41,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0226": {
+   "gate": 0.44,
+   "p_admit": 0.29,
+   "choice": "NORMATIVE"
+  },
+  "angermayer-0227": {
+   "gate": 0.19,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0228": {
+   "gate": 0.15,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0229": {
+   "gate": 0.08,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0230": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0231": {
+   "gate": 0.18,
+   "p_admit": 0.06,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0232": {
+   "gate": 0.3,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "angermayer-0233": {
+   "gate": 0.43,
+   "p_admit": 0.16,
+   "choice": "VAGUE"
+  },
+  "angermayer-0234": {
+   "gate": 0.12,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0235": {
+   "gate": 0.12,
+   "p_admit": 0.11,
+   "choice": "CONTROL"
+  },
+  "angermayer-0236": {
+   "gate": 0.24,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0237": {
+   "gate": 0.12,
+   "p_admit": 0.12,
+   "choice": "CONTROL"
+  },
+  "angermayer-0238": {
+   "gate": 0.27,
+   "p_admit": 0.27,
+   "choice": "VAGUE"
+  },
+  "angermayer-0239": {
+   "gate": 0.32,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "angermayer-0240": {
+   "gate": 0.28,
+   "p_admit": 0.24,
+   "choice": "VAGUE"
+  },
+  "angermayer-0241": {
+   "gate": 0.22,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0242": {
+   "gate": 0.1,
+   "p_admit": 0.06,
+   "choice": "NORMATIVE"
+  },
+  "angermayer-0243": {
+   "gate": 0.11,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0244": {
+   "gate": 0.32,
+   "p_admit": 0.22,
+   "choice": "VAGUE"
+  },
+  "angermayer-0245": {
+   "gate": 0.18,
+   "p_admit": 0.17,
+   "choice": "VAGUE"
+  },
+  "angermayer-0246": {
+   "gate": 0.21,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0247": {
+   "gate": 0.25,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "angermayer-0248": {
+   "gate": 0.61,
+   "p_admit": 0.42,
+   "choice": "VAGUE"
+  },
+  "angermayer-0249": {
+   "gate": 0.68,
+   "p_admit": 0.61,
+   "choice": "ADMIT"
+  },
+  "angermayer-0250": {
+   "gate": 0.5,
+   "p_admit": 0.57,
+   "choice": "ADMIT"
+  },
+  "angermayer-0251": {
+   "gate": 0.2,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0252": {
+   "gate": 0.26,
+   "p_admit": 0.23,
+   "choice": "VAGUE"
+  },
+  "angermayer-0253": {
+   "gate": 0.35,
+   "p_admit": 0.29,
+   "choice": "VAGUE"
+  },
+  "angermayer-0254": {
+   "gate": 0.1,
+   "p_admit": 0.05,
+   "choice": "CONTROL"
+  },
+  "angermayer-0255": {
+   "gate": 0.21,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0256": {
+   "gate": 0.11,
+   "p_admit": 0.03,
+   "choice": "CONTROL"
+  },
+  "angermayer-0257": {
+   "gate": 0.13,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0258": {
+   "gate": 0.19,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0259": {
+   "gate": 0.15,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0260": {
+   "gate": 0.22,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0261": {
+   "gate": 0.14,
+   "p_admit": 0.17,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0262": {
+   "gate": 0.68,
+   "p_admit": 0.45,
+   "choice": "ADMIT"
+  },
+  "angermayer-0263": {
+   "gate": 0.37,
+   "p_admit": 0.52,
+   "choice": "ADMIT"
+  },
+  "angermayer-0264": {
+   "gate": 0.29,
+   "p_admit": 0.27,
+   "choice": "VAGUE"
+  },
+  "angermayer-0265": {
+   "gate": 0.29,
+   "p_admit": 0.36,
+   "choice": "ADMIT"
+  },
+  "angermayer-0266": {
+   "gate": 0.24,
+   "p_admit": 0.29,
+   "choice": "ADMIT"
+  },
+  "angermayer-0267": {
+   "gate": 0.22,
+   "p_admit": 0.2,
+   "choice": "CONTROL"
+  },
+  "angermayer-0268": {
+   "gate": 0.43,
+   "p_admit": 0.25,
+   "choice": "VAGUE"
+  },
+  "angermayer-0269": {
+   "gate": 0.14,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0270": {
+   "gate": 0.11,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0271": {
+   "gate": 0.08,
+   "p_admit": 0.08,
+   "choice": "CONTROL"
+  },
+  "angermayer-0272": {
+   "gate": 0.26,
+   "p_admit": 0.17,
+   "choice": "VAGUE"
+  },
+  "angermayer-0273": {
+   "gate": 0.83,
+   "p_admit": 0.97,
+   "choice": "ADMIT"
+  },
+  "angermayer-0274": {
+   "gate": 0.32,
+   "p_admit": 0.16,
+   "choice": "VAGUE"
+  },
+  "angermayer-0275": {
+   "gate": 0.32,
+   "p_admit": 0.25,
+   "choice": "VAGUE"
+  },
+  "angermayer-0276": {
+   "gate": 0.37,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "angermayer-0277": {
+   "gate": 0.24,
+   "p_admit": 0.23,
+   "choice": "KNOWN"
+  },
+  "angermayer-0278": {
+   "gate": 0.25,
+   "p_admit": 0.46,
+   "choice": "ADMIT"
+  },
+  "angermayer-0279": {
+   "gate": 0.18,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0280": {
+   "gate": 0.42,
+   "p_admit": 0.24,
+   "choice": "VAGUE"
+  },
+  "angermayer-0281": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0282": {
+   "gate": 0.6,
+   "p_admit": 0.34,
+   "choice": "REPORT"
+  },
+  "angermayer-0283": {
+   "gate": 0.13,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0284": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0285": {
+   "gate": 0.15,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0286": {
+   "gate": 0.18,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0287": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0288": {
+   "gate": 0.18,
+   "p_admit": 0.1,
+   "choice": "CONTROL"
+  },
+  "angermayer-0289": {
+   "gate": 0.19,
+   "p_admit": 0.18,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0290": {
+   "gate": 0.32,
+   "p_admit": 0.31,
+   "choice": "ADMIT"
+  },
+  "angermayer-0291": {
+   "gate": 0.4,
+   "p_admit": 0.36,
+   "choice": "VAGUE"
+  },
+  "angermayer-0292": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0293": {
+   "gate": 0.15,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0294": {
+   "gate": 0.08,
+   "p_admit": 0.07,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0295": {
+   "gate": 0.18,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0296": {
+   "gate": 0.25,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0297": {
+   "gate": 0.13,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0298": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0299": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0300": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0301": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0302": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0303": {
+   "gate": 0.07,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0304": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0305": {
+   "gate": 0.13,
+   "p_admit": 0.05,
+   "choice": "SATIRE"
+  },
+  "angermayer-0306": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0307": {
+   "gate": 0.1,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0308": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0309": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0310": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "angermayer-0311": {
+   "gate": 0.32,
+   "p_admit": 0.21,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0312": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0313": {
+   "gate": 0.11,
+   "p_admit": 0.04,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0314": {
+   "gate": 0.13,
+   "p_admit": 0.03,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0315": {
+   "gate": 0.18,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0316": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0317": {
+   "gate": 0.15,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0318": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0319": {
+   "gate": 0.23,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0320": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0321": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0322": {
+   "gate": 0.29,
+   "p_admit": 0.33,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0323": {
+   "gate": 0.25,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0324": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0325": {
+   "gate": 0.14,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0326": {
+   "gate": 0.17,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0327": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0328": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0329": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0330": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0331": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0332": {
+   "gate": 0.15,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0333": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0334": {
+   "gate": 0.08,
+   "p_admit": 0.08,
+   "choice": "CONTROL"
+  },
+  "angermayer-0335": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0336": {
+   "gate": 0.06,
+   "p_admit": 0.09,
+   "choice": "CONTROL"
+  },
+  "angermayer-0337": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0338": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0339": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0340": {
+   "gate": 0.14,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0341": {
+   "gate": 0.13,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0342": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0343": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0344": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0345": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0346": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0347": {
+   "gate": 0.26,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0350": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0351": {
+   "gate": 0.14,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0352": {
+   "gate": 0.11,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0353": {
+   "gate": 0.16,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0354": {
+   "gate": 0.11,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0355": {
+   "gate": 0.18,
+   "p_admit": 0.33,
+   "choice": "CONTROL"
+  },
+  "angermayer-0356": {
+   "gate": 0.06,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0357": {
+   "gate": 0.17,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0358": {
+   "gate": 0.07,
+   "p_admit": 0.06,
+   "choice": "CONTROL"
+  },
+  "angermayer-0359": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0360": {
+   "gate": 0.27,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0363": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0364": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0366": {
+   "gate": 0.12,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0367": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0368": {
+   "gate": 0.17,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0369": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0370": {
+   "gate": 0.21,
+   "p_admit": 0.29,
+   "choice": "CONTROL"
+  },
+  "angermayer-0371": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0372": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0373": {
+   "gate": 0.43,
+   "p_admit": 0.24,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0374": {
+   "gate": 0.13,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0375": {
+   "gate": 0.27,
+   "p_admit": 0.17,
+   "choice": "VAGUE"
+  },
+  "angermayer-0377": {
+   "gate": 0.05,
+   "p_admit": 0.04,
+   "choice": "CONTROL"
+  },
+  "angermayer-0378": {
+   "gate": 0.13,
+   "p_admit": 0.06,
+   "choice": "CONTROL"
+  },
+  "angermayer-0379": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0380": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0381": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0383": {
+   "gate": 0.1,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0384": {
+   "gate": 0.27,
+   "p_admit": 0.32,
+   "choice": "CONTROL"
+  },
+  "angermayer-0385": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0386": {
+   "gate": 0.2,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0387": {
+   "gate": 0.09,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0388": {
+   "gate": 0.17,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0389": {
+   "gate": 0.08,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0390": {
+   "gate": 0.2,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0391": {
+   "gate": 0.09,
+   "p_admit": 0.15,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0392": {
+   "gate": 0.32,
+   "p_admit": 0.4,
+   "choice": "CONTROL"
+  },
+  "angermayer-0393": {
+   "gate": 0.3,
+   "p_admit": 0.15,
+   "choice": "VAGUE"
+  },
+  "angermayer-0394": {
+   "gate": 0.17,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "angermayer-0395": {
+   "gate": 0.09,
+   "p_admit": 0.09,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0396": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0397": {
+   "gate": 0.08,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0398": {
+   "gate": 0.1,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "angermayer-0399": {
+   "gate": 0.07,
+   "p_admit": 0.03,
+   "choice": "CONTROL"
+  },
+  "angermayer-0400": {
+   "gate": 0.26,
+   "p_admit": 0.2,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0401": {
+   "gate": 0.64,
+   "p_admit": 0.46,
+   "choice": "ADMIT"
+  },
+  "angermayer-0402": {
+   "gate": 0.25,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0403": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0404": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0405": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0406": {
+   "gate": 0.31,
+   "p_admit": 0.21,
+   "choice": "VAGUE"
+  },
+  "angermayer-0407": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0408": {
+   "gate": 0.09,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0409": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0410": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0411": {
+   "gate": 0.11,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0412": {
+   "gate": 0.3,
+   "p_admit": 0.25,
+   "choice": "VAGUE"
+  },
+  "angermayer-0413": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0414": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0415": {
+   "gate": 0.53,
+   "p_admit": 0.32,
+   "choice": "ADMIT"
+  },
+  "angermayer-0416": {
+   "gate": 0.43,
+   "p_admit": 0.4,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0417": {
+   "gate": 0.14,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0418": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0419": {
+   "gate": 0.17,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0420": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0421": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0422": {
+   "gate": 0.14,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0423": {
+   "gate": 0.25,
+   "p_admit": 0.1,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0424": {
+   "gate": 0.14,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0425": {
+   "gate": 0.17,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0426": {
+   "gate": 0.09,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0427": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0428": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0429": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0430": {
+   "gate": 0.08,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0431": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0432": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0434": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0435": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0436": {
+   "gate": 0.16,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0437": {
+   "gate": 0.09,
+   "p_admit": 0.06,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0438": {
+   "gate": 0.15,
+   "p_admit": 0.08,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0439": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0440": {
+   "gate": 0.16,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0441": {
+   "gate": 0.08,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0442": {
+   "gate": 0.08,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0443": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0444": {
+   "gate": 0.22,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0445": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0446": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0447": {
+   "gate": 0.13,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0448": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0449": {
+   "gate": 0.24,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "angermayer-0450": {
+   "gate": 0.14,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0451": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0452": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0453": {
+   "gate": 0.15,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0454": {
+   "gate": 0.18,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0455": {
+   "gate": 0.16,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0456": {
+   "gate": 0.27,
+   "p_admit": 0.17,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0457": {
+   "gate": 0.33,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0458": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0459": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0460": {
+   "gate": 0.15,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0461": {
+   "gate": 0.21,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0462": {
+   "gate": 0.16,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0463": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "angermayer-0464": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0465": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0466": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0467": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0468": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0469": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0470": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0471": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0472": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0473": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0474": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0476": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0477": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0478": {
+   "gate": 0.15,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0479": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0480": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0481": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0482": {
+   "gate": 0.23,
+   "p_admit": 0.08,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0483": {
+   "gate": 0.07,
+   "p_admit": 0.02,
+   "choice": "CONTROL"
+  },
+  "angermayer-0484": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0485": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0486": {
+   "gate": 0.27,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "angermayer-0487": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0488": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0489": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0490": {
+   "gate": 0.2,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0491": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0492": {
+   "gate": 0.16,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0493": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0494": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "angermayer-0495": {
+   "gate": 0.17,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0496": {
+   "gate": 0.27,
+   "p_admit": 0.2,
+   "choice": "VAGUE"
+  },
+  "angermayer-0498": {
+   "gate": 0.19,
+   "p_admit": 0.16,
+   "choice": "VAGUE"
+  },
+  "angermayer-0499": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0500": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0501": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0502": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0503": {
+   "gate": 0.07,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0504": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0505": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0506": {
+   "gate": 0.25,
+   "p_admit": 0.17,
+   "choice": "CONTROL"
+  },
+  "angermayer-0507": {
+   "gate": 0.19,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0508": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0509": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0510": {
+   "gate": 0.12,
+   "p_admit": 0.03,
+   "choice": "KNOWN"
+  },
+  "angermayer-0511": {
+   "gate": 0.17,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0512": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0513": {
+   "gate": 0.02,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0514": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0515": {
+   "gate": 0.21,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "angermayer-0516": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0517": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0518": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0519": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0520": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0522": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0523": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0524": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0525": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0526": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0527": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0528": {
+   "gate": 0.13,
+   "p_admit": 0.1,
+   "choice": "CONTROL"
+  },
+  "angermayer-0529": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0530": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0531": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0532": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0533": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0534": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0536": {
+   "gate": 0.06,
+   "p_admit": 0.03,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0537": {
+   "gate": 0.44,
+   "p_admit": 0.36,
+   "choice": "VAGUE"
+  },
+  "angermayer-0538": {
+   "gate": 0.3,
+   "p_admit": 0.37,
+   "choice": "CONTROL"
+  },
+  "angermayer-0539": {
+   "gate": 0.16,
+   "p_admit": 0.07,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0540": {
+   "gate": 0.25,
+   "p_admit": 0.11,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0542": {
+   "gate": 0.09,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0543": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0544": {
+   "gate": 0.06,
+   "p_admit": 0.02,
+   "choice": "CONTROL"
+  },
+  "angermayer-0545": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0546": {
+   "gate": 0.13,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0547": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0548": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0549": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0550": {
+   "gate": 0.13,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0551": {
+   "gate": 0.59,
+   "p_admit": 0.52,
+   "choice": "ADMIT"
+  },
+  "angermayer-0552": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0553": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0554": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0557": {
+   "gate": 0.3,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0558": {
+   "gate": 0.09,
+   "p_admit": 0.04,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0559": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0561": {
+   "gate": 0.17,
+   "p_admit": 0.14,
+   "choice": "REPORT"
+  },
+  "angermayer-0562": {
+   "gate": 0.39,
+   "p_admit": 0.3,
+   "choice": "VAGUE"
+  },
+  "angermayer-0563": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0564": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0565": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0566": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0567": {
+   "gate": 0.09,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0568": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0569": {
+   "gate": 0.08,
+   "p_admit": 0.08,
+   "choice": "CONTROL"
+  },
+  "angermayer-0570": {
+   "gate": 0.69,
+   "p_admit": 0.37,
+   "choice": "VAGUE"
+  },
+  "angermayer-0571": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0573": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0574": {
+   "gate": 0.3,
+   "p_admit": 0.47,
+   "choice": "ADMIT"
+  },
+  "angermayer-0575": {
+   "gate": 0.34,
+   "p_admit": 0.36,
+   "choice": "ADMIT"
+  },
+  "angermayer-0576": {
+   "gate": 0.09,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0577": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0578": {
+   "gate": 0.29,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "angermayer-0579": {
+   "gate": 0.14,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0580": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0581": {
+   "gate": 0.17,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0583": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0584": {
+   "gate": 0.08,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0585": {
+   "gate": 0.19,
+   "p_admit": 0.17,
+   "choice": "VAGUE"
+  },
+  "angermayer-0586": {
+   "gate": 0.25,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0587": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "angermayer-0588": {
+   "gate": 0.23,
+   "p_admit": 0.09,
+   "choice": "CONTROL"
+  },
+  "angermayer-0589": {
+   "gate": 0.2,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0590": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0591": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0592": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0594": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0595": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0596": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0597": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0598": {
+   "gate": 0.7,
+   "p_admit": 0.38,
+   "choice": "VAGUE"
+  },
+  "angermayer-0599": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0600": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0601": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0602": {
+   "gate": 0.17,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "angermayer-0603": {
+   "gate": 0.23,
+   "p_admit": 0.12,
+   "choice": "VAGUE"
+  },
+  "angermayer-0605": {
+   "gate": 0.28,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "angermayer-0606": {
+   "gate": 0.42,
+   "p_admit": 0.26,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0608": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0609": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "CONTROL"
+  },
+  "angermayer-0610": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0611": {
+   "gate": 0.14,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0612": {
+   "gate": 0.24,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0613": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0614": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0615": {
+   "gate": 0.73,
+   "p_admit": 0.71,
+   "choice": "ADMIT"
+  },
+  "angermayer-0616": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0617": {
+   "gate": 0.13,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0618": {
+   "gate": 0.07,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0619": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0620": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0621": {
+   "gate": 0.6,
+   "p_admit": 0.61,
+   "choice": "ADMIT"
+  },
+  "angermayer-0622": {
+   "gate": 0.14,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0623": {
+   "gate": 0.65,
+   "p_admit": 0.6,
+   "choice": "ADMIT"
+  },
+  "angermayer-0624": {
+   "gate": 0.1,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0627": {
+   "gate": 0.63,
+   "p_admit": 0.55,
+   "choice": "ADMIT"
+  },
+  "angermayer-0628": {
+   "gate": 0.18,
+   "p_admit": 0.15,
+   "choice": "VAGUE"
+  },
+  "angermayer-0629": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0630": {
+   "gate": 0.13,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0631": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0632": {
+   "gate": 0.28,
+   "p_admit": 0.17,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0633": {
+   "gate": 0.12,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0634": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0635": {
+   "gate": 0.19,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0636": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0637": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0638": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0639": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0640": {
+   "gate": 0.13,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "angermayer-0641": {
+   "gate": 0.34,
+   "p_admit": 0.06,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0642": {
+   "gate": 0.14,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0643": {
+   "gate": 0.23,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0644": {
+   "gate": 0.17,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0645": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0646": {
+   "gate": 0.79,
+   "p_admit": 0.71,
+   "choice": "ADMIT"
+  },
+  "angermayer-0647": {
+   "gate": 0.19,
+   "p_admit": 0.18,
+   "choice": "NORMATIVE"
+  },
+  "angermayer-0648": {
+   "gate": 0.42,
+   "p_admit": 0.5,
+   "choice": "ADMIT"
+  },
+  "angermayer-0650": {
+   "gate": 0.25,
+   "p_admit": 0.07,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0651": {
+   "gate": 0.16,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0652": {
+   "gate": 0.2,
+   "p_admit": 0.08,
+   "choice": "REPORT"
+  },
+  "angermayer-0654": {
+   "gate": 0.07,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0656": {
+   "gate": 0.39,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0657": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0658": {
+   "gate": 0.3,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "angermayer-0659": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0660": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0661": {
+   "gate": 0.08,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0662": {
+   "gate": 0.16,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0663": {
+   "gate": 0.52,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0664": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0665": {
+   "gate": 0.28,
+   "p_admit": 0.21,
+   "choice": "VAGUE"
+  },
+  "angermayer-0666": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0667": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0668": {
+   "gate": 0.19,
+   "p_admit": 0.3,
+   "choice": "NORMATIVE"
+  },
+  "angermayer-0669": {
+   "gate": 0.44,
+   "p_admit": 0.58,
+   "choice": "ADMIT"
+  },
+  "angermayer-0670": {
+   "gate": 0.34,
+   "p_admit": 0.19,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0671": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0672": {
+   "gate": 0.12,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0673": {
+   "gate": 0.33,
+   "p_admit": 0.21,
+   "choice": "REPORT"
+  },
+  "angermayer-0674": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0675": {
+   "gate": 0.23,
+   "p_admit": 0.1,
+   "choice": "CONTROL"
+  },
+  "angermayer-0676": {
+   "gate": 0.69,
+   "p_admit": 0.44,
+   "choice": "ADMIT"
+  },
+  "angermayer-0677": {
+   "gate": 0.15,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0678": {
+   "gate": 0.43,
+   "p_admit": 0.28,
+   "choice": "REPORT"
+  },
+  "angermayer-0680": {
+   "gate": 0.08,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "angermayer-0681": {
+   "gate": 0.45,
+   "p_admit": 0.23,
+   "choice": "VAGUE"
+  },
+  "angermayer-0682": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0683": {
+   "gate": 0.16,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0684": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0685": {
+   "gate": 0.11,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0686": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0687": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0688": {
+   "gate": 0.16,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "angermayer-0689": {
+   "gate": 0.25,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "angermayer-0690": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0691": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0692": {
+   "gate": 0.27,
+   "p_admit": 0.16,
+   "choice": "KNOWN"
+  },
+  "angermayer-0693": {
+   "gate": 0.19,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0694": {
+   "gate": 0.18,
+   "p_admit": 0.19,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0695": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0696": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0697": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0698": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0699": {
+   "gate": 0.15,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0700": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0701": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0702": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0703": {
+   "gate": 0.25,
+   "p_admit": 0.16,
+   "choice": "VAGUE"
+  },
+  "angermayer-0704": {
+   "gate": 0.26,
+   "p_admit": 0.16,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0705": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "THIRD_PARTY"
+  },
+  "angermayer-0706": {
+   "gate": 0.08,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0707": {
+   "gate": 0.06,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0708": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0709": {
+   "gate": 0.17,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0710": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "NOT_FORECAST"
+  },
+  "angermayer-0711": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0712": {
+   "gate": 0.08,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0714": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0715": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0716": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0717": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0718": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0719": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0720": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0721": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0722": {
+   "gate": 0.29,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0723": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0724": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0725": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0726": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0727": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0728": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0729": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0730": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0731": {
+   "gate": 0.11,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0732": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0733": {
+   "gate": 0.15,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "angermayer-0734": {
+   "gate": 0.17,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "angermayer-0735": {
+   "gate": 0.16,
+   "p_admit": 0.08,
+   "choice": "REPORT"
+  },
+  "angermayer-0736": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "KNOWN"
+  },
+  "angermayer-0737": {
+   "gate": 0.08,
+   "p_admit": 0.04,
+   "choice": "CONTROL"
+  },
+  "angermayer-0738": {
+   "gate": 0.24,
+   "p_admit": 0.09,
+   "choice": "THIRD_PARTY"
+  },
+  "angermayer-0739": {
+   "gate": 0.12,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0740": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0741": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0742": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0743": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "angermayer-0744": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0745": {
+   "gate": 0.39,
+   "p_admit": 0.23,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0747": {
+   "gate": 0.35,
+   "p_admit": 0.46,
+   "choice": "ADMIT"
+  },
+  "angermayer-0748": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0749": {
+   "gate": 0.28,
+   "p_admit": 0.1,
+   "choice": "VAGUE"
+  },
+  "angermayer-0750": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0751": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0752": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0753": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0754": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0755": {
+   "gate": 0.13,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0756": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0757": {
+   "gate": 0.12,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0758": {
+   "gate": 0.2,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0759": {
+   "gate": 0.13,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0760": {
+   "gate": 0.09,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0761": {
+   "gate": 0.14,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "angermayer-0762": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "angermayer-0763": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0764": {
+   "gate": 0.11,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0765": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0766": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0767": {
+   "gate": 0.26,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0768": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0770": {
+   "gate": 0.23,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "angermayer-0771": {
+   "gate": 0.24,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0772": {
+   "gate": 0.27,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0773": {
+   "gate": 0.17,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "angermayer-0774": {
+   "gate": 0.28,
+   "p_admit": 0.18,
+   "choice": "VAGUE"
+  },
+  "angermayer-0775": {
+   "gate": 0.42,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "doblin-0271": {
+   "gate": 0.21,
+   "p_admit": 0.17,
+   "choice": "NOT_FORECAST"
+  },
+  "doblin-0272": {
+   "gate": 0.16,
+   "p_admit": 0.2,
+   "choice": "NOT_FORECAST"
+  },
+  "doblin-0273": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "doblin-0274": {
+   "gate": 0.47,
+   "p_admit": 0.31,
+   "choice": "ADMIT"
+  },
+  "doblin-0277": {
+   "gate": 0.09,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "doblin-0278": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "NORMATIVE"
+  },
+  "doblin-0279": {
+   "gate": 0.24,
+   "p_admit": 0.11,
+   "choice": "NOT_FORECAST"
+  },
+  "doblin-0281": {
+   "gate": 0.1,
+   "p_admit": 0.08,
+   "choice": "CONTROL"
+  },
+  "doblin-0282": {
+   "gate": 0.69,
+   "p_admit": 0.33,
+   "choice": "VAGUE"
+  },
+  "doblin-0283": {
+   "gate": 0.21,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "doblin-0284": {
+   "gate": 0.6,
+   "p_admit": 0.71,
+   "choice": "ADMIT"
+  },
+  "doblin-0285": {
+   "gate": 0.18,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "doblin-0286": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "doblin-0288": {
+   "gate": 0.67,
+   "p_admit": 0.59,
+   "choice": "ADMIT"
+  },
+  "doblin-0289": {
+   "gate": 0.1,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "doblin-0290": {
+   "gate": 0.14,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "doblin-0291": {
+   "gate": 0.28,
+   "p_admit": 0.27,
+   "choice": "NOT_FORECAST"
+  },
+  "doblin-0292": {
+   "gate": 0.51,
+   "p_admit": 0.74,
+   "choice": "ADMIT"
+  },
+  "doblin-0293": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "CONTROL"
+  },
+  "doblin-0294": {
+   "gate": 0.37,
+   "p_admit": 0.23,
+   "choice": "VAGUE"
+  },
+  "doblin-0295": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "doblin-0296": {
+   "gate": 0.05,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "doblin-0297": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "doblin-0298": {
+   "gate": 0.21,
+   "p_admit": 0.09,
+   "choice": "VAGUE"
+  },
+  "doblin-0299": {
+   "gate": 0.76,
+   "p_admit": 0.66,
+   "choice": "ADMIT"
+  },
+  "doblin-0300": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "doblin-0301": {
+   "gate": 0.41,
+   "p_admit": 0.24,
+   "choice": "VAGUE"
+  },
+  "doblin-0302": {
+   "gate": 0.68,
+   "p_admit": 0.54,
+   "choice": "ADMIT"
+  },
+  "doblin-0303": {
+   "gate": 0.07,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "doblin-0304": {
+   "gate": 0.22,
+   "p_admit": 0.23,
+   "choice": "VAGUE"
+  },
+  "doblin-0305": {
+   "gate": 0.08,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "doblin-0306": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "doblin-0307": {
+   "gate": 0.13,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "doblin-0308": {
+   "gate": 0.09,
+   "p_admit": 0.08,
+   "choice": "CONTROL"
+  },
+  "owen-2501": {
+   "gate": 0.25,
+   "p_admit": 0.26,
+   "choice": "VAGUE"
+  },
+  "owen-2502": {
+   "gate": 0.19,
+   "p_admit": 0.15,
+   "choice": "VAGUE"
+  },
+  "owen-2503": {
+   "gate": 0.53,
+   "p_admit": 0.52,
+   "choice": "ADMIT"
+  },
+  "owen-2504": {
+   "gate": 0.46,
+   "p_admit": 0.24,
+   "choice": "VAGUE"
+  },
+  "owen-2505": {
+   "gate": 0.12,
+   "p_admit": 0.03,
+   "choice": "CONTROL"
+  },
+  "owen-2506": {
+   "gate": 0.11,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "owen-2507": {
+   "gate": 0.19,
+   "p_admit": 0.16,
+   "choice": "CONTROL"
+  },
+  "owen-2508": {
+   "gate": 0.36,
+   "p_admit": 0.32,
+   "choice": "VAGUE"
+  },
+  "owen-2509": {
+   "gate": 0.11,
+   "p_admit": 0.01,
+   "choice": "CONTROL"
+  },
+  "owen-2510": {
+   "gate": 0.25,
+   "p_admit": 0.32,
+   "choice": "VAGUE"
+  },
+  "owen-2511": {
+   "gate": 0.11,
+   "p_admit": 0.04,
+   "choice": "VAGUE"
+  },
+  "owen-2512": {
+   "gate": 0.22,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "owen-2513": {
+   "gate": 0.74,
+   "p_admit": 0.62,
+   "choice": "ADMIT"
+  },
+  "owen-2514": {
+   "gate": 0.13,
+   "p_admit": 0.14,
+   "choice": "VAGUE"
+  },
+  "owen-2515": {
+   "gate": 0.18,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "owen-2516": {
+   "gate": 0.19,
+   "p_admit": 0.19,
+   "choice": "VAGUE"
+  },
+  "owen-2517": {
+   "gate": 0.15,
+   "p_admit": 0.11,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2518": {
+   "gate": 0.18,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "owen-2519": {
+   "gate": 0.33,
+   "p_admit": 0.22,
+   "choice": "VAGUE"
+  },
+  "owen-2520": {
+   "gate": 0.26,
+   "p_admit": 0.26,
+   "choice": "VAGUE"
+  },
+  "owen-2521": {
+   "gate": 0.81,
+   "p_admit": 0.85,
+   "choice": "ADMIT"
+  },
+  "owen-2522": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2523": {
+   "gate": 0.1,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2524": {
+   "gate": 0.58,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "owen-2525": {
+   "gate": 0.51,
+   "p_admit": 0.15,
+   "choice": "VAGUE"
+  },
+  "owen-2526": {
+   "gate": 0.12,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "owen-2527": {
+   "gate": 0.17,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2528": {
+   "gate": 0.28,
+   "p_admit": 0.24,
+   "choice": "VAGUE"
+  },
+  "owen-2529": {
+   "gate": 0.25,
+   "p_admit": 0.12,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2530": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2531": {
+   "gate": 0.29,
+   "p_admit": 0.15,
+   "choice": "THIRD_PARTY"
+  },
+  "owen-2532": {
+   "gate": 0.29,
+   "p_admit": 0.23,
+   "choice": "VAGUE"
+  },
+  "owen-2534": {
+   "gate": 0.13,
+   "p_admit": 0.09,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2535": {
+   "gate": 0.15,
+   "p_admit": 0.07,
+   "choice": "VAGUE"
+  },
+  "owen-2536": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2537": {
+   "gate": 0.15,
+   "p_admit": 0.06,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2538": {
+   "gate": 0.12,
+   "p_admit": 0.02,
+   "choice": "VAGUE"
+  },
+  "owen-2539": {
+   "gate": 0.27,
+   "p_admit": 0.21,
+   "choice": "VAGUE"
+  },
+  "owen-2540": {
+   "gate": 0.35,
+   "p_admit": 0.28,
+   "choice": "VAGUE"
+  },
+  "owen-2541": {
+   "gate": 0.24,
+   "p_admit": 0.11,
+   "choice": "VAGUE"
+  },
+  "owen-2542": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2543": {
+   "gate": 0.05,
+   "p_admit": 0.01,
+   "choice": "CONTROL"
+  },
+  "owen-2549": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "owen-2550": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "CONTROL"
+  },
+  "owen-2555": {
+   "gate": 0.62,
+   "p_admit": 0.74,
+   "choice": "ADMIT"
+  },
+  "owen-2556": {
+   "gate": 0.69,
+   "p_admit": 0.45,
+   "choice": "VAGUE"
+  },
+  "owen-2557": {
+   "gate": 0.1,
+   "p_admit": 0.05,
+   "choice": "CONTROL"
+  },
+  "owen-2558": {
+   "gate": 0.08,
+   "p_admit": 0.07,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2559": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2560": {
+   "gate": 0.09,
+   "p_admit": 0.04,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2561": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2563": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2565": {
+   "gate": 0.13,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "owen-2567": {
+   "gate": 0.17,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "owen-2568": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "owen-2569": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "CONTROL"
+  },
+  "owen-2577": {
+   "gate": 0.19,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2578": {
+   "gate": 0.63,
+   "p_admit": 0.62,
+   "choice": "ADMIT"
+  },
+  "owen-2579": {
+   "gate": 0.56,
+   "p_admit": 0.25,
+   "choice": "VAGUE"
+  },
+  "owen-2580": {
+   "gate": 0.06,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2581": {
+   "gate": 0.05,
+   "p_admit": 0,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2582": {
+   "gate": 0.1,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2583": {
+   "gate": 0.17,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2584": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2585": {
+   "gate": 0.07,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "owen-2586": {
+   "gate": 0.16,
+   "p_admit": 0.13,
+   "choice": "VAGUE"
+  },
+  "owen-2587": {
+   "gate": 0.15,
+   "p_admit": 0.11,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2588": {
+   "gate": 0.13,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2589": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2591": {
+   "gate": 0.13,
+   "p_admit": 0.08,
+   "choice": "VAGUE"
+  },
+  "owen-2592": {
+   "gate": 0.06,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2593": {
+   "gate": 0.12,
+   "p_admit": 0.04,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2594": {
+   "gate": 0.09,
+   "p_admit": 0.28,
+   "choice": "CONTROL"
+  },
+  "owen-2596": {
+   "gate": 0.15,
+   "p_admit": 0.03,
+   "choice": "NORMATIVE"
+  },
+  "owen-2597": {
+   "gate": 0.15,
+   "p_admit": 0.13,
+   "choice": "NORMATIVE"
+  },
+  "owen-2598": {
+   "gate": 0.15,
+   "p_admit": 0.06,
+   "choice": "VAGUE"
+  },
+  "owen-2599": {
+   "gate": 0.04,
+   "p_admit": 0.01,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2600": {
+   "gate": 0.55,
+   "p_admit": 0.37,
+   "choice": "VAGUE"
+  },
+  "owen-2601": {
+   "gate": 0.03,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2603": {
+   "gate": 0.13,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2604": {
+   "gate": 0.07,
+   "p_admit": 0.05,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2605": {
+   "gate": 0.03,
+   "p_admit": 0,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2606": {
+   "gate": 0.05,
+   "p_admit": 0.02,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2607": {
+   "gate": 0.09,
+   "p_admit": 0.06,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2608": {
+   "gate": 0.1,
+   "p_admit": 0.03,
+   "choice": "NOT_FORECAST"
+  },
+  "owen-2610": {
+   "gate": 0.11,
+   "p_admit": 0.04,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2611": {
+   "gate": 0.04,
+   "p_admit": 0,
+   "choice": "VAGUE"
+  },
+  "owen-2612": {
+   "gate": 0.11,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2613": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "OUT_OF_AREA"
+  },
+  "owen-2615": {
+   "gate": 0.09,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2616": {
+   "gate": 0.08,
+   "p_admit": 0.01,
+   "choice": "VAGUE"
+  },
+  "owen-2617": {
+   "gate": 0.12,
+   "p_admit": 0.03,
+   "choice": "VAGUE"
+  },
+  "owen-2618": {
+   "gate": 0.07,
+   "p_admit": 0.01,
+   "choice": "SATIRE"
+  },
+  "owen-2619": {
+   "gate": 0.2,
+   "p_admit": 0.05,
+   "choice": "VAGUE"
+  },
+  "owen-2620": {
+   "gate": 0.09,
+   "p_admit": 0.05,
+   "choice": "OUT_OF_AREA"
+  }
+ }
+}

@@ -275,12 +275,13 @@ export const HINDSIGHT_CONTROLS: Control[] = [
   { id: "H5", control: "Lexicon: the strongest phrase decides the bin; tone, context and later posts are never read into p.", where: "data/rules/lexicon.json" },
   { id: "H6", control: "KNOWN code: a statement made after the deciding body announced the outcome is not admitted.", where: "data/rules/reason-codes.json" },
   { id: "H7", control: "Freeze: every release file is hashed (sha256) at freeze; scores are recomputed from the frozen files only.", where: "Freeze record (release, files, sha256)" },
-  { id: "H8", control: "Retrospective flag: every item coded after its outcome was public carries the retrospective tag; the prospective share is reported next to the score.", where: "Item tags retrospective, prospective" },
+  { id: "H8", control: "Retrospective flag: every item coded after its check date, or after its event happened, carries the retrospective tag; the rest are prospective. A script sets the tag by one rule for all items, and the prospective share is reported next to the score.", where: "Item tags retrospective, prospective" },
   { id: "H9", control: "Hindsight scan: each item is marked clean, flagged or reviewed after a second read for outcome words in the coding.", where: "Item field hindsight_scan" },
   { id: "H10", control: "Second coder: coder B codes admit, event, deadline, bin and asserts without seeing coder A; agreement is reported as kappa; a disagreement on event or deadline voids the item (AMBIGUOUS) and is never adjudicated toward a reading.", where: "CoderB records; lib/score/kappa.ts" },
   { id: "H11", control: "Rechecks: any outcome can be challenged on state, date, criterion, evidence or leakage; the verdict and whether it was applied are logged.", where: "Recheck records" },
   { id: "H12", control: "Corrections log: a change to any published number or rule is logged with the version it moved from and to.", where: "Corrections records; this page" },
   { id: "H13", control: "Registry scope gate: when proposed events are merged into the registry, an event outside the five area definitions gets no entry, and its statement returns to not admitted (OUT_OF_AREA). The gate reads subject area only, never outcomes or odds.", where: "data/areas.json; prompts/registry-consolidate.md; Statement coders.gate" },
+  { id: "H14", control: "Decision-model gate, from the December 2026 round: a small model scores how likely a post or a statement is to hold a checkable forecast. It admits and rejects nothing. A low-scoring post is skipped by the finder, except a seeded 20 percent that is still read; a statement that scores low, or that the model labels as outside the five areas, goes to one screener who decides admission only, and a statement the screener admits is coded by both coders like any other.", where: "scripts/pipeline/gate-config.json; prompts/screen.md; Statement coders.gate = screen" },
 ];
 
 // ---- sensitivity variants (static definitions) -------------------------------------------------
@@ -369,7 +370,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
 // ---- known limits ------------------------------------------------------------------------------
 export const LIMITS: Limit[] = [
   { id: "L1", limit: "Small n.", effect: `Below ${T.provisional_below_clusters} resolved clusters the interval is wide and the score is provisional; one cluster can move it (see the leave-one-out number).` },
-  { id: "L2", limit: "Retrospective coding in release 1.0.", effect: "Items from 2021 to mid-2026 were coded after their outcomes were public. The controls reduce hindsight; they do not remove it. The prospective share says how much of the score is clean." },
+  { id: "L2", limit: "Retrospective coding in release 1.0.", effect: "Most resolved items from 2021 to mid-2026 were coded after their outcomes were public. The controls reduce hindsight; they do not remove it. The prospective share says how much of the score is clean." },
   { id: "L3", limit: "Coverage differs by person.", effect: "A C-tier corpus under-counts claims. Ranks are shown only inside one coverage tier." },
   { id: "L4", limit: "The lexicon is a convention.", effect: "'will' is 0.90 because the literature puts it there, not because the person meant it. The sensitivity panel shows how much the choice matters." },
   { id: "L5", limit: "Window-close scoring punishes a late right call.", effect: "A claim that came true after its deadline is a miss. The timing metric reports the lag so the reader can judge it." },
@@ -379,6 +380,7 @@ export const LIMITS: Limit[] = [
   { id: "L9", limit: "One event can dominate.", effect: "A person who wrote often about one program has a score that leans on that program. Concentration reports the share." },
   { id: "L10", limit: `The ${T.undated_window_months}-month undated window is a convention.`, effect: `An undated claim is scored at a window nobody chose per claim. The ${T.undated_sensitivity_months}-month run and the dated-only view show how much the window matters.` },
   { id: "L11", limit: "The registry is generous on indication.", effect: "An approval narrower than the claimed indication counts as true when the reading was logged at intake. This favours the person." },
+  { id: "L12", limit: "Screened statements have one reader.", effect: "From the December 2026 round, a statement the gate scored low and the screener rejected was read by one coder, not two. It is not in the coder agreement table, which covers double-coded statements only. On the release-1 labels the gate scored 226 of 227 admitted or void statements above its threshold." },
 ];
 
 // ---- corrections log -----------------------------------------------------------------------------

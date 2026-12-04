@@ -1,0 +1,169 @@
+[
+ {
+  "slug": "psychedelic-clinics-thousands",
+  "title": "Thousands of psychedelic clinics (at or above 2,000)",
+  "template": "quantity_threshold",
+  "area": "practice_adoption",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:psychedelic-clinics-thousands",
+   "B:new:psychedelic-clinics-thousands"
+  ],
+  "inverted_refs": [],
+  "proposition": "The number of psychedelic clinics is at or above 2,000 by the period end, per the named series.",
+  "statement_ids": [
+   "doblin-0299"
+  ],
+  "first_date": "2021-02-07"
+ },
+ {
+  "slug": "rl-007-phase2a-cias-data",
+  "title": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia reports data",
+  "template": "trial_result",
+  "area": "clinical_trial",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:rl-007-phase2a-cias-data",
+   "B:new:rl-007-phase-2a-cias-data"
+  ],
+  "inverted_refs": [],
+  "proposition": "The sponsor reports data, positive or negative, from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia.",
+  "statement_ids": [
+   "angermayer-0218"
+  ],
+  "first_date": "2021-11-29"
+ },
+ {
+  "slug": "atai-four-topline-readouts-12m-from-2025-05-13",
+  "title": "atai announces four late-stage topline readouts within 12 months of 13 May 2025",
+  "template": "quantity_threshold",
+  "area": "clinical_trial",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:atai-four-topline-readouts-12m-from-2025-05-13"
+  ],
+  "inverted_refs": [],
+  "proposition": "atai Life Sciences announces topline results of at least four clinical trials between 13 May 2025 and 13 May 2026, per atai press releases.",
+  "statement_ids": [
+   "angermayer-0264"
+  ],
+  "first_date": "2025-05-13"
+ },
+ {
+  "slug": "spravato-annual-sales-above-3bn",
+  "title": "Spravato annual sales above US$3 billion",
+  "template": "quantity_threshold",
+  "area": "company_market",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:spravato-annual-sales-above-3bn"
+  ],
+  "inverted_refs": [],
+  "proposition": "Worldwide net sales of Spravato (esketamine nasal spray) are above US$3 billion in a calendar year, per Johnson & Johnson's reported product sales.",
+  "statement_ids": [
+   "angermayer-0273"
+  ],
+  "first_date": "2025-07-02"
+ },
+ {
+  "slug": "prolivrx-fda-home-use-authorization",
+  "title": "FDA authorizes ProlivRx (Neurolief) for at-home use",
+  "template": "device_authorization",
+  "area": "regulatory",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:prolivrx-fda-home-use-authorization",
+   "B:new:prolivrx-fda-approval"
+  ],
+  "inverted_refs": [],
+  "proposition": "The FDA grants a marketing authorization (510(k) clearance, De Novo grant or PMA approval) for Neurolief's ProlivRx neuromodulation therapy whose intended use includes use at home.",
+  "statement_ids": [
+   "owen-2513"
+  ],
+  "first_date": "2025-10-15"
+ },
+ {
+  "slug": "ataibeckley-european-trading-resumes",
+  "title": "European trading in AtaiBeckley (ATAI) shares resumes",
+  "template": "company_event",
+  "area": "company_market",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:ataibeckley-european-trading-resumes",
+   "B:new:ataibeckley-european-trading-resumes"
+  ],
+  "inverted_refs": [],
+  "proposition": "Trading in AtaiBeckley (Nasdaq: ATAI) shares on German or other European venues resumes after the suspension in effect on 8 January 2026.",
+  "statement_ids": [
+   "angermayer-0551"
+  ],
+  "first_date": "2026-01-08"
+ },
+ {
+  "slug": "ataibeckley-multiple-index-inclusion",
+  "title": "AtaiBeckley (ATAI) added to two or more major stock indices",
+  "template": "company_event",
+  "area": "company_market",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:ataibeckley-multiple-index-inclusion"
+  ],
+  "inverted_refs": [],
+  "proposition": "AtaiBeckley (atai Life Sciences, Nasdaq: ATAI) is added to at least two major stock market indices, per the index providers' announcements.",
+  "statement_ids": [
+   "angermayer-0570"
+  ],
+  "first_date": "2026-02-20"
+ },
+ {
+  "slug": "bpl-003-eop2b-fda-meeting-notes",
+  "title": "BPL-003 End-of-Phase-2b FDA meeting notes are published",
+  "template": "company_event",
+  "area": "regulatory",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "A:new:bpl-003-eop2b-fda-meeting-notes"
+  ],
+  "inverted_refs": [],
+  "proposition": "The notes (outcome) of the End-of-Phase-2b meeting with the FDA for BPL-003 (intranasal 5-MeO-DMT) are published.",
+  "statement_ids": [
+   "angermayer-0575"
+  ],
+  "first_date": "2026-02-26"
+ },
+ {
+  "slug": "swift-trial-12-month-durability-paper",
+  "title": "SWIFT trial (accelerated TMS) 12-month durability paper is published",
+  "template": "trial_result",
+  "area": "clinical_trial",
+  "gate": "in",
+  "gate_reason": null,
+  "existing_id": null,
+  "refs": [
+   "B:new:swift-trial-paper-publication",
+   "C:new:swift-trial-12-month-durability-paper-published"
+  ],
+  "inverted_refs": [],
+  "proposition": "The paper that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay) is published in a peer-reviewed journal.",
+  "statement_ids": [
+   "owen-2556"
+  ],
+  "first_date": "2026-10-13"
+ }
+]

@@ -1,0 +1,126 @@
+{
+ "note": "Where each forecaster publishes, how that channel is collected and how far. Read by the collection scripts (corpus paths, hosts) and by `pipeline/round.ts`. `method` names the tool: substack-api (fetch-archive.ts and fetch-posts.ts, free), exa-sweep (a finder agent with Exa search and fetch, writes a data/research sweep file), research-sweep (the same with open-web search), fxtwitter (fetch-x.ts, a free unofficial proxy of the X timeline; best effort; a channel note says when a few searches in the owner's logged-in X tab, through social-receiver.ts, filled a gap), none (not collected). `collected_through` is the last date the channel was read to; `coverage` is full, partial or none.",
+ "primary": "owen",
+ "forecasters": {
+  "owen": {
+   "channels": [
+    {
+     "channel": "substack",
+     "label": "The Frontier Psychiatrists",
+     "host": "thefrontierpsychiatrists.substack.com",
+     "method": "substack-api",
+     "coverage": "full",
+     "collected_through": "2026-12-04",
+     "note": "1,157 posts listed. Paid posts need the owner's logged-in browser (prompts/paid-capture.md): the 5 paid posts published since 14 September 2026 were read on 2026-12-04. 3 founding-tier posts (dear-judgesstay-out-of-medicine, sxsw-dispatch-larping-at-the-fake, onlybans) return a stub on a paid subscription and are not captured, and one free post (date-my-sadness) returns HTTP 404."
+    },
+    {
+     "channel": "linkedin",
+     "handle": "owen-muir-md-dfaacap-fctmss-53345b7",
+     "method": "exa-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-11-26",
+     "sweep_files": [
+      "data/research/owen-linkedin-sweep.json"
+     ],
+     "note": "152 own posts found, 2022-07-07 to 2026-11-26; the Exa index was not saturated and holds few posts before 2025. All 152 read by a finder."
+    },
+    {
+     "channel": "x",
+     "handle": "ScottMuirMD",
+     "method": "fxtwitter",
+     "coverage": "partial",
+     "note": "445 own posts in data/raw/social/owen/x.json: 421 from the proxy, 2024-06-12 to 2026-11-26, and 24 older ones (2020-07-30 to 2024-05-24) from one search on forecast words in the owner's logged-in X tab, a keyword sample and not a timeline. 143 read by the finder (75 above the gate, 68 audit sample). 21 older tweets in the census came from open-web search.",
+     "collected_through": "2026-11-26"
+    },
+    {
+     "channel": "offsite",
+     "label": "interviews, podcasts, articles",
+     "method": "research-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-09-14",
+     "sweep_files": [
+      "data/research/owen-offsite-sweep.json"
+     ]
+    }
+   ]
+  },
+  "angermayer": {
+   "channels": [
+    {
+     "channel": "substack",
+     "label": "Christian Angermayer",
+     "host": "christianangermayer.substack.com",
+     "method": "substack-api",
+     "coverage": "full",
+     "collected_through": "2026-12-04",
+     "note": "24 posts listed by the API, 2024-02-08 to 2026-11-06, none paid; 22 read by the finder. 78 earlier census rows came from research sweeps of the site."
+    },
+    {
+     "channel": "linkedin",
+     "handle": "christian-angermayer",
+     "method": "exa-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-10-08",
+     "sweep_files": [
+      "data/research/comparator-angermayer-linkedin-sweep.json"
+     ],
+     "note": "78 own items found (71 posts, 7 articles), 2019-09-09 to 2026-10-08; some post bodies are truncated by the index. All read by a finder."
+    },
+    {
+     "channel": "x",
+     "handle": "C_Angermayer",
+     "method": "fxtwitter",
+     "coverage": "partial",
+     "note": "401 own posts in data/raw/social/angermayer/x.json: 385 from the proxy, 2025-08-24 to 2026-12-04, and 16 older ones (2018-11-05 to 2025-07-24) from one search on forecast words in the owner's logged-in X tab, a keyword sample and not a timeline. 245 read by the finder (217 above the gate, 28 audit sample). 40 older tweets in the census came from open-web search.",
+     "collected_through": "2026-12-04"
+    },
+    {
+     "channel": "offsite",
+     "label": "interviews, podcasts, conferences",
+     "method": "research-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-09-14",
+     "sweep_files": [
+      "data/research/comparator-angermayer.json",
+      "data/research/comparator-angermayer-sweep2.json",
+      "data/research/comparator-angermayer-sweep2b.json",
+      "data/research/comparator-angermayer-sweep3.json",
+      "data/research/comparator-angermayer-sweep4.json"
+     ]
+    }
+   ]
+  },
+  "doblin": {
+   "channels": [
+    {
+     "channel": "own_site",
+     "label": "MAPS bulletins and news",
+     "host": "maps.org",
+     "method": "research-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-09-14",
+     "sweep_files": [
+      "data/research/comparator-doblin.json",
+      "data/research/comparator-doblin-sweep2.json",
+      "data/research/comparator-doblin-sweep3.json"
+     ]
+    },
+    {
+     "channel": "x",
+     "handle": "RickDoblin",
+     "method": "fxtwitter",
+     "coverage": "partial",
+     "collected_through": "2026-12-04",
+     "note": "599 own posts, 2010-08-02 to 2025-06-05, in data/raw/social/doblin/x.json. A search in the owner's logged-in X tab on 2026-12-04 found no post after 2025-06-05. 207 read by the finder (84 above the gate, 123 audit sample)."
+    },
+    {
+     "channel": "offsite",
+     "label": "interviews, podcasts, talks",
+     "method": "research-sweep",
+     "coverage": "partial",
+     "collected_through": "2026-09-14"
+    }
+   ]
+  }
+ }
+}

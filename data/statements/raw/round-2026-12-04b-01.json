@@ -1,0 +1,287 @@
+{
+  "run": "extract-2026-12-04",
+  "packet": "round-2026-12-04b-01.md",
+  "posts": [
+    {
+      "slug": "if-lindsay-clancy-got-good-care-what",
+      "read": true,
+      "statements_found": 2
+    },
+    {
+      "slug": "treatment-is-the-easy-part-part-v",
+      "read": true,
+      "statements_found": 11
+    },
+    {
+      "slug": "the-lindsay-clancy-mistrial-part",
+      "read": true,
+      "statements_found": 3
+    }
+  ],
+  "statements": [
+    {
+      "post_slug": "if-lindsay-clancy-got-good-care-what",
+      "quote": "Something like a 60% chance she’s feeling well by the end of October, had she stuck with any of these recommendations.",
+      "context": "Dr. Carreon (interviewee) gives a counterfactual probability that Lindsay Clancy would have recovered had she adhered to the Zoloft/mirtazapine/Prozac steps.",
+      "sincere": true,
+      "own_claim": false,
+      "normative": false,
+      "forward_looking": false,
+      "area_guess": "clinical_trial",
+      "horizon_text": "by the end of October",
+      "confidence_phrase": "Something like a 60% chance",
+      "entities": [
+        "David Carreon",
+        "Lindsay Clancy",
+        "Zoloft"
+      ],
+      "note": "Counterfactual about the past; borderline for forward-looking."
+    },
+    {
+      "post_slug": "if-lindsay-clancy-got-good-care-what",
+      "quote": "The aftershocks will continue to haunt Lindsay and Patrick. They will continue to bar the door to care for countless women struggling.",
+      "context": "Owen predicts that the aftermath of the Clancy trial will keep harming the Clancys and will deter women from seeking care.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "none",
+      "confidence_phrase": "will continue",
+      "entities": [
+        "Lindsay Clancy",
+        "Patrick Clancy"
+      ]
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "If we had systems to put medically experienced eyes in the home, we’d rely less on hospitals and suffer less tragedy.",
+      "context": "Finding One: conditional claim that in-home medical observation would reduce hospital reliance and tragedy.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "practice_adoption",
+      "horizon_text": "none",
+      "confidence_phrase": "we’d",
+      "entities": [
+        "Winnicott Program"
+      ],
+      "note": "Conditional; may read as counterfactual."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "which suggests the business model might not work absent a billing code",
+      "context": "Owen on in-home companion/ACT-style programs (Winnicott Program, a now-defunct company): without a billing code the private-pay model may not work.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "payer_policy",
+      "horizon_text": "none",
+      "confidence_phrase": "might not",
+      "entities": [
+        "Winnicott Program",
+        "Ellenhorn"
+      ]
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "and, pending FDA approval, plan on psychedelic medicines as an option.",
+      "context": "Disclosure about Radial: plans to offer psychedelic medicines once FDA approves.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "company_market",
+      "horizon_text": "pending FDA approval",
+      "confidence_phrase": "plan on",
+      "entities": [
+        "Radial",
+        "FDA"
+      ],
+      "note": "Own organization (Radial)."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "But I think it’s going to get in. I’m part of a task force helping to make that happen.",
+      "context": "Dr. Birndorf (interviewee) expects postpartum psychosis to be added to the DSM.",
+      "sincere": true,
+      "own_claim": false,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "regulatory",
+      "horizon_text": "none",
+      "confidence_phrase": "I think it’s going to",
+      "entities": [
+        "Catherine Birndorf",
+        "DSM",
+        "postpartum psychosis"
+      ],
+      "note": "Third-party interviewee call; Owen reports it without explicit endorsement."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "Her model is not yet at scale, but it needs to be, and that will require a payment model beyond private pay.",
+      "context": "Owen on the Motherhood Center: scaling will require a payment model beyond private pay.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "payer_policy",
+      "horizon_text": "none",
+      "confidence_phrase": "will require",
+      "entities": [
+        "The Motherhood Center",
+        "Catherine Birndorf"
+      ],
+      "note": "Mixed normative and predictive."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "Actuarial science can solve this problem if it partners with the DSM committee and the American Medical Association to establish Current Procedural Terminology (CPT) codes that account for the kind of complex care described in this article.",
+      "context": "Conditional: new CPT codes for complex perinatal care, built with actuaries, DSM committee and AMA, would solve the payment problem.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "payer_policy",
+      "horizon_text": "none",
+      "confidence_phrase": "can solve ... if",
+      "entities": [
+        "American Medical Association",
+        "CPT",
+        "DSM"
+      ]
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "none of them will happen on the timescale of the next desperate family. But if we don’t start now, the work never gets done.",
+      "context": "Owen on the five fixes in the series: they will be slow, and delay means they never happen.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "none",
+      "confidence_phrase": "will not ... never gets done",
+      "entities": [
+        "Lindsay Clancy"
+      ]
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "Health information exchanges, zero-data-retention contracts with AI vendors, ambient scribes (I use mdhub ), and a network that works together by design would avoid many of the pitfalls seen in this case.",
+      "context": "Finding Three: claim that HIEs, AI vendor contracts, scribes and a collaborative network would have avoided pitfalls like those in the Clancy case.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "practice_adoption",
+      "horizon_text": "none",
+      "confidence_phrase": "would avoid",
+      "entities": [
+        "mdhub",
+        "HIPAA"
+      ],
+      "note": "Largely counterfactual."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "There is not, however, any expectation that they will be used.",
+      "context": "Finding Three: solutions such as health information exchanges exist but Owen says no expectation they will be adopted.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "practice_adoption",
+      "horizon_text": "none",
+      "confidence_phrase": "no expectation",
+      "entities": [
+        "health information exchanges"
+      ],
+      "note": "Weak forward reading."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "Expect a coda as the facts emerge.",
+      "context": "Owen announces a follow-up coda to the Clancy series.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "as the facts emerge",
+      "confidence_phrase": "Expect",
+      "entities": [
+        "The Frontier Psychiatrists"
+      ],
+      "note": "Own newsletter."
+    },
+    {
+      "post_slug": "treatment-is-the-easy-part-part-v",
+      "quote": "getting through the criteria and moving to the interventions appropriate for that patient shouldn’t take more than six months.",
+      "context": "Dr. Sauve (interviewee): with aggressive follow-up, getting through TRD criteria to appropriate interventions should take no more than six months.",
+      "sincere": true,
+      "own_claim": false,
+      "normative": true,
+      "forward_looking": false,
+      "area_guess": "practice_adoption",
+      "horizon_text": "six months",
+      "confidence_phrase": "shouldn’t",
+      "entities": [
+        "Will Sauve"
+      ],
+      "note": "Normative; third party."
+    },
+    {
+      "post_slug": "the-lindsay-clancy-mistrial-part",
+      "quote": "He’ll probably get a book deal.",
+      "context": "Owen on the Clancy trial holdout juror.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "none",
+      "confidence_phrase": "probably",
+      "entities": [
+        "holdout juror"
+      ],
+      "note": "Wry tone but reads as a real expectation."
+    },
+    {
+      "post_slug": "the-lindsay-clancy-mistrial-part",
+      "quote": "I have never practiced forensic psychiatry in the state of Massachusetts, and don’t plan to.",
+      "context": "Owen states he does not plan to practice forensic psychiatry in Massachusetts.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "none",
+      "confidence_phrase": "don’t plan to",
+      "entities": [
+        "Owen Muir"
+      ],
+      "note": "Statement of intent."
+    },
+    {
+      "post_slug": "the-lindsay-clancy-mistrial-part",
+      "quote": "Part 7 picks up here: who actually hires a forensic expert, what a federal jury did with three experts and a brain scan, what Jeff suspects about the holdout juror, and why nobody found not criminally responsible walks out of the courtroom free.",
+      "context": "Owen previews the content of Part VII of the series.",
+      "sincere": true,
+      "own_claim": true,
+      "normative": false,
+      "forward_looking": true,
+      "area_guess": "other",
+      "horizon_text": "none",
+      "confidence_phrase": "picks up here",
+      "entities": [
+        "Jeff Rouse",
+        "The Frontier Psychiatrists"
+      ],
+      "note": "Own newsletter."
+    }
+  ]
+}

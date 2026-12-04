@@ -1,0 +1,607 @@
+{
+ "packet": "recheck-6-02.json",
+ "cases": [
+  {
+   "event": {
+    "id": "E-0025",
+    "template": "court_outcome",
+    "area": "regulatory",
+    "asset": "DOJ criminal prosecutions of telehealth companies for controlled-substance distribution",
+    "entity": "US Department of Justice",
+    "title": "DOJ charges a second telehealth company over controlled-substance prescribing",
+    "proposition": "The Department of Justice announces criminal charges against a second telehealth or digital health company, or its executives, for unlawful distribution of controlled substances prescribed through the company's platform.",
+    "criterion": "TRUE on the date of a Department of Justice press release (justice.gov) announcing an indictment or criminal complaint against a telehealth or digital health company, or its executives, for unlawful distribution of controlled substances prescribed through the company's platform, in a case other than the Done case the author cites. The docket date of the charging document is the secondary source. Civil settlements, DEA administrative actions, state actions and cases against individual clinicians with no company platform do not count. FALSE when no such announcement has appeared by the deadline.",
+    "resolution_source": {
+     "name": "US Department of Justice press releases; federal court dockets (CourtListener) as a secondary source",
+     "url": "https://www.justice.gov/news"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'There's more coming' and 'first prosecution doesn't sound like last prosecution' read as at least one further criminal prosecution of the same kind: a company that prescribes controlled substances over the internet, charged with drug distribution.",
+     "court_outcome is the closest template for a federal enforcement action; the event resolves on the announcement of charges, not on a later verdict."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0025",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.justice.gov/opa/pr/digital-health-company-and-medical-practice-indicted-100m-adderall-distribution-scheme",
+      "title": "Digital Health Company and Medical Practice Indicted in $100M Adderall Distribution Scheme",
+      "publisher": "US Department of Justice, Office of Public Affairs",
+      "date": "2025-12-17",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.justice.gov/opa/pr/founderceo-and-clinical-president-digital-health-company-sentenced-8-years-90-million-scheme",
+      "title": "Founder/CEO and Clinical President of Digital Health Company Sentenced to 72 Months and 24 Months, Respectively, for $90 Million Scheme to Distribute over 37 Million Pills of Adderall",
+      "publisher": "US Department of Justice, Office of Public Affairs",
+      "date": "2026-07-07",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.justice.gov/opa/pr/national-health-care-fraud-takedown-results-455-defendants-charged-connection-over-65",
+      "title": "National Health Care Fraud Takedown Results in 455 Defendants Charged in Connection with Over $6.5 Billion in Alleged Fraud",
+      "publisher": "US Department of Justice, Office of Public Affairs",
+      "date": "2026-06-23",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://oig.hhs.gov/fraud/enforcement/2026-national-health-care-fraud-takedown/",
+      "title": "2026 National Health Care Fraud Takedown",
+      "publisher": "HHS Office of Inspector General",
+      "date": "2026-06-23",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.mintz.com/insights-center/viewpoints/2146/2026-01-08-telehealth-update-telehealth-flexibilities-convictions",
+      "title": "Telehealth Update: Telehealth Flexibilities, Convictions and Indictment, and 2026 Outlook",
+      "publisher": "Mintz",
+      "date": "2026-01-08",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.jdsupra.com/topics/telemedicine/healthcare-fraud/telehealth/",
+      "title": "Telemedicine, Healthcare Fraud and Telehealth: News and Analysis",
+      "publisher": "JD Supra",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.healthcarelawinsights.com/category/telehealth/",
+      "title": "Telehealth category archive",
+      "publisher": "Healthcare Law Insights (Husch Blackwell)",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Checked DOJ Office of Public Affairs releases, the June 2026 national takedown materials and law-firm roundups through 2026-09-13. The only DOJ criminal prosecution of a telehealth or digital health company for controlled-substance distribution through its platform is still the Done Global case: executives charged 2024-06-13, convicted 2025-11-19, sentenced 2026-07-07. The 2025-12-17 indictment of Done Global Inc. and Mindful Mental Wellness P.A. is the same case (Done set up MMW to keep filling its prescriptions), so the criterion excludes it. The 2026 takedown (455 defendants) names no telehealth-company controlled-substance case; its Aptihealth matter is a civil billing settlement. Cerebral (subpoena, civil settlements) and Truepill (DEA administrative action) do not qualify. DOJ and DEA site search returned 403; coverage rests on OPA releases, takedown pages and roundups.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0026",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "Prazosin (Minipress and generics) for PTSD or PTSD-associated nightmares",
+    "entity": "FDA",
+    "title": "FDA approval of prazosin for PTSD or PTSD-associated nightmares",
+    "proposition": "The FDA approves prazosin for post-traumatic stress disorder or for PTSD-associated nightmares, a new labeled indication for any prazosin product.",
+    "criterion": "TRUE on the date the FDA approval letter or Drugs@FDA entry (or the sponsor's approval announcement) adds PTSD or PTSD-associated nightmares or sleep disturbance to the labeled indications of any prazosin product. A complete response letter, a positive advisory vote or a filing acceptance is not an approval. Off-label use, a clinical guideline, a compendium listing or a VA/DoD recommendation is not an FDA label. A label limited to PTSD-associated nightmares counts, since the claim's context concerns nightmares. FALSE when no such indication appears on a prazosin label in Drugs@FDA by the deadline.",
+    "resolution_source": {
+     "name": "Drugs@FDA; sponsor press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'an FDA label' = an FDA-approved indication on the prazosin label; PTSD or PTSD-associated nightmares both count.",
+     "'It' = prazosin (Minipress), the subject of the post; any prazosin product (brand or generic) counts."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0026",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=017442",
+      "title": "Drugs@FDA: MINIPRESS (prazosin hydrochloride) NDA 017442, approval history and supplements",
+      "publisher": "US Food and Drug Administration",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/017442s041lbl.pdf",
+      "title": "Minipress capsules (prazosin hydrochloride) for oral use: FDA-approved prescribing information, NDA 017442 s041",
+      "publisher": "US Food and Drug Administration",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f55f4db-dab3-4e50-9f71-5595fd3ccc12",
+      "title": "PRAZOSIN HYDROCHLORIDE capsule [Major Pharmaceuticals], prescribing information Rev. 05/25",
+      "publisher": "NLM DailyMed",
+      "date": "2026-09-10",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=prazosin+hydrochloride&pagesize=5",
+      "title": "DailyMed SPL listing for prazosin hydrochloride (current labels, September 2026)",
+      "publisher": "NLM DailyMed",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Drugs@FDA lists NDA 017442 (Minipress, Pfizer) with its most recent labeling supplements dated 2013-11-04 and 2015-02-27 and no efficacy supplement that adds an indication. The FDA label (s041) and the current generic label (Major Pharmaceuticals, Rev. 05/25, on DailyMed in September 2026) state one indication: treatment of hypertension. No PTSD, nightmare or sleep-disturbance indication appears on any prazosin label as of 2026-09-13; use for PTSD nightmares remains off-label, and guideline or compendium use does not count. The Drugs@FDA free-text search cannot be run by GET, so the NDA overview page and the DailyMed listing were checked instead.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0028",
+    "template": "quantity_threshold",
+    "area": "company_market",
+    "asset": "atai Life Sciences common stock (Nasdaq: ATAI, or its successor listing): market capitalization",
+    "entity": "atai Life Sciences",
+    "title": "atai Life Sciences market capitalization at or above US$10 billion",
+    "proposition": "The market capitalization of atai Life Sciences (Nasdaq: ATAI, or its successor listing) is at or above US$10 billion at a market close, per Nasdaq closing price and shares outstanding in SEC filings.",
+    "criterion": "Resolved on the named data series only: the market capitalization of atai Life Sciences (Nasdaq: ATAI, or its successor listing), computed as the Nasdaq closing share price multiplied by the shares outstanding stated on the cover page of atai's most recent periodic SEC filing on EDGAR. TRUE on the first trading day on which that closing market capitalization is at or above US$10 billion. The threshold is in the forecaster's words, so it resolves as binary at US$10 billion with no band. FALSE at the deadline when no market close has reached US$10 billion. If the shares stop trading with no successor listing and no price series has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+    "resolution_source": {
+     "name": "Nasdaq closing price for ATAI and shares outstanding in atai Life Sciences periodic filings on SEC EDGAR",
+     "url": "https://www.sec.gov/edgar/search/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": {
+     "metric": "Market capitalization of atai Life Sciences (Nasdaq: ATAI, or successor listing) at a market close",
+     "threshold": 10000000000,
+     "direction": ">=",
+     "unit": "USD",
+     "series": "Nasdaq closing price of ATAI multiplied by shares outstanding on the cover page of atai's most recent periodic SEC filing (SEC EDGAR)"
+    },
+    "readings": [
+     "'double-, triple-digit billion-dollar company' = market capitalization of at least USD 10 billion; the range's lower bound is the threshold."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0028",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-12-04",
+    "realized_value": 3080000000,
+    "evidence": [
+     {
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001840904/dei/EntityCommonStockSharesOutstanding.json",
+      "title": "XBRL cover-page shares outstanding, atai Life Sciences N.V. / Atai Beckley N.V. (CIK 1840904), 2021-2025 periodic filings",
+      "publisher": "SEC EDGAR",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002081043/dei/EntityCommonStockSharesOutstanding.json",
+      "title": "XBRL cover-page shares outstanding, AtaiBeckley Inc. (CIK 2081043), 2026 periodic filings",
+      "publisher": "SEC EDGAR",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=ataibeckley&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR filing index, AtaiBeckley Inc. (Form 25-NSE filed 2026-09-11; Form 15-12G filed 2026-09-21)",
+      "publisher": "SEC EDGAR",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://stockanalysis.com/stocks/atai/market-cap/",
+      "title": "Atai Life Sciences (ATAI) market cap history; delisted 2026-09-11, acquired by LLY",
+      "publisher": "StockAnalysis",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.macrotrends.net/stocks/charts/ATAI/atai-life-sciences/stock-price-history",
+      "title": "Atai Life Sciences stock price history (all-time high close 19.89 on 2021-06-21)",
+      "publisher": "Macrotrends",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://finviz.com/news/391233/lilly-completes-acquisition-of-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions",
+      "title": "Lilly completes acquisition of AtaiBeckley",
+      "publisher": "Eli Lilly and Company (PR Newswire via Finviz)",
+      "date": "2026-09-11",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "No close reached US$10B. ATAI traded on Nasdaq from 2021-06-18 to 2026-09-10; Lilly closed its cash acquisition on 2026-09-11 (Form 25-NSE that day), no successor listing. Largest cover-page share count in any periodic filing: 370,864,669 (10-Q filed 2026-08-11); all-time high close $19.89 (intraday $22.91), so even the two maxima multiplied give about $8.5B. Actual peak about $3.1B in June 2021 (19.89 x 154.8M shares; realized_value, approximate); last close cap $2.73B. Macrotrends page came from search results; it blocked a direct fetch.",
+    "resolver": "R1",
+    "resolved_at": "2026-12-04",
+    "version": 2
+   }
+  },
+  {
+   "event": {
+    "id": "E-0030",
+    "template": "court_outcome",
+    "area": "regulatory",
+    "asset": "Midomafetamine (MDMA-assisted therapy) for PTSD: Lykos Therapeutics' appeal of the August 2024 complete response letter",
+    "entity": "FDA (CDER)",
+    "title": "FDA grants the Lykos appeal of the 2024 midomafetamine complete response letter",
+    "proposition": "The FDA grants Lykos Therapeutics' request for reconsideration or formal dispute resolution appeal of the August 2024 complete response letter for midomafetamine for PTSD.",
+    "criterion": "TRUE on the date of the FDA's written decision (or, if that letter is not public, the sponsor's public announcement of it) that grants the request for reconsideration or the formal dispute resolution appeal of the August 2024 complete response letter: the FDA withdraws its request for an additional Phase 3 trial or approves the NDA on the data already submitted. A meeting granted or held, a resubmission accepted for review, or an approval that follows a new Phase 3 trial does not count. If no reconsideration request or appeal is decided in the sponsor's favour by the end of the window, the event is FALSE.",
+    "resolution_source": {
+     "name": "Lykos Therapeutics press releases; FDA CDER formal dispute resolution decision letters"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'An appeal' is read as the request for reconsideration that Lykos said it would make after the complete response letter (per the post), or a formal dispute resolution appeal; either route counts.",
+     "'Doomed to failure' is read as: the FDA does not grant the appeal. The event is written positively (the appeal is granted) and the forecaster denies it.",
+     "court_outcome is the closest template: an agency ruling on an administrative appeal. The event resolves on the decision on the appeal, not on a later approval after new trials."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0030",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.prnewswire.com/news-releases/lykos-therapeutics-announces-complete-response-letter-for-midomafetamine-capsules-for-ptsd-302219182.html",
+      "title": "Lykos Therapeutics Announces Complete Response Letter for Midomafetamine Capsules for PTSD",
+      "publisher": "Lykos Therapeutics via PR Newswire",
+      "date": "2024-08-09",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.biospace.com/fda/lykos-announces-productive-meeting-with-fda-regarding-rejected-mdma-drug",
+      "title": "Lykos Announces 'Productive' Meeting With FDA Regarding Rejected MDMA Drug",
+      "publisher": "BioSpace",
+      "date": "2024-10-21",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://psychedelicalpha.com/news/lykos-plots-fda-appeal-reeling-from-crl-and-journal-article-retractions-mdma-developer-hopes-to-change-your-mind",
+      "title": "Lykos Plots FDA Appeal: Reeling from CRL and Journal Article Retractions, MDMA Developer Hopes to Change Your Mind",
+      "publisher": "Psychedelic Alpha",
+      "date": "2024-08-13",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://psychedelicalpha.com/news/two-years-after-rejection-resilient-quietly-refiles-mdma-for-ptsd-application/",
+      "title": "Two Years After Rejection, Resilient Quietly Refiles MDMA for PTSD Application",
+      "publisher": "Psychedelic Alpha",
+      "date": "2026-08-09",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://maps.org/2026/08/10/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda/",
+      "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA",
+      "publisher": "MAPS",
+      "date": "2026-08-10",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://healingmaps.com/mdma-ptsd-nda-resubmitted-fda-resilient/",
+      "title": "MAPS-Funded MDMA Therapy for PTSD Is Back at the FDA, Without a New Phase 3 Trial",
+      "publisher": "Healing Maps",
+      "date": "2026-08-11",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://doubleblindmag.com/mdma-and-the-fda-take-two/",
+      "title": "MDMA and the FDA, Take Two",
+      "publisher": "DoubleBlind",
+      "date": "2026-08-24",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Lykos said on 2024-08-09 it would seek a meeting to ask FDA to reconsider the CRL. After that Type A meeting Lykos reported (2024-10-21) a 'path forward' that still included an additional Phase 3 trial plus a third-party review of prior data, so FDA did not withdraw its request. No formal dispute resolution decision or reconsideration grant has been published by FDA, Lykos or its successor Resilient Pharmaceuticals through 2026-09-13. Resilient's August 2026 resubmission without a new Phase 3 relies on third-party VA data, a 32-subject cardiac safety study and an audit; reporting shows no FDA statement waiving the Phase 3 request, no acceptance-for-review notice and no goal date, and a resubmission accepted for review would not count in any case. The Lykos and Resilient websites could not be read (redirect loop and empty page).",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0033",
+    "template": "court_outcome",
+    "area": "payer_policy",
+    "asset": "UnitedHealthcare / Optum pre-payment review of mental health claims (parity compliance)",
+    "entity": "US federal or state courts; US Department of Labor (EBSA), state attorneys general or state insurance regulators",
+    "title": "Parity litigation or enforcement over UnitedHealthcare/Optum pre-payment review of mental health claims",
+    "proposition": "A lawsuit or a regulator enforcement action alleging that UnitedHealthcare, United Behavioral Health or Optum's pre-payment review of mental health claims violates mental health parity law is filed.",
+    "criterion": "TRUE on the docket date of the first complaint filed in a US federal or state court, or the announcement date of the first enforcement action by the US Department of Labor, a state attorney general or a state insurance regulator, that names UnitedHealthcare, United Behavioral Health or Optum as defendant or respondent and alleges that pre-payment review (post-service, pre-payment claim review) of mental health or substance use disorder claims violates the Mental Health Parity and Addiction Equity Act or a state mental health parity law. Actions about prior authorization or other utilization review that do not name pre-payment review do not count. A filed complaint counts; no verdict, order or settlement is needed. Regulator press releases are a secondary source. FALSE when no such complaint or action has been filed or announced by the deadline.",
+    "resolution_source": {
+     "name": "CourtListener (RECAP federal and state dockets); DOL/EBSA and New York Attorney General press releases as secondary",
+     "url": "https://www.courtlistener.com/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Yet more litigation' is read as a new parity complaint or enforcement action over the pre-payment review policy the post describes, after the 2021 DOL / New York AG settlement the author quotes. A private (individual or class) complaint or a public enforcement action both count.",
+     "court_outcome is the closest template for a litigation claim; the event resolves on initiation (docket date of the complaint or announcement of the enforcement action), not on a later ruling.",
+     "'yet more litigation' = a new parity suit or enforcement action on the pre-payment review policy; the 2021 settlement matter itself does not count.",
+     "Private, Department of Labor or state attorney general actions all count; the plaintiff is not named."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0033",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%22parity%22+%28Optum+OR+%22United+Behavioral+Health%22+OR+UnitedHealthcare+OR+%22United+Healthcare%22%29&type=r&order_by=dateFiled+desc&filed_after=08%2F01%2F2021",
+      "title": "RECAP docket search: pre-payment/prepayment review + parity + United/Optum names, filed after 2021-08-01 (5 cases, none with a United or Optum defendant on a parity claim over pre-payment review)",
+      "publisher": "CourtListener (Free Law Project)",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%28Optum+OR+%22United+Behavioral+Health%22%29&type=r&order_by=dateFiled+desc&filed_after=01%2F01%2F2024",
+      "title": "RECAP docket search: pre-payment/prepayment review + Optum or United Behavioral Health, filed after 2024-01-01 (6 cases, none a mental health parity action)",
+      "publisher": "CourtListener (Free Law Project)",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.apaservices.org/practice/legal/managed/optum-pauses-prepayment-review",
+      "title": "Optum pauses prepayment review of psychologists' claims",
+      "publisher": "APA Services",
+      "date": "2024-10-25",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://news.delaware.gov/2025/09/17/450k-in-mental-health-parity-penalties-issued-to-unitedhealthcare/",
+      "title": "$450K in mental health parity penalties issued to UnitedHealthcare",
+      "publisher": "Delaware Department of Insurance",
+      "date": "2025-09-17",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://mn.gov/commerce/news/?id=17-624065",
+      "title": "Minnesota Department of Commerce consent order with UnitedHealthcare over mental health parity",
+      "publisher": "Minnesota Department of Commerce",
+      "date": "2024-05-14",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/kantor--kantor-llp-new-suit-highlights-closing-window-for-thousands-denied-unitedhealthcare-mental-health-and-addiction-coverage-302900553.html",
+      "title": "Kantor & Kantor: new suit (J.B. v. United Behavioral Health, N.D. Cal. 3:26-cv-08713, filed 2026-08-20)",
+      "publisher": "Kantor & Kantor LLP (PR Newswire)",
+      "date": "2026-08-20",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20210812",
+      "title": "US Department of Labor, New York Attorney General settlements with United Behavioral Health, United Healthcare Insurance Co. (the 2021 matter, excluded)",
+      "publisher": "US Department of Labor",
+      "date": "2021-08-12",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "No qualifying complaint or enforcement action found. CourtListener RECAP searches for pre-payment/prepayment review with parity terms return no post-2021 case naming UnitedHealthcare, UBH or Optum as defendant on that theory (nearest hits name Cigna, Aetna, Health Net, Anthem). Parity actions found against United do not name pre-payment review: Delaware penalties (Sept 2025), Minnesota consent order (May 2024), J.B. v. UBH (care guidelines, Aug 2026). APA groups sent Optum a letter in Oct 2024 but filed nothing. RECAP and state dockets are incomplete; the DOL newsroom blocked a fetch.",
+    "resolver": "R1",
+    "resolved_at": "2026-12-04",
+    "version": 2
+   }
+  },
+  {
+   "event": {
+    "id": "E-0034",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "Xanomeline-trospium (Cobenfy) for bipolar disorder",
+    "entity": "FDA",
+    "title": "FDA approval of xanomeline-trospium (Cobenfy) for bipolar disorder",
+    "proposition": "The FDA approves xanomeline-trospium (Cobenfy) for a bipolar disorder indication.",
+    "criterion": "TRUE on the date the FDA approval letter or the Drugs@FDA entry (or the sponsor's approval announcement) is dated for an application that adds a bipolar disorder indication to the xanomeline-trospium (Cobenfy) label. Any bipolar I or bipolar II indication counts (for example, acute manic or mixed episodes, depressive episodes, or maintenance), as monotherapy or as an adjunct, and the reading is logged. A complete response letter, a positive advisory vote, a filing acceptance, a trial start or a trial result is not an approval. Approval by a regulator other than the FDA does not count. FALSE when no such indication appears on the Cobenfy label in Drugs@FDA by the deadline.",
+    "resolution_source": {
+     "name": "Drugs@FDA (xanomeline-trospium / Cobenfy approval letters and labeling); Bristol Myers Squibb press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'They are going to be bringing this drug to bipolar disorder' is read as FDA approval of xanomeline-trospium (Cobenfy) for a bipolar disorder indication: the observable end state of bringing a drug to a condition. A trial start, a trial result or a filing does not resolve the event.",
+     "'bipolar disorder' includes any bipolar I or bipolar II indication, as monotherapy or adjunct; a label narrower than 'bipolar disorder' counts, per the drug_approval template rule.",
+     "'and other conditions' is split off as owen-1309-b and is not written into this event."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0034",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216158",
+      "title": "Drugs@FDA: COBENFY (xanomeline tartrate; trospium chloride), NDA 216158, approval and supplement history",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.psychiatrictimes.com/view/xanomeline-trospium-in-treatment-refractory-bipolar-i-disorder-with-psychosis",
+      "title": "Xanomeline-trospium in treatment-refractory bipolar I disorder with psychosis",
+      "publisher": "Psychiatric Times",
+      "date": "2026-08-05",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://ctv.veeva.com/study/a-study-to-evaluate-the-efficacy-and-safety-of-karxt-for-the-treatment-of-manic-episodes-in-bipolar-1",
+      "title": "A study to evaluate the efficacy and safety of KarXT for the treatment of manic episodes in bipolar I disorder (BALSAM, phase 3, recruiting)",
+      "publisher": "Veeva Clinical Trials (registry mirror)",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "Drugs@FDA lists two actions for NDA 216158: the original approval of 2024-09-26 (schizophrenia) and SUPPL-5 of 2026-11-25, a container/carton labeling supplement. No efficacy supplement and no bipolar indication. The BMS phase 3 BALSAM mania trials are listed as still recruiting, and an August 2026 Psychiatric Times case report states the drug is not indicated for bipolar disorder. No BMS filing or approval announcement for bipolar disorder was found.",
+    "resolver": "R1",
+    "resolved_at": "2026-12-04",
+    "version": 2
+   }
+  },
+  {
+   "event": {
+    "id": "E-0035",
+    "template": "trial_result",
+    "area": "clinical_trial",
+    "asset": "Early-TMS randomized trial (rTMS/iTBS versus SSRI for depression in pregnancy; Becker-Sadzio et al. protocol)",
+    "entity": "Early-TMS trial investigators (Becker-Sadzio et al.)",
+    "title": "Early-TMS trial (rTMS/iTBS versus SSRI for depression in pregnancy) reports its primary result",
+    "proposition": "The Early-TMS randomized trial reports its primary comparison of rTMS/iTBS versus SSRI treatment in pregnant women with depression (either direction).",
+    "criterion": "TRUE on the date of the first public report of the Early-TMS trial's primary outcome result: the peer-reviewed primary results publication, or the investigators' topline release or a results posting in the trial registry named in the Becker-Sadzio et al. 2025 protocol, whichever is first. The result may favour either arm or neither; the event is about a primary result being reported. The protocol publication, a recruitment update, an interim safety report or a conference abstract without the primary outcome estimate does not count. Resolution source: the peer-reviewed Early-TMS primary results publication (PubMed), with the trial registry entry named in the protocol as the secondary source. FALSE when no primary outcome result has been reported by the deadline.",
+    "resolution_source": {
+     "name": "Early-TMS primary results publication (PubMed); trial registry entry named in the Becker-Sadzio et al. 2025 protocol as secondary source",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'One more RCT coming this year' and 'soon, thanks to the Early-TMS trial, we will have a direct comparison' are read together as a 2025 report of the trial's rTMS/iTBS-versus-SSRI comparison. Reading 'coming this year' as the trial being run, not reported, would set a different deadline.",
+     "The claim is about timing, so the event resolves on the first public report of the primary outcome in either direction, not on which arm wins (the author withholds his pick; see owen-1685).",
+     "The trial is identified only by the author's words: the Early-TMS trial, Becker-Sadzio et al. protocol published February 2025, rTMS/iTBS versus SSRI in pregnant women with depression. No registry number is given, so none is written."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0035",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://clinicaltrials.gov/study/NCT06545474",
+      "title": "Effects of rTMS Compared to SSRI as Early Treatment of Depression (Early-TMS), NCT06545474",
+      "publisher": "ClinicalTrials.gov (U.S. National Library of Medicine)",
+      "date": "2024-08-19",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12500817/",
+      "title": "Effectiveness of rTMS compared to SSRI as early treatment of depression - study protocol of a randomized controlled trial (Early-TMS)",
+      "publisher": "European Archives of Psychiatry and Clinical Neuroscience (via PubMed Central)",
+      "date": "2025-02-22",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%22Early-TMS%22+OR+(rTMS+SSRI+%22early+treatment%22+depression+Becker-Sadzio)&retmode=json&retmax=50&sort=date",
+      "title": "PubMed E-utilities search for Early-TMS publications (1 record: the protocol, PMID 39985658)",
+      "publisher": "NCBI PubMed",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "The Early-TMS trial is identified by the Becker-Sadzio et al. protocol (Eur Arch Psychiatry Clin Neurosci, 2025-02-22), which names ClinicalTrials.gov NCT06545474 as its registry (sponsor University Hospital Tuebingen). PubMed holds only the protocol (PMID 39985658); no primary-results paper. The ClinicalTrials.gov record (last update posted 2024-08-19) shows status 'Not yet recruiting', estimated primary completion 2026-12-31, 106 planned participants and no posted results; no investigator topline release was found. Reading note: the proposition says 'pregnant women with depression', but the registered Early-TMS trial enrols medication-naive adults (18-65) with MDD and excludes pregnancy. Resolved on the named trial; the registry should correct the population wording. No primary result reported as of 2026-09-13.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0047",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "COMP360 (Compass Pathways' synthetic psilocybin) for major depressive disorder, including TRD",
+    "entity": "US Food and Drug Administration",
+    "title": "FDA approval of COMP360 (psilocybin) for major depressive disorder",
+    "proposition": "The FDA approves COMP360 (psilocybin) for a major depressive disorder indication.",
+    "criterion": "TRUE on the date of the FDA approval letter (Drugs@FDA entry; Compass Pathways' approval announcement as a secondary source) for COMP360 (psilocybin) with an indication in major depressive disorder, including treatment-resistant depression or another MDD subpopulation. A complete response letter, a positive advisory committee vote, filing acceptance, priority review or breakthrough therapy designation is not approval. An approval for an indication outside the depressive disorders (for example PTSD alone) does not count. FALSE at the deadline when no such approval is dated in Drugs@FDA by then. Resolution source: Drugs@FDA.",
+    "resolution_source": {
+     "name": "Drugs@FDA; Compass Pathways press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": "phase3_to_approval_psychiatry",
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "TRD counts as MDD: a label narrower than the claim's indication counts when the claim's indication reasonably includes it (template rule, reading logged).",
+     "'COMP360 and KetaFree ... will be approved for MDD by FDA' is 'A and B' and is split; KetaFree is coded at owen-2032-b.",
+     "Related proposal new:fda-psilocybin-approval (angermayer-0008-b) is on any psilocybin product; this event is on COMP360 for MDD specifically."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0047",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000059/q22026pressrelease.htm",
+      "title": "Compass Pathways Announces Second Quarter and First Half 2026 Financial Results and Business Highlights (Form 8-K exhibit)",
+      "publisher": "Compass Pathways plc via SEC EDGAR",
+      "date": "2026-08-05",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://investingnews.com/compass-pathways-new-52-week-topline-open-label-data-from-phase-3-comp005-trial-demonstrates-additional-benefit-from-another-comp360-dose-in-part-c-extending-durability-out-to-1-year/",
+      "title": "Compass Pathways' New 52-Week Topline Open-Label Data from Phase 3 COMP005 Trial Demonstrates Additional Benefit from Another COMP360 Dose in Part C Extending Durability Out to 1 Year",
+      "publisher": "Compass Pathways press release via Investing News Network",
+      "date": "2026-09-09",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22PSILOCYBIN%22",
+      "title": "openFDA Drugs@FDA dataset query for psilocybin (no matches)",
+      "publisher": "U.S. Food and Drug Administration (openFDA)",
+      "date": "2026-09-11",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "title": "Drugs@FDA: FDA-Approved Drugs",
+      "publisher": "U.S. Food and Drug Administration",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Drugs@FDA, queried through the openFDA drugsfda dataset (data last updated 2026-09-11), lists no application for psilocybin or for Compass Pathways. Compass's Q2 2026 results release (2026-08-05) and its 2026-09-09 release state that the rolling NDA for COMP360 in treatment-resistant depression is still being submitted, with final submission expected in Q4 2026 and commercial launch expected in H1 2027 'subject to FDA approval'. Rolling review, the Commissioner's National Priority Voucher and Breakthrough Therapy designation are not approval. No approval letter exists as of 2026-09-13.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  }
+ ]
+}

@@ -20,7 +20,8 @@ Each person's number is a Brier score on checkable claims. A claim is admitted w
 - `data/raw/` the archive list, the paid manifest, the coverage list and the packet indexes. The post text itself is fetched locally and is not committed (see Source text).
 - `lib/score/` pure scoring library (Brier, cluster bootstrap, Wilson, calibration, kappa, panels, leaderboard); `lib/data/` schemas, loader, derive layer.
 - `components/charts/` hand-written SVG charts with pure layout functions; `app/` pages.
-- `scripts/` and `scripts/pipeline/` data collection and the coding pipeline; `prompts/` the finder, coder, consolidation, resolver and recheck instructions.
+- `data/sources.json` where each forecaster publishes, how each channel is collected and how far.
+- `scripts/` and `scripts/pipeline/` data collection and the coding pipeline; `prompts/` the finder, coder, screener, consolidation, resolver and recheck instructions; `scripts/experiments/` the measurements behind the gate thresholds.
 
 ## Run it
 
@@ -42,9 +43,21 @@ pnpm snapshot        # recompute data/generated/scores.json
 pnpm build           # validate, drift check, static build
 ```
 
-## Adding statements after a release
+## Running a data round
 
-`import-sweep.ts <slug> <research file>` appends verified rows to the census with stable ids; `build-coding-packets.ts --new` packs only uncoded rows into new packets; coder A and coder B agents code them; `build-tiebreak-packet.ts --new` sends the admission splits to coder C; `consolidate-registry.ts prep` lists only unmapped proposals, a grouping agent writes `registry-groups-N.json`, entry agents write `registry-entries-N-*.json`, then `assemble --groups ... --entries ... --created <date> --version <rules>` and `apply` (the map merges with earlier runs); `intake-merge.ts` rebuilds the statements and items (idempotent); `freeze.ts <release>`; `build-resolution-packets.ts 8 --missing`; resolver agents; `apply-outcomes.ts`; `build-recheck-packets.ts 10 --occurred`; recheck agents; `apply-rechecks.ts`; `pnpm snapshot`.
+A round brings the ledger up to date: new posts, new statements, new outcomes, a new snapshot. [docs/ROUNDS.md](docs/ROUNDS.md) is the runbook: the commands for each stage, the tool each stage uses and why, and how to add a forecaster or a channel. `pnpm data:round` reads the files and prints what each stage still has to do.
+
+A round is cheap because each stage uses the smallest tool that does the job. Each choice was measured against the committed labels before it went in (`scripts/experiments/`, 4 December 2026).
+
+- **Collection** uses free structured sources where they exist: Substack's API for posts (`--forecaster <slug>` for any forecaster in `data/sources.json`), a free X proxy (`pnpm data:x`), openFDA and ClinicalTrials.gov for outcomes. LinkedIn and interviews need a search agent.
+- **Gate** (`scripts/pipeline/gate.ts`, settings in `gate-config.json`). A decision model (TypeSafe Jev, about $0.04 per million input tokens) scores how likely a post or a statement is to hold an admissible forecast. It never admits or rejects anything; it decides what a more careful reader looks at.
+  - Posts: the finder skips essays that score below 0.10 and social posts below 0.05, and still reads a seeded 20 percent of them as an audit sample. On Muir's archive every one of the 47 posts with an admitted or void statement scores above 0.10, and 54 percent of the other 1,100 fall below it.
+  - Statements: those below 0.10 go to a screener instead of two coders. On 227 admitted or void statements and 600 sampled rejections, 226 score above 0.10 and 52 percent of the rejections fall below it. Statements the gate labels out of area go to the screener too: none of the 73 that both coders read in the December 2026 round was admitted.
+- **Screener** (`prompts/screen.md`). One coder decides admission only for the low-scoring statements. A rejection settles the statement (`coders.gate` is `screen`); an admission sends it to coders A and B, so every admitted item is still double-coded.
+- **Outcome watch** (`pnpm data:watch`). Lists the events whose check date has passed since the last look and replays the openFDA and ClinicalTrials.gov queries behind recorded outcomes. It costs nothing, writes no outcome, and tells the blind resolver where to look.
+- **Judgement stays with the strongest readers.** Two independent coders set every admitted item, a blind resolver with web search sets every outcome, and an adversarial recheck challenges every outcome that moves a score. A decision model was tested as a resolution judge and rejected: it disagreed with 19 of 137 recorded outcomes.
+
+The gate needs `TYPESAFE_API_KEY`. Without `--gate` the packet builders behave as in release 1.
 
 ## Site
 
@@ -52,7 +65,7 @@ The pages follow `docs/ux-spec.md`: a masthead with the site name and subject, o
 
 ## Pipeline order
 
-fetch-archive, fetch-posts, paid capture (browser session), coverage, build-packets, census extraction (agents), census-merge, import-timeline, import-comparators, build-coding-packets, coder A and coder B (agents), prefilter-audit (coder B's admission check of the set-aside sample), consolidate-registry prep, assemble and apply (a grouping agent with the scope gate, then entry-writing agents, in between), build-tiebreak-packet, tiebreak coder C (agent), intake-merge, freeze, build-resolution-packets, resolver (agents), apply-outcomes, build-recheck-packets, rechecker (agents), apply-rechecks, snapshot, build. Every script appends to `data/audit/log.jsonl`.
+Release 1 was built in this order; later rounds follow [docs/ROUNDS.md](docs/ROUNDS.md). fetch-archive, fetch-posts, paid capture (browser session), coverage, build-packets, census extraction (agents), census-merge, import-timeline, import-comparators, build-coding-packets, coder A and coder B (agents), prefilter-audit (coder B's admission check of the set-aside sample), consolidate-registry prep, assemble and apply (a grouping agent with the scope gate, then entry-writing agents, in between), build-tiebreak-packet, tiebreak coder C (agent), intake-merge, freeze, build-resolution-packets, resolver (agents), apply-outcomes, build-recheck-packets, rechecker (agents), apply-rechecks, snapshot, build. Every script appends to `data/audit/log.jsonl`.
 
 ## Source text
 

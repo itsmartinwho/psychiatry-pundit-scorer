@@ -281,6 +281,189 @@
     }
    ],
    "note": "Intake frozen before resolution; every item in this release is retrospective (coded after its outcome was public) unless tagged prospective."
+  },
+  {
+   "release": "1.2.0",
+   "frozen_at": "2026-12-04T21:02:30.273Z",
+   "files": [
+    {
+     "path": "data/intake/owen.json",
+     "sha256": "fda0132a955b198d8dbf71f0915c2cae8601820dc78b3ed8e0836b36188b2ff6"
+    },
+    {
+     "path": "data/intake/angermayer.json",
+     "sha256": "508229bd5b7fdb62a87d05c4e791be41babaab297453c5ca6a955e532c8bfcc7"
+    },
+    {
+     "path": "data/intake/doblin.json",
+     "sha256": "4386e1d298fa2657f31f5c9de7c3f00904866e64edb5f6b13f9dcf2427830186"
+    },
+    {
+     "path": "data/intake/coder-b/owen.json",
+     "sha256": "de68fae51c16012e8d5348bdd8c982d7609b072d3cb646358d22eff56f0a840b"
+    },
+    {
+     "path": "data/intake/coder-b/angermayer.json",
+     "sha256": "7f7552eaac5cced23f93d1bf97f02c5dd123ba51886bcd60e04834aada237650"
+    },
+    {
+     "path": "data/intake/coder-b/doblin.json",
+     "sha256": "59660da9937865e14fd89627985cb1845b203e4a6f9b533543d280b5319acb48"
+    },
+    {
+     "path": "data/registry/events.json",
+     "sha256": "22355413ba378229e900d46bb78c1e8f7a096af1f922592b4a165fbb48f11462"
+    },
+    {
+     "path": "data/statements/owen.json",
+     "sha256": "0b3b905c925ae86f3b0fd6e6ada890235d8f23bd481932df0baa8eb18519f24b"
+    },
+    {
+     "path": "data/statements/angermayer.json",
+     "sha256": "57fc6b7ff10697d200e95969b088056e6a1b7eaa70e2f568816fbded13394925"
+    },
+    {
+     "path": "data/statements/doblin.json",
+     "sha256": "9ace991709f485f2eebd2f04d2c5bc18e4301ddae6fd8ee226c8c655868875da"
+    }
+   ],
+   "note": "Intake frozen before resolution; an item is retrospective (coded after its outcome was public) unless tagged prospective."
+  },
+  {
+   "release": "1.2.1",
+   "frozen_at": "2026-12-04T23:34:30.863Z",
+   "files": [
+    {
+     "path": "data/intake/owen.json",
+     "sha256": "a6d3d5df0e70c299ecb9714916c87a24872cc1cb76c8afd8cb79629f66dee237",
+     "sha256_untagged": "cb90a24c4179a3ee8fe9f6b0ec027bd9ee65c110e000f1b41074e7869c88ca6d",
+     "prospective_ids": [
+      "owen-0420",
+      "owen-1269",
+      "owen-1309",
+      "owen-1696",
+      "owen-1698",
+      "owen-1700",
+      "owen-1809",
+      "owen-1813",
+      "owen-1834",
+      "owen-1835",
+      "owen-1891",
+      "owen-1893",
+      "owen-1918",
+      "owen-1955",
+      "owen-1994",
+      "owen-2026",
+      "owen-2028",
+      "owen-2029",
+      "owen-2030",
+      "owen-2031",
+      "owen-2032",
+      "owen-2033",
+      "owen-2038",
+      "owen-2099",
+      "owen-2232",
+      "owen-2239",
+      "owen-2285",
+      "owen-2326",
+      "owen-2342",
+      "owen-2343",
+      "owen-2346",
+      "owen-2385",
+      "owen-2396",
+      "owen-2466",
+      "owen-2470",
+      "owen-2479",
+      "owen-2521"
+     ]
+    },
+    {
+     "path": "data/intake/angermayer.json",
+     "sha256": "71666c35a277fa6eb405336eb55ba4945227cceddcde97a987340a66d161f62c",
+     "sha256_untagged": "b4e395dd5e03ea98e31db4684a0c2bba30262f1bd5d0b191be52ad292a22b6a8",
+     "prospective_ids": [
+      "angermayer-0024",
+      "angermayer-0025",
+      "angermayer-0036",
+      "angermayer-0046",
+      "angermayer-0074",
+      "angermayer-0075",
+      "angermayer-0087",
+      "angermayer-0091",
+      "angermayer-0102",
+      "angermayer-0103",
+      "angermayer-0115",
+      "angermayer-0116",
+      "angermayer-0125",
+      "angermayer-0139",
+      "angermayer-0140",
+      "angermayer-0141",
+      "angermayer-0143",
+      "angermayer-0163",
+      "angermayer-0164",
+      "angermayer-0168",
+      "angermayer-0179",
+      "angermayer-0276",
+      "angermayer-0290",
+      "angermayer-0574",
+      "angermayer-0621",
+      "angermayer-0648",
+      "angermayer-0663"
+     ]
+    },
+    {
+     "path": "data/intake/doblin.json",
+     "sha256": "b6c1d180ba135ba696a596c7a121ad41fd8bde48e61d34b60ab16677e08c5e65",
+     "sha256_untagged": "31f634d77544227648e33e38b3cb399312cbc4346217308a6e6a5957a75d0a0f",
+     "prospective_ids": [
+      "doblin-0019",
+      "doblin-0124",
+      "doblin-0142",
+      "doblin-0152",
+      "doblin-0211",
+      "doblin-0223",
+      "doblin-0224",
+      "doblin-0228",
+      "doblin-0229",
+      "doblin-0230",
+      "doblin-0239",
+      "doblin-0240",
+      "doblin-0241",
+      "doblin-0244",
+      "doblin-0299",
+      "doblin-0302"
+     ]
+    },
+    {
+     "path": "data/intake/coder-b/owen.json",
+     "sha256": "e48ed0ac5b6e97a86b51271dc8717b3dd04d81ec45a586516023fadca0e8182b"
+    },
+    {
+     "path": "data/intake/coder-b/angermayer.json",
+     "sha256": "7154e1a9d87915a1927a91508a60829df039491860ad5f0cbbb6c6037d4ebc4c"
+    },
+    {
+     "path": "data/intake/coder-b/doblin.json",
+     "sha256": "59660da9937865e14fd89627985cb1845b203e4a6f9b533543d280b5319acb48"
+    },
+    {
+     "path": "data/registry/events.json",
+     "sha256": "22355413ba378229e900d46bb78c1e8f7a096af1f922592b4a165fbb48f11462"
+    },
+    {
+     "path": "data/statements/owen.json",
+     "sha256": "2a098792195df614d8f2b723187243470abc522a58b5aed425921fcee766251a"
+    },
+    {
+     "path": "data/statements/angermayer.json",
+     "sha256": "9ba638d11c4993fedd1216d1a82ed65b712235d26ec6fa79b05fdec6d4787981"
+    },
+    {
+     "path": "data/statements/doblin.json",
+     "sha256": "9ace991709f485f2eebd2f04d2c5bc18e4301ddae6fd8ee226c8c655868875da"
+    }
+   ],
+   "note": "Refreeze on 2026-12-04 after release 1.2.0: no item added. owen-2556 withdrawn as CONTROL (the forecaster was an investigator on the SWIFT trial); the prospective tag is now set by one rule for every item, which moves it onto release 1 items whose check date fell after their coding date. First release to carry the tag-free hash."
   }
  ]
 }

@@ -1,0 +1,949 @@
+{
+ "packet": "resolve-6-01.json",
+ "as_of": "2026-12-04",
+ "events": [
+  {
+   "id": "E-0028",
+   "template": "quantity_threshold",
+   "area": "company_market",
+   "asset": "atai Life Sciences common stock (Nasdaq: ATAI, or its successor listing): market capitalization",
+   "entity": "atai Life Sciences",
+   "title": "atai Life Sciences market capitalization at or above US$10 billion",
+   "proposition": "The market capitalization of atai Life Sciences (Nasdaq: ATAI, or its successor listing) is at or above US$10 billion at a market close, per Nasdaq closing price and shares outstanding in SEC filings.",
+   "criterion": "Resolved on the named data series only: the market capitalization of atai Life Sciences (Nasdaq: ATAI, or its successor listing), computed as the Nasdaq closing share price multiplied by the shares outstanding stated on the cover page of atai's most recent periodic SEC filing on EDGAR. TRUE on the first trading day on which that closing market capitalization is at or above US$10 billion. The threshold is in the forecaster's words, so it resolves as binary at US$10 billion with no band. FALSE at the deadline when no market close has reached US$10 billion. If the shares stop trading with no successor listing and no price series has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+   "resolution_source": {
+    "name": "Nasdaq closing price for ATAI and shares outstanding in atai Life Sciences periodic filings on SEC EDGAR",
+    "url": "https://www.sec.gov/edgar/search/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": {
+    "metric": "Market capitalization of atai Life Sciences (Nasdaq: ATAI, or successor listing) at a market close",
+    "threshold": 10000000000,
+    "direction": ">=",
+    "unit": "USD",
+    "series": "Nasdaq closing price of ATAI multiplied by shares outstanding on the cover page of atai's most recent periodic SEC filing (SEC EDGAR)"
+   },
+   "readings": [
+    "'double-, triple-digit billion-dollar company' = market capitalization of at least USD 10 billion; the range's lower bound is the threshold."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-09-13",
+   "version": "1.0.0",
+   "related_timeline": [
+    {
+     "id": "T-0018",
+     "date": "2023-03-06",
+     "entity": "atai Life Sciences",
+     "event": "atai lays off about 30% of staff and reviews its pipeline two months after the PCN-101 (R-ketamine) phase 2a miss.",
+     "source_url": "https://www.fiercebiotech.com/biotech/2-months-after-depression-fail-atai-lays-30-and-reviews-pipeline-again",
+     "source_org": "Fierce Biotech",
+     "key_number": "~30% of workforce"
+    },
+    {
+     "id": "T-0043",
+     "date": "2023-10-26",
+     "entity": "Nue Life Health",
+     "event": "Venture studio Beckley Waves acquires ketamine telehealth company Nue Life after Nue Life's standalone model faltered.",
+     "source_url": "https://www.globenewswire.com/news-release/2023/10/26/2767610/0/en/beckley-waves-acquires-nue-life.html",
+     "source_org": "GlobeNewswire",
+     "key_number": "terms undisclosed"
+    },
+    {
+     "id": "T-0049",
+     "date": "2024-01-04",
+     "entity": "atai Life Sciences / Beckley Psytech",
+     "event": "atai makes a $50M strategic investment in Beckley Psytech, taking a minority stake in the 5-MeO-DMT developer.",
+     "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlBCX3owb09jd2pXS0h5WlItZTY1dXRqendTanZYbXFxVkxIMWROUzMwZjlvS1cwbmNkMXR0enJ3aVlNVFROVWs0UGlRWThzRjdDazBGS3Q4WWg0UDRhT1VnMmQzbm45Z3NVdFpZX1B4WUQyVUZQdUFqQkcwQXZ5WkpaMzhSTFRFcllzRjRXZnhxM2ZNQ2NkVg?oc=5",
+     "source_org": "Psychedelic Alpha",
+     "key_number": "$50M; ~35.5% stake"
+    },
+    {
+     "id": "T-0073",
+     "date": "2024-08-12",
+     "entity": "Neuronetics / Greenbrook TMS",
+     "event": "Neuronetics agrees an all-stock merger with Greenbrook TMS, the largest US TMS clinic network; Neuronetics stock falls on the news.",
+     "source_url": "https://www.medtechdive.com/news/neuronetics-greenbrook-merger-neurostar/724049/",
+     "source_org": "MedTech Dive",
+     "key_number": "all-stock; ~57%/43% ownership split"
+    },
+    {
+     "id": "T-0114",
+     "date": "2025-04-07",
+     "entity": "New Mexico Governor Lujan Grisham",
+     "event": "Governor signs SB 219, the Medical Psilocybin Act (effective June 20, 2025): DOH program for PTSD, TRD, SUD and end-of-life distress; $1M program and $0.5M UNM research funds.",
+     "source_url": "https://sourcenm.com/2025/04/10/medical-psilocybin-act-becomes-law-in-new-mexico-but-whats-next/",
+     "source_org": "Source New Mexico",
+     "key_number": "SB 219; $1.5M"
+    },
+    {
+     "id": "T-0120",
+     "date": "2025-06-02",
+     "entity": "atai Life Sciences / Beckley Psytech",
+     "event": "atai agrees an all-share combination with Beckley Psytech, contingent on BPL-003 phase 2b success, plus a $30M private placement.",
+     "source_url": "https://www.globenewswire.com/news-release/2025/06/02/3091657/0/en/atai-life-sciences-and-beckley-psytech-to-combine-creating-a-global-leader-in-psychedelic-mental-health-therapies.html",
+     "source_org": "atai Life Sciences",
+     "key_number": "Beckley valued ~$390M; ~31% of combined company; $30M PIPE"
+    },
+    {
+     "id": "T-0127",
+     "date": "2025-07-01",
+     "entity": "atai Life Sciences / Beckley Psytech (BPL-003)",
+     "event": "Phase 2b of single-dose intranasal BPL-003 (5-MeO-DMT) in TRD meets primary and all key secondary endpoints; 8 mg dose advances toward phase 3.",
+     "source_url": "https://www.globenewswire.com/news-release/2025/07/01/3108164/0/en/atai-Life-Sciences-and-Beckley-Psytech-Announce-Positive-Topline-Results-from-the-Phase-2b-Study-of-BPL-003-in-Patients-with-Treatment-Resistant-Depression.html",
+     "source_org": "atai Life Sciences",
+     "key_number": "n=193; 8 mg and 12 mg met primary MADRS endpoint at day 29"
+    },
+    {
+     "id": "T-0132",
+     "date": "2025-08-20",
+     "entity": "Lykos Therapeutics",
+     "event": "Lykos names former Point72 capital markets head Nick McEntire as president under the Gracias-led ownership.",
+     "source_url": "https://www.bloomberg.com/news/articles/2025-08-20/lykos-names-point72-capital-markets-head-mcentire-as-president",
+     "source_org": "Bloomberg",
+     "key_number": "new president"
+    },
+    {
+     "id": "T-0133",
+     "date": "2025-08-28",
+     "entity": "Lykos Therapeutics / Resilient Pharmaceuticals",
+     "event": "Lykos Therapeutics rebrands as Resilient Pharmaceuticals following the Gracias-led recapitalization.",
+     "source_url": "https://psychedelicalpha.com/news/p%CE%B1-psychedelic-bulletin-207-lykos-rebrands-to-resilient-pharma-pushes-back-on-norways-ketamine-reimbursement-decision-abbvie-gilgamesh-deal-viewed-as-validation/",
+     "source_org": "Psychedelic Alpha",
+     "key_number": "name change"
+    },
+    {
+     "id": "T-0145",
+     "date": "2025-11-05",
+     "entity": "AtaiBeckley",
+     "event": "atai and Beckley Psytech complete their combination to form AtaiBeckley; a $150M October 2025 offering funds operations into 2029.",
+     "source_url": "https://www.biospace.com/press-releases/atai-life-sciences-and-beckley-psytech-announce-the-successful-completion-of-their-strategic-combination-to-create-ataibeckley-a-global-leader-in-transformative-mental-health-therapies",
+     "source_org": "AtaiBeckley via BioSpace",
+     "key_number": "Beckley holders ~28% of combined company; $150M offering"
+    },
+    {
+     "id": "T-0153",
+     "date": "2025-12-04",
+     "entity": "Sens. Booker and Paul; Reps. Dean and Mace",
+     "event": "Freedom to Heal Act introduced to require a DEA registration pathway for physicians to administer MDMA and psilocybin to patients with severe, life-threatening conditions.",
+     "source_url": "https://psychedelicstoday.com/2026/07/30/psychedelic-policy-briefing-july-27-2026/",
+     "source_org": "Psychedelics Today"
+    },
+    {
+     "id": "T-0159",
+     "date": "2026-01-05",
+     "entity": "Cybin / Helus Pharma",
+     "event": "Cybin rebrands as Helus Pharma and moves its US listing to Nasdaq under ticker HELP.",
+     "source_url": "https://www.streetinsider.com/Corporate+News/Cybin+to+move+listing+to+NASDAQ,+rebrand+as+Helus+Pharma/25758207.html",
+     "source_org": "StreetInsider",
+     "key_number": "ticker CYBN to HELP"
+    }
+   ]
+  },
+  {
+   "id": "E-0033",
+   "template": "court_outcome",
+   "area": "payer_policy",
+   "asset": "UnitedHealthcare / Optum pre-payment review of mental health claims (parity compliance)",
+   "entity": "US federal or state courts; US Department of Labor (EBSA), state attorneys general or state insurance regulators",
+   "title": "Parity litigation or enforcement over UnitedHealthcare/Optum pre-payment review of mental health claims",
+   "proposition": "A lawsuit or a regulator enforcement action alleging that UnitedHealthcare, United Behavioral Health or Optum's pre-payment review of mental health claims violates mental health parity law is filed.",
+   "criterion": "TRUE on the docket date of the first complaint filed in a US federal or state court, or the announcement date of the first enforcement action by the US Department of Labor, a state attorney general or a state insurance regulator, that names UnitedHealthcare, United Behavioral Health or Optum as defendant or respondent and alleges that pre-payment review (post-service, pre-payment claim review) of mental health or substance use disorder claims violates the Mental Health Parity and Addiction Equity Act or a state mental health parity law. Actions about prior authorization or other utilization review that do not name pre-payment review do not count. A filed complaint counts; no verdict, order or settlement is needed. Regulator press releases are a secondary source. FALSE when no such complaint or action has been filed or announced by the deadline.",
+   "resolution_source": {
+    "name": "CourtListener (RECAP federal and state dockets); DOL/EBSA and New York Attorney General press releases as secondary",
+    "url": "https://www.courtlistener.com/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Yet more litigation' is read as a new parity complaint or enforcement action over the pre-payment review policy the post describes, after the 2021 DOL / New York AG settlement the author quotes. A private (individual or class) complaint or a public enforcement action both count.",
+    "court_outcome is the closest template for a litigation claim; the event resolves on initiation (docket date of the complaint or announcement of the enforcement action), not on a later ruling.",
+    "'yet more litigation' = a new parity suit or enforcement action on the pre-payment review policy; the 2021 settlement matter itself does not count.",
+    "Private, Department of Labor or state attorney general actions all count; the plaintiff is not named."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-09-13",
+   "version": "1.0.0",
+   "related_timeline": [
+    {
+     "id": "T-0003",
+     "date": "2022-01-05",
+     "entity": "Health Canada",
+     "event": "Canada Gazette publishes SOR/2021-271, restoring Special Access Program requests for restricted drugs such as psilocybin and MDMA for patients with serious conditions.",
+     "source_url": "https://gazette.gc.ca/rp-pr/p2/2022/2022-01-05/html/sor-dors271-eng.html",
+     "source_org": "Canada Gazette",
+     "key_number": "SOR/2021-271"
+    },
+    {
+     "id": "T-0005",
+     "date": "2022-02-16",
+     "entity": "FDA",
+     "event": "FDA alerts health care professionals to potential risks of compounded ketamine nasal spray products.",
+     "source_url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-risk-alerts",
+     "source_org": "FDA"
+    },
+    {
+     "id": "T-0012",
+     "date": "2022-11-08",
+     "entity": "Colorado voters",
+     "event": "Colorado voters approve Proposition 122 (Natural Medicine Health Act), decriminalizing five plant psychedelics and authorizing regulated psilocybin healing centers.",
+     "source_url": "https://en.wikipedia.org/wiki/Psilocybin_decriminalization_in_the_United_States",
+     "source_org": "Wikipedia",
+     "key_number": "Proposition 122"
+    },
+    {
+     "id": "T-0014",
+     "date": "2022-12-27",
+     "entity": "Oregon Health Authority",
+     "event": "OHA adopts final administrative rules implementing Measure 109 psilocybin services; license applications open January 2, 2023.",
+     "source_url": "https://ktvz.com/news/oregon-northwest/2022/12/27/oregon-health-authority-adopts-final-rules-to-implement-psilocybin-services-act/",
+     "source_org": "KTVZ"
+    },
+    {
+     "id": "T-0015",
+     "date": "2023-01-02",
+     "entity": "Oregon Psilocybin Services",
+     "event": "Oregon Psilocybin Services begins accepting applications for manufacturer, service center, facilitator and laboratory licenses.",
+     "source_url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx",
+     "source_org": "Oregon Health Authority"
+    },
+    {
+     "id": "T-0018",
+     "date": "2023-03-06",
+     "entity": "atai Life Sciences",
+     "event": "atai lays off about 30% of staff and reviews its pipeline two months after the PCN-101 (R-ketamine) phase 2a miss.",
+     "source_url": "https://www.fiercebiotech.com/biotech/2-months-after-depression-fail-atai-lays-30-and-reviews-pipeline-again",
+     "source_org": "Fierce Biotech",
+     "key_number": "~30% of workforce"
+    },
+    {
+     "id": "T-0021",
+     "date": "2023-03-16",
+     "entity": "Ketamine Wellness Centers (Delic Holdings)",
+     "event": "Ketamine Wellness Centers, a Delic Holdings subsidiary, abruptly shuts all of its ketamine clinics across nine states.",
+     "source_url": "https://www.statnews.com/2023/03/16/ketamine-clinics-network-shuts-down-depression-treatment/",
+     "source_org": "STAT",
+     "key_number": "clinics in 9 states closed"
+    },
+    {
+     "id": "T-0023",
+     "date": "2023-03-22",
+     "entity": "Field Trip Health & Wellness",
+     "event": "Field Trip Health & Wellness obtains CCAA creditor protection from the Ontario Superior Court; PwC named monitor and a sale process starts.",
+     "source_url": "https://financialpost.com/globe-newswire/field-trip-health-wellness-obtains-ccaa-protection",
+     "source_org": "GlobeNewswire via Financial Post",
+     "key_number": "TSX-V: FTHW; 4 remaining clinics"
+    },
+    {
+     "id": "T-0030",
+     "date": "2023-07-05",
+     "entity": "Wesana Health",
+     "event": "Wesana Health closes the sale of its SANA-013 assets, completing its exit from the psychedelics business.",
+     "source_url": "https://www.globenewswire.com/news-release/2023/07/05/2699429/0/en/Wesana-Health-Announces-Closing-of-Previously-Announced-SANA-013-Asset-Sale.html",
+     "source_org": "GlobeNewswire",
+     "key_number": "psychedelics unit discontinued in 2023"
+    },
+    {
+     "id": "T-0043",
+     "date": "2023-10-26",
+     "entity": "Nue Life Health",
+     "event": "Venture studio Beckley Waves acquires ketamine telehealth company Nue Life after Nue Life's standalone model faltered.",
+     "source_url": "https://www.globenewswire.com/news-release/2023/10/26/2767610/0/en/beckley-waves-acquires-nue-life.html",
+     "source_org": "GlobeNewswire",
+     "key_number": "terms undisclosed"
+    },
+    {
+     "id": "T-0050",
+     "date": "2024-01-05",
+     "entity": "Department of Veterans Affairs",
+     "event": "VA issues a request for applications to fund research on MDMA, psilocybin and other psychedelics for PTSD and depression, its first such funding in about six decades.",
+     "source_url": "https://www.military.com/daily-news/2024/01/08/va-fund-research-using-mdma-psilocybin-address-mental-health-disorders-veterans.html",
+     "source_org": "Military.com"
+    },
+    {
+     "id": "T-0051",
+     "date": "2024-01-05",
+     "entity": "Lykos Therapeutics (ex-MAPS PBC)",
+     "event": "MAPS PBC rebrands as Lykos Therapeutics and raises a $100M Series A ahead of its MDMA NDA review.",
+     "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV09xRjlGWTVhalhlQWhMR0ppSUVONnZkNjlXbzdfX25BNkllRl9FRWZoR0NGNFlsY3VrdEI2SmY5d0FRUFJFR2lzNFY2bENwZUFsYUR0QU9NY1Ywc0hNX1pNdWlVTFZFMUxjYnc2QVV6THRIdEdSM2xtUXhENDB2d0Jib0Q?oc=5",
+     "source_org": "Lucid News",
+     "key_number": "$100M Series A"
+    }
+   ]
+  },
+  {
+   "id": "E-0034",
+   "template": "drug_approval",
+   "area": "regulatory",
+   "asset": "Xanomeline-trospium (Cobenfy) for bipolar disorder",
+   "entity": "FDA",
+   "title": "FDA approval of xanomeline-trospium (Cobenfy) for bipolar disorder",
+   "proposition": "The FDA approves xanomeline-trospium (Cobenfy) for a bipolar disorder indication.",
+   "criterion": "TRUE on the date the FDA approval letter or the Drugs@FDA entry (or the sponsor's approval announcement) is dated for an application that adds a bipolar disorder indication to the xanomeline-trospium (Cobenfy) label. Any bipolar I or bipolar II indication counts (for example, acute manic or mixed episodes, depressive episodes, or maintenance), as monotherapy or as an adjunct, and the reading is logged. A complete response letter, a positive advisory vote, a filing acceptance, a trial start or a trial result is not an approval. Approval by a regulator other than the FDA does not count. FALSE when no such indication appears on the Cobenfy label in Drugs@FDA by the deadline.",
+   "resolution_source": {
+    "name": "Drugs@FDA (xanomeline-trospium / Cobenfy approval letters and labeling); Bristol Myers Squibb press release as a secondary source",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'They are going to be bringing this drug to bipolar disorder' is read as FDA approval of xanomeline-trospium (Cobenfy) for a bipolar disorder indication: the observable end state of bringing a drug to a condition. A trial start, a trial result or a filing does not resolve the event.",
+    "'bipolar disorder' includes any bipolar I or bipolar II indication, as monotherapy or adjunct; a label narrower than 'bipolar disorder' counts, per the drug_approval template rule.",
+    "'and other conditions' is split off as owen-1309-b and is not written into this event."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-09-13",
+   "version": "1.0.0",
+   "related_timeline": [
+    {
+     "id": "T-0041",
+     "date": "2023-10-10",
+     "entity": "FDA",
+     "event": "FDA warns patients and providers about risks of compounded ketamine products, including oral formulations used at home for psychiatric disorders via telemedicine.",
+     "source_url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-risk-alerts",
+     "source_org": "FDA"
+    },
+    {
+     "id": "T-0054",
+     "date": "2024-03-07",
+     "entity": "FDA / MindMed",
+     "event": "FDA grants Breakthrough Therapy designation to MM120 (LSD D-tartrate) for generalized anxiety disorder.",
+     "source_url": "https://en.wikipedia.org/wiki/Mind_Medicine",
+     "source_org": "Wikipedia (MindMed)"
+    },
+    {
+     "id": "T-0056",
+     "date": "2024-03-13",
+     "entity": "FDA / Cybin",
+     "event": "FDA grants Breakthrough Therapy designation to CYB003 (deuterated psilocybin analog) as adjunctive treatment for major depressive disorder.",
+     "source_url": "https://en.wikipedia.org/wiki/Cybin",
+     "source_org": "Wikipedia (Cybin)"
+    },
+    {
+     "id": "T-0079",
+     "date": "2024-09-26",
+     "entity": "Bristol Myers Squibb (Cobenfy / KarXT)",
+     "event": "FDA approves Cobenfy (xanomeline-trospium), the first muscarinic agonist for schizophrenia and first new mechanism since clozapine.",
+     "source_url": "https://www.psychiatrictimes.com/view/fda-approves-cobenfy-for-schizophrenia",
+     "source_org": "Psychiatric Times",
+     "key_number": "first new schizophrenia class in ~35 years"
+    },
+    {
+     "id": "T-0088",
+     "date": "2024-12-03",
+     "entity": "Department of Veterans Affairs",
+     "event": "VA awards up to $1.5M over five years for its first VA-funded psychedelic study: MDMA-assisted therapy for PTSD and alcohol use disorder at Providence and West Haven VAs.",
+     "source_url": "https://www.militarytimes.com/veterans/2024/12/03/va-awards-15-million-to-study-using-psychedelics-for-ptsd-treatment/",
+     "source_org": "Military Times",
+     "key_number": "$1.5M"
+    },
+    {
+     "id": "T-0089",
+     "date": "2024-12-03",
+     "entity": "US Department of Veterans Affairs",
+     "event": "VA announces funding for its first study of MDMA-assisted therapy in decades, for veterans with PTSD and alcohol use disorder.",
+     "source_url": "https://news.va.gov/press-room/va-funds-first-study-on-psychedelic-assisted-therapy-for-veterans/",
+     "source_org": "US Department of Veterans Affairs",
+     "key_number": "$1.5M"
+    },
+    {
+     "id": "T-0115",
+     "date": "2025-04-22",
+     "entity": "Bristol Myers Squibb (Cobenfy, ARISE)",
+     "event": "Phase 3 ARISE misses: adjunctive Cobenfy did not significantly beat placebo on PANSS at week 6 in schizophrenia patients on atypical antipsychotics.",
+     "source_url": "https://news.bms.com/news/details/2025/Bristol-Myers-Squibb-Announces-Topline-Results-from-Phase-3-ARISE-Trial-Evaluating-Cobenfy-xanomeline-and-trospium-chloride-as-an-Adjunctive-Treatment-to-Atypical-Antipsychotics-in-Adults-with-Schizophrenia/default.aspx",
+     "source_org": "Bristol Myers Squibb",
+     "key_number": "PANSS -2.0 vs placebo; p=0.11"
+    },
+    {
+     "id": "T-0121",
+     "date": "2025-06-11",
+     "entity": "Texas Governor Abbott",
+     "event": "Governor signs SB 2308 committing $50M in state matching funds for a consortium to run FDA-track ibogaine clinical trials for opioid use disorder, TBI and PTSD.",
+     "source_url": "https://gov.texas.gov/news/post/governor-abbott-signs-ibogaine-treatment-research-law-at-texas-capitol",
+     "source_org": "Office of the Texas Governor",
+     "key_number": "$50M; SB 2308"
+    },
+    {
+     "id": "T-0136",
+     "date": "2025-09-04",
+     "entity": "MindMed (MM120)",
+     "event": "JAMA publishes MindMed's phase 2b of MM120 in GAD, the first placebo-controlled dose-response trial of LSD in an anxiety disorder.",
+     "source_url": "https://ir.definiumtx.com/news-events/press-releases/detail/192/journal-of-the-american-medical-association-jama-publishes-results-from-first-ever-randomized-placebo-controlled-clinical-trial-assessing-the-dose-dependent-efficacy-of-mm120-lysergide-d-tartrate-lsd-in-generalized-anxiety-disorder-gad",
+     "source_org": "MindMed / JAMA",
+     "key_number": "n=198; 100 µg and 200 µg significant vs placebo at week 4"
+    },
+    {
+     "id": "T-0144",
+     "date": "2025-11-03",
+     "entity": "Department of Veterans Affairs",
+     "event": "VA expands psychedelic research to nine VA facilities studying MDMA and psilocybin for PTSD, treatment-resistant depression and anxiety disorders.",
+     "source_url": "https://www.military.com/feature/2025/11/03/va-expands-psychedelic-therapy-trials-ptsd-treatment.html",
+     "source_org": "Military.com"
+    },
+    {
+     "id": "T-0152",
+     "date": "2025-12-03",
+     "entity": "Bristol Myers Squibb (Cobenfy, ADEPT-2)",
+     "event": "BMS delays the ADEPT-2 phase 3 readout in Alzheimer's disease psychosis to end-2026 after finding execution irregularities at a few sites; new patients to be enrolled.",
+     "source_url": "https://news.bms.com/news/corporate-financial/2025/Bristol-Myers-Squibb-Announces-Continuation-of-ADEPT-2-Phase-3-Study-in-Psychosis-Associated-with-Alzheimers-Disease/default.aspx",
+     "source_org": "Bristol Myers Squibb",
+     "key_number": "readout pushed ~1 year"
+    },
+    {
+     "id": "T-0188",
+     "date": "2026-05-26",
+     "entity": "US Department of Veterans Affairs",
+     "event": "VA launches its MDMA-assisted therapy trial for veterans with PTSD and alcohol use disorder, the study funded in December 2024.",
+     "source_url": "https://www.yahoo.com/news/science/articles/va-launches-mdma-trial-years-221000687.html",
+     "source_org": "The Center Square via Yahoo News",
+     "key_number": "first VA-run MDMA trial in decades"
+    }
+   ]
+  },
+  {
+   "id": "E-0067",
+   "template": "drug_approval",
+   "area": "regulatory",
+   "asset": "Psilocybin, LSD and MDMA drug products: retail-pharmacy dispensing under the FDA-approved labeling or REMS",
+   "entity": "US Food and Drug Administration",
+   "title": "Psilocybin, LSD or MDMA drug product approved with retail-pharmacy dispensing",
+   "proposition": "The FDA approves a psilocybin, LSD or MDMA drug product whose approved labeling or REMS permits a retail pharmacy to dispense it to the patient for use outside a healthcare setting.",
+   "criterion": "Resolved on Drugs@FDA (approval letters and approved labeling) read with the FDA REMS database (REMS@FDA). For each drug product whose active ingredient is psilocybin, LSD (lysergide, any salt) or MDMA (midomafetamine, any salt) that the FDA approves between the statement date and the deadline, check the approved labeling and any REMS in force on the approval date. TRUE on the approval date of the first such product whose labeling or REMS permits a retail or community pharmacy to dispense it to the patient or caregiver for use outside a healthcare setting. FALSE at the deadline if at least one such product has been approved and every such approval restricts dispensing to certified healthcare settings or requires administration under healthcare-provider supervision in a healthcare setting. If no such product is approved in the window, the condition is unmet and the item is void.",
+   "resolution_source": {
+    "name": "Drugs@FDA (approval letters and labeling) with the FDA REMS database (REMS@FDA)",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Go through a retail pharmacy' reads as the FDA-approved labeling or REMS permitting a retail or community pharmacy to dispense the product to the patient for use outside a healthcare setting.",
+    "A product restricted to certified healthcare settings, or whose label requires administration under healthcare-provider supervision in a healthcare setting (the Spravato model the author uses as the reference), does not go through a retail pharmacy.",
+    "'Them' and 'these drugs' = drug products whose active ingredient is psilocybin, LSD (lysergide) or MDMA (midomafetamine), in any salt or formulation the sponsor names as such. 'None of them' denies the disjunction, so one event covers all three ('A or B' is one event).",
+    "Denial: the forecaster asserts that the proposition is false. The claim presupposes at least one approval; if none occurs in the window, the condition is unmet and the item is void rather than scored as a correct denial."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-09-13",
+   "version": "1.0.0",
+   "related_timeline": [
+    {
+     "id": "T-0001",
+     "date": "2021-05-10",
+     "entity": "MAPS PBC (MAPP1)",
+     "event": "Nature Medicine publishes MAPP1 phase 3: MDMA-assisted therapy beat placebo-with-therapy on CAPS-5 in 90 patients with severe chronic PTSD.",
+     "source_url": "https://www.nature.com/articles/s41591-021-01336-3",
+     "source_org": "Nature Medicine",
+     "key_number": "67% vs 32% no longer met PTSD criteria; p<0.0001"
+    },
+    {
+     "id": "T-0003",
+     "date": "2022-01-05",
+     "entity": "Health Canada",
+     "event": "Canada Gazette publishes SOR/2021-271, restoring Special Access Program requests for restricted drugs such as psilocybin and MDMA for patients with serious conditions.",
+     "source_url": "https://gazette.gc.ca/rp-pr/p2/2022/2022-01-05/html/sor-dors271-eng.html",
+     "source_org": "Canada Gazette",
+     "key_number": "SOR/2021-271"
+    },
+    {
+     "id": "T-0005",
+     "date": "2022-02-16",
+     "entity": "FDA",
+     "event": "FDA alerts health care professionals to potential risks of compounded ketamine nasal spray products.",
+     "source_url": "https://www.fda.gov/drugs/human-drug-compounding/compounding-risk-alerts",
+     "source_org": "FDA"
+    },
+    {
+     "id": "T-0011",
+     "date": "2022-11-03",
+     "entity": "Compass Pathways (COMP360 phase 2b)",
+     "event": "NEJM publishes Compass phase 2b: a single 25 mg COMP360 psilocybin dose beat 1 mg control on MADRS at week 3 in 233 TRD patients.",
+     "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2206443",
+     "source_org": "NEJM",
+     "key_number": "-6.6 MADRS vs 1 mg at week 3; p<0.001"
+    },
+    {
+     "id": "T-0012",
+     "date": "2022-11-08",
+     "entity": "Colorado voters",
+     "event": "Colorado voters approve Proposition 122 (Natural Medicine Health Act), decriminalizing five plant psychedelics and authorizing regulated psilocybin healing centers.",
+     "source_url": "https://en.wikipedia.org/wiki/Psilocybin_decriminalization_in_the_United_States",
+     "source_org": "Wikipedia",
+     "key_number": "Proposition 122"
+    },
+    {
+     "id": "T-0014",
+     "date": "2022-12-27",
+     "entity": "Oregon Health Authority",
+     "event": "OHA adopts final administrative rules implementing Measure 109 psilocybin services; license applications open January 2, 2023.",
+     "source_url": "https://ktvz.com/news/oregon-northwest/2022/12/27/oregon-health-authority-adopts-final-rules-to-implement-psilocybin-services-act/",
+     "source_org": "KTVZ"
+    },
+    {
+     "id": "T-0015",
+     "date": "2023-01-02",
+     "entity": "Oregon Psilocybin Services",
+     "event": "Oregon Psilocybin Services begins accepting applications for manufacturer, service center, facilitator and laboratory licenses.",
+     "source_url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx",
+     "source_org": "Oregon Health Authority"
+    },
+    {
+     "id": "T-0016",
+     "date": "2023-02-03",
+     "entity": "TGA (Australia)",
+     "event": "TGA announces final decision to reschedule psilocybin (TRD) and MDMA (PTSD) to Schedule 8 for TGA-authorised psychiatrists, effective 1 July 2023.",
+     "source_url": "https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists",
+     "source_org": "TGA"
+    },
+    {
+     "id": "T-0019",
+     "date": "2023-03-07",
+     "entity": "Sens. Booker and Paul; Reps. Mace and Dean",
+     "event": "Breakthrough Therapies Act reintroduced to let DEA move FDA breakthrough-designated Schedule I drugs such as MDMA and psilocybin to Schedule II; bill later dies in committee.",
+     "source_url": "https://mace.house.gov/media/press-releases/rep-mace-dean-sen-booker-paul-introduce-breakthrough-therapies-act-veterans",
+     "source_org": "Rep. Nancy Mace"
+    },
+    {
+     "id": "T-0020",
+     "date": "2023-03-07",
+     "entity": "Synthesis Institute",
+     "event": "Synthesis Institute, a psilocybin retreat operator and Oregon's largest facilitator-training program, confirms bankruptcy after running out of funding.",
+     "source_url": "https://psychedelicalpha.com/news/inside-synthesis-institutes-implosion/",
+     "source_org": "Psychedelic Alpha",
+     "key_number": "students locked out of curriculum"
+    },
+    {
+     "id": "T-0024",
+     "date": "2023-05-05",
+     "entity": "Oregon Psilocybin Services",
+     "event": "Oregon issues its first psilocybin service center license (EPIC Healing Eugene); first client sessions follow in June 2023.",
+     "source_url": "https://maps.org/news/bulletin/oregons-journey-the-implementation-of-ballot-measure-109-the-oregon-psilocybin-services-act/",
+     "source_org": "MAPS"
+    },
+    {
+     "id": "T-0028",
+     "date": "2023-06-26",
+     "entity": "FDA",
+     "event": "FDA issues draft guidance 'Psychedelic Drugs: Considerations for Clinical Investigations' (docket FDA-2023-D-1987); comments due August 25, 2023.",
+     "source_url": "https://www.federalregister.gov/documents/2023/06/26/2023-13428/psychedelic-drugs-considerations-for-clinical-investigations-draft-guidance-for-industry",
+     "source_org": "Federal Register",
+     "key_number": "FDA-2023-D-1987"
+    }
+   ]
+  },
+  {
+   "id": "E-0138",
+   "template": "quantity_threshold",
+   "area": "practice_adoption",
+   "asset": "Psychedelic clinics (clinics that deliver psychedelic-assisted therapy), no geography stated: count of clinics",
+   "entity": "Psychedelic clinics (count)",
+   "title": "Thousands of psychedelic clinics (at or above 2,000)",
+   "proposition": "The number of psychedelic clinics is at or above 2,000 by the period end, per the named series.",
+   "criterion": "Resolved on the named data series only. The forecaster named no series and no public series counts psychedelic clinics as such; the closest named public source is the count of sites certified to administer an FDA-approved psychedelic-assisted therapy (for example an MDMA or psilocybin drug product) under that product's REMS, per the certified-site lists in REMS@FDA, summed across approved products with a duplicate site counted once. No geography is stated, so sites on the equivalent certified-centre list of a psychedelic medicine approved by another regulator are added when such a list is published. 'Thousands' resolves as binary at 2,000 with no band: TRUE when the count at the deadline is 2,000 or more, FALSE otherwise. If no such list has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+   "resolution_source": {
+    "name": "REMS certified-site lists of FDA-approved psychedelic-assisted therapy products (FDA REMS@FDA database and the REMS program websites)",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/rems/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": {
+    "metric": "Count of clinics certified to deliver an approved psychedelic-assisted therapy",
+    "threshold": 2000,
+    "direction": ">=",
+    "unit": "clinics",
+    "series": "REMS certified-site lists of FDA-approved psychedelic-assisted therapy products (REMS@FDA), plus the equivalent certified-centre lists of other regulators when published"
+   },
+   "readings": [
+    "'Thousands' is read as at or above 2,000.",
+    "No geography is stated; the count is not limited to the United States.",
+    "A psychedelic clinic is a clinic that delivers psychedelic-assisted therapy.",
+    "The forecaster named no series and no public series counts psychedelic clinics; the registry's series for E-0087 and E-0136 (REMS certified-site lists) is used as the closest named public source, so the count is of clinics certified to deliver an approved therapy."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0",
+   "related_timeline": [
+    {
+     "id": "T-0001",
+     "date": "2021-05-10",
+     "entity": "MAPS PBC (MAPP1)",
+     "event": "Nature Medicine publishes MAPP1 phase 3: MDMA-assisted therapy beat placebo-with-therapy on CAPS-5 in 90 patients with severe chronic PTSD.",
+     "source_url": "https://www.nature.com/articles/s41591-021-01336-3",
+     "source_org": "Nature Medicine",
+     "key_number": "67% vs 32% no longer met PTSD criteria; p<0.0001"
+    },
+    {
+     "id": "T-0002",
+     "date": "2021-10-29",
+     "entity": "Stanford (SNT/SAINT)",
+     "event": "American Journal of Psychiatry publishes double-blind sham-controlled RCT of Stanford Neuromodulation Therapy (5-day accelerated iTBS) in treatment-resistant depression.",
+     "source_url": "https://www.psychiatryonline.org/doi/10.1176/appi.ajp.2021.20101429",
+     "source_org": "American Journal of Psychiatry",
+     "key_number": "remission 78.6% active vs 13.3% sham; n=29"
+    },
+    {
+     "id": "T-0012",
+     "date": "2022-11-08",
+     "entity": "Colorado voters",
+     "event": "Colorado voters approve Proposition 122 (Natural Medicine Health Act), decriminalizing five plant psychedelics and authorizing regulated psilocybin healing centers.",
+     "source_url": "https://en.wikipedia.org/wiki/Psilocybin_decriminalization_in_the_United_States",
+     "source_org": "Wikipedia",
+     "key_number": "Proposition 122"
+    },
+    {
+     "id": "T-0021",
+     "date": "2023-03-16",
+     "entity": "Ketamine Wellness Centers (Delic Holdings)",
+     "event": "Ketamine Wellness Centers, a Delic Holdings subsidiary, abruptly shuts all of its ketamine clinics across nine states.",
+     "source_url": "https://www.statnews.com/2023/03/16/ketamine-clinics-network-shuts-down-depression-treatment/",
+     "source_org": "STAT",
+     "key_number": "clinics in 9 states closed"
+    },
+    {
+     "id": "T-0028",
+     "date": "2023-06-26",
+     "entity": "FDA",
+     "event": "FDA issues draft guidance 'Psychedelic Drugs: Considerations for Clinical Investigations' (docket FDA-2023-D-1987); comments due August 25, 2023.",
+     "source_url": "https://www.federalregister.gov/documents/2023/06/26/2023-13428/psychedelic-drugs-considerations-for-clinical-investigations-draft-guidance-for-industry",
+     "source_org": "Federal Register",
+     "key_number": "FDA-2023-D-1987"
+    },
+    {
+     "id": "T-0030",
+     "date": "2023-07-05",
+     "entity": "Wesana Health",
+     "event": "Wesana Health closes the sale of its SANA-013 assets, completing its exit from the psychedelics business.",
+     "source_url": "https://www.globenewswire.com/news-release/2023/07/05/2699429/0/en/Wesana-Health-Announces-Closing-of-Previously-Announced-SANA-013-Asset-Sale.html",
+     "source_org": "GlobeNewswire",
+     "key_number": "psychedelics unit discontinued in 2023"
+    },
+    {
+     "id": "T-0034",
+     "date": "2023-08-29",
+     "entity": "HHS",
+     "event": "HHS recommends to DEA that marijuana be moved from Schedule I to Schedule III of the Controlled Substances Act.",
+     "source_url": "https://moritzlaw.osu.edu/faculty-and-research/drug-enforcement-and-policy-center/research-and-grants/policy-and-data-analyses/federal-marijuana-rescheduling",
+     "source_org": "Ohio State Moritz College of Law (DEPC)"
+    },
+    {
+     "id": "T-0036",
+     "date": "2023-09-14",
+     "entity": "MAPS PBC (MAPP2)",
+     "event": "Nature Medicine publishes confirmatory phase 3 MAPP2 of MDMA-assisted therapy in moderate-to-severe PTSD; NDA filing follows.",
+     "source_url": "https://www.nature.com/articles/s41591-023-02565-4",
+     "source_org": "Nature Medicine",
+     "key_number": "71.2% vs 47.6% no longer met PTSD criteria; remission 46.2% vs 21.4%"
+    },
+    {
+     "id": "T-0038",
+     "date": "2023-10-05",
+     "entity": "Johnson & Johnson (Spravato, ESCAPE-TRD)",
+     "event": "NEJM publishes ESCAPE-TRD: esketamine nasal spray beat quetiapine XR on remission at week 8 in TRD across 171 sites in 24 countries.",
+     "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2304145",
+     "source_org": "NEJM",
+     "key_number": "remission 27.1% vs 17.6% at week 8"
+    },
+    {
+     "id": "T-0039",
+     "date": "2023-10-07",
+     "entity": "California Governor Newsom",
+     "event": "Newsom vetoes SB 58, which would have decriminalized psilocybin and other plant psychedelics, citing the need for dosing and patient-protection guidelines first.",
+     "source_url": "https://en.wikipedia.org/wiki/Psilocybin_decriminalization_in_the_United_States",
+     "source_org": "Wikipedia",
+     "key_number": "SB 58"
+    },
+    {
+     "id": "T-0050",
+     "date": "2024-01-05",
+     "entity": "Department of Veterans Affairs",
+     "event": "VA issues a request for applications to fund research on MDMA, psilocybin and other psychedelics for PTSD and depression, its first such funding in about six decades.",
+     "source_url": "https://www.military.com/daily-news/2024/01/08/va-fund-research-using-mdma-psilocybin-address-mental-health-disorders-veterans.html",
+     "source_org": "Military.com"
+    },
+    {
+     "id": "T-0053",
+     "date": "2024-02-13",
+     "entity": "FDA / Lykos Therapeutics",
+     "event": "FDA accepts Lykos's NDA for midomafetamine (MDMA)-assisted therapy for PTSD with priority review; PDUFA date set for August 11, 2024.",
+     "source_url": "https://www.biospace.com/drug-development/FDA-Rejects-Lykos-MDMA-Assisted-PTSD-Therapy-After-Negative-Adcomm",
+     "source_org": "BioSpace"
+    }
+   ]
+  },
+  {
+   "id": "E-0139",
+   "template": "trial_result",
+   "area": "clinical_trial",
+   "asset": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia (CIAS)",
+   "entity": "Recognify Life Sciences (atai Life Sciences)",
+   "title": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia reports data",
+   "proposition": "The sponsor reports data, positive or negative, from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia.",
+   "criterion": "TRUE on the date of the first public report of data from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia: the press release of Recognify Life Sciences or atai Life Sciences, the ClinicalTrials.gov results posting, or the publication that first reports the result. The direction of the result does not matter; the event is the report of data. An announcement of timing, of enrolment or of trial completion without data is not a result. FALSE at the deadline when no data from that trial have been reported. Resolution source: the sponsor's press release, with the ClinicalTrials.gov record of the trial fixing the date if the sponsor publishes none.",
+   "resolution_source": {
+    "name": "Recognify Life Sciences / atai Life Sciences press release; ClinicalTrials.gov record of the RL-007 Phase 2a CIAS trial as the secondary source",
+    "url": "https://clinicaltrials.gov/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Phase 2a data expected' is read as the sponsor reporting data in either direction, not as a positive result.",
+    "'With Phase 2a data expected in late 2021' is read on RL-007, the nearest antecedent and the reading in the packet context; the R-ketamine programme is not coded because the sentence does not clearly attach the date to it."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0",
+   "related_timeline": [
+    {
+     "id": "T-0001",
+     "date": "2021-05-10",
+     "entity": "MAPS PBC (MAPP1)",
+     "event": "Nature Medicine publishes MAPP1 phase 3: MDMA-assisted therapy beat placebo-with-therapy on CAPS-5 in 90 patients with severe chronic PTSD.",
+     "source_url": "https://www.nature.com/articles/s41591-021-01336-3",
+     "source_org": "Nature Medicine",
+     "key_number": "67% vs 32% no longer met PTSD criteria; p<0.0001"
+    },
+    {
+     "id": "T-0003",
+     "date": "2022-01-05",
+     "entity": "Health Canada",
+     "event": "Canada Gazette publishes SOR/2021-271, restoring Special Access Program requests for restricted drugs such as psilocybin and MDMA for patients with serious conditions.",
+     "source_url": "https://gazette.gc.ca/rp-pr/p2/2022/2022-01-05/html/sor-dors271-eng.html",
+     "source_org": "Canada Gazette",
+     "key_number": "SOR/2021-271"
+    },
+    {
+     "id": "T-0006",
+     "date": "2022-07-27",
+     "entity": "DEA",
+     "event": "DEA withdraws its proposed Schedule I placement of five tryptamines after hearing requests and says it will seek a new HHS scientific evaluation.",
+     "source_url": "https://www.federalregister.gov/documents/2022/07/27/2022-16102/schedules-of-controlled-substances-placement-of-4-hydroxy-nn-diisopropyltryptamine-4-oh-dipt",
+     "source_org": "Federal Register"
+    },
+    {
+     "id": "T-0007",
+     "date": "2022-08-08",
+     "entity": "Karuna Therapeutics (KarXT, EMERGENT-2)",
+     "event": "Karuna reports positive phase 3 EMERGENT-2: KarXT beat placebo on PANSS total score at week 5 in acute schizophrenia.",
+     "source_url": "https://ir.zailaboratory.com/news-releases/news-release-details/zai-lab-partner-karuna-therapeutics-announces-positive-results",
+     "source_org": "Karuna / Zai Lab",
+     "key_number": "PANSS -9.6 points vs placebo; p<0.0001"
+    },
+    {
+     "id": "T-0008",
+     "date": "2022-08-19",
+     "entity": "Axsome Therapeutics (Auvelity, AXS-05)",
+     "event": "FDA approves Auvelity (dextromethorphan-bupropion), the first oral NMDA receptor antagonist for MDD, with labeled symptom improvement from week 1.",
+     "source_url": "https://www.globenewswire.com/news-release/2022/08/19/2501453/33090/en/Axsome-Therapeutics-Announces-FDA-Approval-of-AUVELITY-the-First-and-Only-Oral-NMDA-Receptor-Antagonist-for-the-Treatment-of-Major-Depressive-Disorder-in-Adults.html",
+     "source_org": "Axsome Therapeutics",
+     "key_number": "first new oral MDD mechanism in 60+ years"
+    },
+    {
+     "id": "T-0009",
+     "date": "2022-08-29",
+     "entity": "DEA",
+     "event": "DEA withdraws its April 2022 proposal to place DOI and DOC in Schedule I, citing an amended procedure.",
+     "source_url": "https://www.federalregister.gov/documents/2022/08/29/2022-18729/schedules-of-controlled-substances-placement-of-25-dimethoxy-4-iodoamphetamine-doi-and",
+     "source_org": "Federal Register"
+    },
+    {
+     "id": "T-0011",
+     "date": "2022-11-03",
+     "entity": "Compass Pathways (COMP360 phase 2b)",
+     "event": "NEJM publishes Compass phase 2b: a single 25 mg COMP360 psilocybin dose beat 1 mg control on MADRS at week 3 in 233 TRD patients.",
+     "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2206443",
+     "source_org": "NEJM",
+     "key_number": "-6.6 MADRS vs 1 mg at week 3; p<0.001"
+    },
+    {
+     "id": "T-0013",
+     "date": "2022-12-08",
+     "entity": "Relmada Therapeutics (REL-1017)",
+     "event": "Relmada's esmethadone fails a second large phase 3 depression trial two months after the October 2022 RELIANCE III miss; shares fall further.",
+     "source_url": "https://www.biopharmadive.com/news/relmada-rel-1017-depression-trial-failure/638504/",
+     "source_org": "BioPharma Dive",
+     "key_number": "two phase 3 misses in ~2 months"
+    },
+    {
+     "id": "T-0018",
+     "date": "2023-03-06",
+     "entity": "atai Life Sciences",
+     "event": "atai lays off about 30% of staff and reviews its pipeline two months after the PCN-101 (R-ketamine) phase 2a miss.",
+     "source_url": "https://www.fiercebiotech.com/biotech/2-months-after-depression-fail-atai-lays-30-and-reviews-pipeline-again",
+     "source_org": "Fierce Biotech",
+     "key_number": "~30% of workforce"
+    },
+    {
+     "id": "T-0022",
+     "date": "2023-03-20",
+     "entity": "Karuna Therapeutics (KarXT, EMERGENT-3)",
+     "event": "Karuna reports positive phase 3 EMERGENT-3, its third positive registrational KarXT trial; NDA planned for mid-2023.",
+     "source_url": "https://investors.karunatx.com/news-releases/news-release-details/karuna-therapeutics-announces-positive-results-phase-3-0/",
+     "source_org": "Karuna Therapeutics",
+     "key_number": "PANSS -8.4 points vs placebo at week 5; p<0.0001"
+    },
+    {
+     "id": "T-0025",
+     "date": "2023-05-10",
+     "entity": "DEA and HHS",
+     "event": "First temporary extension of COVID-19 telemedicine flexibilities for controlled medications through November 11, 2023, with a grace period to November 11, 2024 for existing relationships.",
+     "source_url": "https://www.federalregister.gov/documents/2023/05/10/2023-09936/temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled",
+     "source_org": "Federal Register"
+    },
+    {
+     "id": "T-0031",
+     "date": "2023-07-21",
+     "entity": "Neurolief (Relivion DP, MOOD trial)",
+     "event": "Neurolief reports a positive interim analysis of its MOOD pivotal trial of at-home Relivion neuromodulation in major depression.",
+     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOODdjRU5SdXdPd1JEM0xqdHpEWEYzMWVUVUFtS0w5MTBkNHRvZVdYc3FGTnR0dXRHeDREVEQ3bmNxWUNhVnFqMUZNRU9EXzd3bGdfYnJtZ0l5ZFVadHY3WGNHM0c5cHktQlpyNzN0QlFVRldQdFhKZWFuZE5OTjVtLWJiVTNDMThHZEFWbHdlSmN3WG4zT1VralVadmN2U3pRV1JtckZwZk5uTF9tMEY4NDVMY0pibnNZLW51dmF6RXZyci1pZnBz?oc=5",
+     "source_org": "NeuroNews International",
+     "key_number": "interim analysis positive (effect sizes not captured)"
+    }
+   ]
+  },
+  {
+   "id": "E-0140",
+   "template": "quantity_threshold",
+   "area": "clinical_trial",
+   "asset": "atai Life Sciences late-stage clinical-trial topline readouts announced between 13 May 2025 and 13 May 2026 (count)",
+   "entity": "atai Life Sciences",
+   "title": "atai announces four late-stage topline readouts within 12 months of 13 May 2025",
+   "proposition": "atai Life Sciences announces topline results of at least four clinical trials between 13 May 2025 and 13 May 2026, per atai press releases.",
+   "criterion": "Resolved on the named data series only: atai Life Sciences (or successor company) press releases (SEC filings as the secondary source). TRUE on the date of the fourth press release announcing topline results of a clinical trial of a programme atai sponsors, directly or through a company it controls or partners with, counted over announcements dated 13 May 2025 to 13 May 2026 inclusive. Results in either direction count; each trial counts once. 'Late-stage' is read as Phase 2 or later: Phase 1 readouts, interim analyses and open-label extension reports do not count. The count resolves as binary at the threshold in the forecaster's words ('4 ... catalysts'). FALSE at the window end when fewer than four such announcements have appeared. If no such release series has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+   "resolution_source": {
+    "name": "atai Life Sciences press releases; SEC EDGAR filings as a secondary source",
+    "url": "https://www.sec.gov/edgar/search/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": {
+    "metric": "Count of atai late-stage clinical-trial topline readouts announced from 13 May 2025 to 13 May 2026",
+    "threshold": 4,
+    "direction": ">=",
+    "unit": "topline readouts (count)",
+    "series": "atai Life Sciences press releases"
+   },
+   "readings": [
+    "'late-stage catalysts' read as clinical-trial topline readouts: the post names the topline data of the EMP-01 Phase 2 study as 'this one'",
+    "'4 ... in total' read as at least four",
+    "'the next 12 months' = 13 May 2025 to 13 May 2026",
+    "'Late-stage' is read as Phase 2 or later, the stage of the EMP-01 study the post names; Phase 1 readouts are not counted.",
+    "Nearest registry entry is E-0100 (four Phase 2 readouts counted from 20 March 2025 to 20 March 2026); this entry keeps the forecaster's own 12-month window, which runs to 13 May 2026."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0",
+   "related_timeline": [
+    {
+     "id": "T-0012",
+     "date": "2022-11-08",
+     "entity": "Colorado voters",
+     "event": "Colorado voters approve Proposition 122 (Natural Medicine Health Act), decriminalizing five plant psychedelics and authorizing regulated psilocybin healing centers.",
+     "source_url": "https://en.wikipedia.org/wiki/Psilocybin_decriminalization_in_the_United_States",
+     "source_org": "Wikipedia",
+     "key_number": "Proposition 122"
+    },
+    {
+     "id": "T-0013",
+     "date": "2022-12-08",
+     "entity": "Relmada Therapeutics (REL-1017)",
+     "event": "Relmada's esmethadone fails a second large phase 3 depression trial two months after the October 2022 RELIANCE III miss; shares fall further.",
+     "source_url": "https://www.biopharmadive.com/news/relmada-rel-1017-depression-trial-failure/638504/",
+     "source_org": "BioPharma Dive",
+     "key_number": "two phase 3 misses in ~2 months"
+    },
+    {
+     "id": "T-0018",
+     "date": "2023-03-06",
+     "entity": "atai Life Sciences",
+     "event": "atai lays off about 30% of staff and reviews its pipeline two months after the PCN-101 (R-ketamine) phase 2a miss.",
+     "source_url": "https://www.fiercebiotech.com/biotech/2-months-after-depression-fail-atai-lays-30-and-reviews-pipeline-again",
+     "source_org": "Fierce Biotech",
+     "key_number": "~30% of workforce"
+    },
+    {
+     "id": "T-0019",
+     "date": "2023-03-07",
+     "entity": "Sens. Booker and Paul; Reps. Mace and Dean",
+     "event": "Breakthrough Therapies Act reintroduced to let DEA move FDA breakthrough-designated Schedule I drugs such as MDMA and psilocybin to Schedule II; bill later dies in committee.",
+     "source_url": "https://mace.house.gov/media/press-releases/rep-mace-dean-sen-booker-paul-introduce-breakthrough-therapies-act-veterans",
+     "source_org": "Rep. Nancy Mace"
+    },
+    {
+     "id": "T-0022",
+     "date": "2023-03-20",
+     "entity": "Karuna Therapeutics (KarXT, EMERGENT-3)",
+     "event": "Karuna reports positive phase 3 EMERGENT-3, its third positive registrational KarXT trial; NDA planned for mid-2023.",
+     "source_url": "https://investors.karunatx.com/news-releases/news-release-details/karuna-therapeutics-announces-positive-results-phase-3-0/",
+     "source_org": "Karuna Therapeutics",
+     "key_number": "PANSS -8.4 points vs placebo at week 5; p<0.0001"
+    },
+    {
+     "id": "T-0028",
+     "date": "2023-06-26",
+     "entity": "FDA",
+     "event": "FDA issues draft guidance 'Psychedelic Drugs: Considerations for Clinical Investigations' (docket FDA-2023-D-1987); comments due August 25, 2023.",
+     "source_url": "https://www.federalregister.gov/documents/2023/06/26/2023-13428/psychedelic-drugs-considerations-for-clinical-investigations-draft-guidance-for-industry",
+     "source_org": "Federal Register",
+     "key_number": "FDA-2023-D-1987"
+    },
+    {
+     "id": "T-0031",
+     "date": "2023-07-21",
+     "entity": "Neurolief (Relivion DP, MOOD trial)",
+     "event": "Neurolief reports a positive interim analysis of its MOOD pivotal trial of at-home Relivion neuromodulation in major depression.",
+     "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOODdjRU5SdXdPd1JEM0xqdHpEWEYzMWVUVUFtS0w5MTBkNHRvZVdYc3FGTnR0dXRHeDREVEQ3bmNxWUNhVnFqMUZNRU9EXzd3bGdfYnJtZ0l5ZFVadHY3WGNHM0c5cHktQlpyNzN0QlFVRldQdFhKZWFuZE5OTjVtLWJiVTNDMThHZEFWbHdlSmN3WG4zT1VralVadmN2U3pRV1JtckZwZk5uTF9tMEY4NDVMY0pibnNZLW51dmF6RXZyci1pZnBz?oc=5",
+     "source_org": "NeuroNews International",
+     "key_number": "interim analysis positive (effect sizes not captured)"
+    },
+    {
+     "id": "T-0037",
+     "date": "2023-09-15",
+     "entity": "Neumora Therapeutics",
+     "event": "Neumora completes a $250M IPO to fund late-stage navacaprant depression trials.",
+     "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHB4MVlGUlEwdzBIZGt2VXo2WEktM2h3M09wU0E1MWdqa0xxbWFwSkxEX3ZTa0JDS2tTTi1FS3RuY29Bd2dKY2FBSXNKZDE4dkhpRjY5ODNqYTc3eENDSmp1RWFfZzdVSFhIT0pxS1h6cXZQOGVPeEptMkZRc1RJRnBVcnNLem9HS1pyMFRhdFFQaW5NVXphMXhwS0RHVTJVZjByRzVDZDg3eFlNM2otSW1xaTh1TWRzYTNqM3dWdXBtb01UTDJZcElacGU?oc=5",
+     "source_org": "Renaissance Capital",
+     "key_number": "$250M IPO"
+    },
+    {
+     "id": "T-0038",
+     "date": "2023-10-05",
+     "entity": "Johnson & Johnson (Spravato, ESCAPE-TRD)",
+     "event": "NEJM publishes ESCAPE-TRD: esketamine nasal spray beat quetiapine XR on remission at week 8 in TRD across 171 sites in 24 countries.",
+     "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2304145",
+     "source_org": "NEJM",
+     "key_number": "remission 27.1% vs 17.6% at week 8"
+    },
+    {
+     "id": "T-0043",
+     "date": "2023-10-26",
+     "entity": "Nue Life Health",
+     "event": "Venture studio Beckley Waves acquires ketamine telehealth company Nue Life after Nue Life's standalone model faltered.",
+     "source_url": "https://www.globenewswire.com/news-release/2023/10/26/2767610/0/en/beckley-waves-acquires-nue-life.html",
+     "source_org": "GlobeNewswire",
+     "key_number": "terms undisclosed"
+    },
+    {
+     "id": "T-0044",
+     "date": "2023-11-30",
+     "entity": "Cybin (CYB003)",
+     "event": "Cybin reports positive phase 2 topline for deuterated psilocybin analog CYB003 in MDD with no treatment-related serious adverse events.",
+     "source_url": "https://www.businesswire.com/news/home/20231130470838/en/Cybin-Reports-Positive-Topline-Data-from-Phase-2-Study-of-CYB003-in-Major-Depressive-Disorder-with-79-of-Patients-in-Remission-after-Two-12mg-Doses",
+     "source_org": "Cybin",
+     "key_number": "79% remission at 6 weeks after two 12 mg doses"
+    },
+    {
+     "id": "T-0046",
+     "date": "2023-12-14",
+     "entity": "MindMed (MM120, phase 2b GAD)",
+     "event": "MindMed reports positive phase 2b of MM120 (LSD) in GAD with dose-dependent HAM-A improvement at week 4; 100 µg later showed 65% response and 48% remission at week 12.",
+     "source_url": "https://ir.definiumtx.com/news-events/press-releases/detail/192/journal-of-the-american-medical-association-jama-publishes-results-from-first-ever-randomized-placebo-controlled-clinical-trial-assessing-the-dose-dependent-efficacy-of-mm120-lysergide-d-tartrate-lsd-in-generalized-anxiety-disorder-gad",
+     "source_org": "MindMed / Definium Therapeutics",
+     "key_number": "100 µg: 7.7-point HAM-A improvement vs placebo at week 4 (p=0.0004); n=198"
+    }
+   ]
+  }
+ ]
+}

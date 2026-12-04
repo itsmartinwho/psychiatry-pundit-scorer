@@ -1,0 +1,81 @@
+{
+ "rechecker": "X1",
+ "run": "recheck-6-2026-12-04",
+ "rechecks": [
+  {
+   "event_id": "E-0001",
+   "challenged": "state",
+   "argument": "Attack: the August 2026 resubmission by Resilient could have been approved since 13 Sep. Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for midomafetamine while esketamine returns NDA 211243 as a control; FDA Novel Drug Approvals 2026 (current to 2026-11-24, 57 approvals) has no MDMA/midomafetamine/Rysanso entry; openFDA NDA/BLA original approvals 1 Nov to 4 Dec list none; FDA press announcements through 2026-12-03 name no PTSD or MDMA approval; web search finds only the August resubmission reports and no acceptance, action date or sponsor approval announcement. A class 2 resubmission filed in August has a goal date around February 2027. No earlier approval exists (CRL August 2024). Recorded state stands as of 2026-12-04.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0003",
+   "challenged": "state",
+   "argument": "Attack: Compass completed the COMP360 NDA on 2026-11-09 under a National Priority Voucher with a 1-2 month review target, so an approval could already exist. Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for psilocybin and psilocin; NDA/BLA original approvals 1 Nov to 4 Dec contain no psilocybin product; FDA Novel Drug Approvals 2026 (current to 2026-11-24) and FDA press announcements through 2026-12-03 have none; Compass's EDGAR index shows its latest 8-K on 2026-11-30 (legal officer appointment), whose release still says launch in H1 2027 'subject to FDA approval'; a 2026-12-03 analyst note still treats approval as pending. Usona's psilocybin filing is unconfirmed and unapproved. Recorded state stands as of 2026-12-04, but a decision is plausible within weeks: recheck soon.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0004",
+   "challenged": "state",
+   "argument": "Attack: an EU filing or CHMP opinion could have appeared since September. Checked today: EMA's downloadable medicines table (generated 2026-12-04 18:00) contains no midomafetamine, MDMA or PTSD-indicated product in any status (esketamine present as control), so no positive or negative opinion, authorisation or withdrawal is recorded; the CHMP lists of initial applications under evaluation for October and November 2026 contain no midomafetamine, MDMA or PTSD entry, so no application is even under review; web search finds no EU marketing authorisation application by Resilient/Lykos/MAPS. A CHMP opinion cannot precede a validated application. Recorded state stands as of 2026-12-04.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0007",
+   "challenged": "state",
+   "argument": "Overturn. DEA published the final rule 'Special Registrations for Telemedicine and Limited State Telemedicine Registrations' on 2026-12-02 (91 FR 77660, doc 2026-24421; effective 2027-01-01). It is permanent, not an emergency extension. A special registrant with one ordinary registration in a home state may prescribe schedule II-V (III-V for the basic tier) by telemedicine to patients in any other state after obtaining a $55 DEA-issued State Telemedicine Registration, which the rule says 'will not require a physical location'; the proposed same-state limit for schedule II was dropped. That meets the criterion as written: prescribing to patients in a state where the practitioner holds no registration at a physical location, true on the FR publication date. Caveat: a per-state DEA registration survives in non-physical form, so the title word 'rescinded' fits less well than the criterion text. No earlier qualifying final rule found (prior rules: temporary extensions, buprenorphine, VA).",
+   "verdict": "overturned",
+   "corrected": {
+    "state": "occurred",
+    "date": "2026-12-02",
+    "evidence": [
+     {
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations (final rule, 91 FR 77660, Docket No. DEA-407, RIN 1117-AB40; effective 2027-01-01)",
+      "publisher": "Federal Register (Drug Enforcement Administration, Department of Justice)",
+      "date": "2026-12-02",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=drug-enforcement-administration&conditions%5Bterm%5D=telemedicine&conditions%5Btype%5D%5B%5D=RULE&order=newest&per_page=10",
+      "title": "Federal Register API: DEA documents of type Rule matching 'telemedicine' (14 documents, newest 2026-12-02, the special registration final rule)",
+      "publisher": "Office of the Federal Register (federalregister.gov API)",
+      "date": "2026-12-02",
+      "accessed": "2026-12-04"
+     }
+    ]
+   }
+  },
+  {
+   "event_id": "E-0011",
+   "challenged": "state",
+   "argument": "Attack: a shutdown, bankruptcy or dissolution could have followed the Q2 guidance cut. Checked today: EDGAR index for Teladoc Health (CIK 1477449, still NYSE: TDOC) shows routine filings through 2026-12-03 (Forms 4 and 144), a 10-Q on 2026-10-29, and 8-Ks on 2026-09-25 (Item 5.02) and 2026-10-28 (Items 2.02, 9.01); no Item 1.03 bankruptcy 8-K, Form 15 or Form 25. The Q3 2026 results exhibit (2026-10-28) reports BetterHelp segment revenue of $206.6M (down 13%) with management describing progress on insurance-covered services, so BetterHelp operates as a segment. Web search finds no sale, wind-down or closure of BetterHelp. Revenue decline alone does not count. Recorded state stands as of 2026-12-04.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0018",
+   "challenged": "state",
+   "argument": "Attack: an NTAP for a psychedelic could sit in an IPPS final rule or correction the resolver missed. Checked today: Federal Register API full-text searches of CMS rules published since 2024-07-01 for psilocybin, psychedelic, midomafetamine, MDMA and lysergide each return 0 documents, covering the FY2025, FY2026 and FY2027 IPPS final rules and anything since. NTAP requires an FDA-authorised product, and openFDA Drugs@FDA (last_updated 2026-12-04) has no psilocybin, midomafetamine, lysergide, ibogaine, mebufotenin or DMT product. The FY2027 rule took effect 2026-10-01 without such a payment; the next rule that could qualify is FY2028 (about August 2027, effective 2027-10-01). Recorded state stands as of 2026-12-04.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0021",
+   "challenged": "state",
+   "argument": "Attack: the sponsor changed hands and may have dropped the asset. Found: Eli Lilly completed its acquisition of AtaiBeckley on 2026-09-11 (8-K Item 2.01), and AtaiBeckley filed Form 15 on 2026-09-21, so the named EDGAR source has gone quiet; the outcome note does not mention this. But no discontinuation statement exists: EDGAR full-text search for 'PCN-101' OR 'arketamine' from 2026-06-01 to 2026-12-04 returns only the 2026-08-11 10-Q (which still lists PCN-101 direct R&D expense and Perception as a 59.2% controlled VIE), covering Lilly's filings too; the merger proxy (DEFM14A, 2026-08-10) does not mention PCN-101 or Perception; Perception Neuroscience's site carries no wind-down notice; web search finds none. Silence and absence from a pipeline are not a definitive statement under the criterion. Recorded state stands; future checks must use Lilly as successor owner.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0024",
+   "challenged": "state",
+   "argument": "Attack: any psychedelic-class approval since September would flip this, and three candidates are close (COMP360 NDA completed 2026-11-09 under a priority voucher; midomafetamine resubmitted August 2026; methylone and Usona psilocybin hold vouchers). Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for psilocybin, psilocin, midomafetamine, lysergide, ibogaine, mebufotenin, dimethyltryptamine and methylone; openFDA NDA/BLA original approvals from 1 Nov to 4 Dec (15 entries) contain no psychedelic or entactogen; FDA Novel Drug Approvals 2026 (current to 2026-11-24, 57 approvals) and FDA press announcements through 2026-12-03 have none; Compass's 2026-11-30 release still says 'subject to FDA approval'. Esketamine and ketamine are excluded by the criterion. Recorded state stands as of 2026-12-04; recheck within weeks given the COMP360 review clock.",
+   "verdict": "upheld",
+   "corrected": null
+  }
+ ]
+}

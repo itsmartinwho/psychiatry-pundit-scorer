@@ -3622,7 +3622,8 @@
    "confidence_phrase": "may soon be",
    "entities": [],
    "runs": [
-    "sweep2-2026-09-14"
+    "sweep2-2026-09-14",
+    "extract-2026-12-04"
    ]
   },
   "prefilter": null
@@ -4518,7 +4519,8 @@
    "confidence_phrase": "likely to",
    "entities": [],
    "runs": [
-    "sweep2-2026-09-14"
+    "sweep2-2026-09-14",
+    "extract-2026-12-04"
    ]
   },
   "prefilter": null
@@ -5510,7 +5512,8 @@
    "confidence_phrase": "will be gathered",
    "entities": [],
    "runs": [
-    "sweep2-2026-09-14"
+    "sweep2-2026-09-14",
+    "extract-2026-12-04"
    ]
   },
   "prefilter": null
@@ -5990,7 +5993,8 @@
    "confidence_phrase": "may soon",
    "entities": [],
    "runs": [
-    "sweep2-2026-09-14"
+    "sweep2-2026-09-14",
+    "extract-2026-12-04"
    ]
   },
   "prefilter": null
@@ -8650,5 +8654,1364 @@
    ]
   },
   "prefilter": null
+ },
+ {
+  "id": "doblin-0271",
+  "forecaster": "doblin",
+  "statement_date": "2014-03-21",
+  "quote": "A new bill proposed for the state of Arizona that could potentially fund MAPS' newly approved marijuana study",
+  "context": "Arizona bill could fund MAPS' marijuana PTSD study.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/447064536915255296",
+   "title": "A new bill proposed for the state of Arizona that could potentially fund MAPS' newly approved marijuana study is... http",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "payer_policy",
+   "note": "Truncated news-style summary; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "could potentially",
+   "entities": [
+    "Arizona",
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0272",
+  "forecaster": "doblin",
+  "statement_date": "2014-04-11",
+  "quote": "A bill that could provide some funding for MAPS' planned study of the therapeutic benefits of marijuana",
+  "context": "A bill could fund MAPS' planned marijuana study.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/454416024105132032",
+   "title": "A bill that could provide some funding for MAPS' planned study of the therapeutic benefits of marijuana for... http://fb",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "payer_policy",
+   "note": "Truncated news-style summary; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0273",
+  "forecaster": "doblin",
+  "statement_date": "2014-05-08",
+  "quote": "Research indicates that MDMA-assisted psychotherapy could be a promising future treatment for people suffering",
+  "context": "MDMA-assisted psychotherapy could be a promising future treatment.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/464463503328567296",
+   "title": "Research indicates that MDMA-assisted psychotherapy could be a promising future treatment for people suffering... http:/",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "Shared news summary; truncated."
+  },
+  "finder": {
+   "horizon_text": "future",
+   "confidence_phrase": "could",
+   "entities": [
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0274",
+  "forecaster": "doblin",
+  "statement_date": "2014-05-09",
+  "quote": "In anticipation of upcoming marijuana research, the government will increase their production of research-grade",
+  "context": "Shared news item: government will raise production of research-grade marijuana ahead of upcoming research.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/464822746934153217",
+   "title": "In anticipation of upcoming marijuana research, the government will increase their production of research-grade... http:",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Truncated news-style summary; own_claim assumed since author posts it unqualified."
+  },
+  "finder": {
+   "horizon_text": "upcoming",
+   "confidence_phrase": "will",
+   "entities": [
+    "US government",
+    "marijuana research"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0275",
+  "forecaster": "doblin",
+  "statement_date": "2014-05-21",
+  "quote": "may turn out to be a very effective",
+  "context": "Quoted third party: MDMA-assisted psychotherapy for PTSD 'may turn out to be a very effective' treatment.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/469187807798648833",
+   "title": "Research suggests that treating PTSD with MDMA-assisted psychotherapy \"may turn out to be a very effective... http://fb.",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": false,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "Quote fragment of a third party; author shares it, adoption unclear."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "may",
+   "entities": [
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "THIRD_PARTY"
+  }
+ },
+ {
+  "id": "doblin-0276",
+  "forecaster": "doblin",
+  "statement_date": "2014-08-15",
+  "quote": "We need your help to complete the research needed to make psychedelic therapy a legal treatment option",
+  "context": "Fundraising pitch implying funded research will make psychedelic therapy a legal treatment option.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/500370269001625601",
+   "title": "We need your help to complete the research needed to make psychedelic therapy a legal treatment option: http://legalizep",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": true,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Fundraising framing; mostly advocacy."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "need your help",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "NORMATIVE"
+  }
+ },
+ {
+  "id": "doblin-0277",
+  "forecaster": "doblin",
+  "statement_date": "2014-10-27",
+  "quote": "All #psychedelics have a role to play in the treatment of #PTSD & other conditions.",
+  "context": "Claims all psychedelics will have a role in treating PTSD and other conditions.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/526567223670743040",
+   "title": "All #psychedelics have a role to play in the treatment of #PTSD & other conditions. #ThisIsLife @CNNOrigSeries #Ayahuasc",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "Mostly present-tense advocacy with a predictive reading."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "have a role to play",
+   "entities": [
+    "psychedelics",
+    "PTSD"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0278",
+  "forecaster": "doblin",
+  "statement_date": "2014-10-27",
+  "quote": "more research is needed to make them into prescription medicines",
+  "context": "Ayahuasca and other psychedelics can be legally researched but need more research before becoming prescription medicines.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/526573004923207681",
+   "title": "#Ayahuasca & other #psychedelics can be legally researched, but more research is needed to make them into prescription m",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Conditional; weak prediction."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "more research is needed",
+   "entities": [
+    "ayahuasca",
+    "psychedelics"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0279",
+  "forecaster": "doblin",
+  "statement_date": "2014-10-27",
+  "quote": "We are waiting on approval for a new study in #Mexico.",
+  "context": "MAPS awaiting approval for a new ayahuasca study in Mexico.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/526557801082933248",
+   "title": "We've done one #ayahuasca study in British Columbia. We are waiting on approval for a new study in #Mexico. @THEPATHOFTH",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Implicit expectation of approval; weak."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "waiting on approval",
+   "entities": [
+    "MAPS",
+    "Mexico"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0280",
+  "forecaster": "doblin",
+  "statement_date": "2015-10-22",
+  "quote": "There's a Plan to Get the World's Biggest Club Drug Approved for Medical Use by 2021",
+  "context": "Shared Business Insider headline: plan to get MDMA approved for medical use by 2021.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/657286917172498432",
+   "title": "There's a Plan to Get the World's Biggest Club Drug Approved for Medical Use by 2021 http://read.bi/1OUZhd9 @BusinessIns",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": false,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Shared headline without added comment; adoption by author uncertain."
+  },
+  "finder": {
+   "horizon_text": "by 2021",
+   "confidence_phrase": "Plan",
+   "entities": [
+    "MDMA",
+    "MAPS",
+    "Business Insider"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "THIRD_PARTY"
+  }
+ },
+ {
+  "id": "doblin-0281",
+  "forecaster": "doblin",
+  "statement_date": "2016-02-19",
+  "quote": "Very much looking forward to purchasing 1 kilogram of cGMP MDMA for Phase 3",
+  "context": "MAPS intends to buy cGMP MDMA for Phase 3.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/700799940046422017",
+   "title": "Very much looking forward to purchasing 1 kilogram of cGMP MDMA for Phase 3 of @MAPS' clinical research!",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "Plan statement; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "looking forward to",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0282",
+  "forecaster": "doblin",
+  "statement_date": "2016-02-22",
+  "quote": "I’m more confident than ever that MDMA-assisted psychotherapy will soon be a legal medicine.",
+  "context": "Doblin expects MDMA-assisted psychotherapy to become legal medicine soon, based on preliminary data.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/701868805153099776",
+   "title": "Looking at the preliminary data, I’m more confident than ever that MDMA-assisted psychotherapy will soon be a legal medi",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "soon",
+   "confidence_phrase": "more confident than ever ... will",
+   "entities": [
+    "MDMA",
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0283",
+  "forecaster": "doblin",
+  "statement_date": "2016-07-19",
+  "quote": "By ending marijuana prohibition, we will be able to conduct rigorous scientific studies into the risks and benefits of this plant.",
+  "context": "Conditional: ending marijuana prohibition will enable rigorous research.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/755462539375357952",
+   "title": "By ending marijuana prohibition, we will be able to conduct rigorous scientific studies into the risks and benefits of t",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory"
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "marijuana"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0284",
+  "forecaster": "doblin",
+  "statement_date": "2016-12-29",
+  "quote": "that doesn’t mean that the new Attorney General will follow through on that.",
+  "context": "Doubts the incoming Attorney General will follow through on DEA's pledge to end the NIDA marijuana monopoly.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/814574142057914368",
+   "title": "Even though the DEA said that it would end the NIDA monopoly, that doesn’t mean that the new Attorney General will follo",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "Hedged doubt."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "doesn’t mean ... will follow through",
+   "entities": [
+    "DEA",
+    "NIDA",
+    "Attorney General"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0285",
+  "forecaster": "doblin",
+  "statement_date": "2017-04-06",
+  "quote": "Psychedelic Science 2017 will be the largest conference about psychedelics ever with attendance of 2300+!",
+  "context": "Predicts record attendance for Psychedelic Science 2017.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/850110852111806464",
+   "title": "Amazing, Psychedelic Science 2017 will be the largest conference about psychedelics ever with attendance of 2300+! The t",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "other",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS",
+    "Psychedelic Science 2017"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0286",
+  "forecaster": "doblin",
+  "statement_date": "2017-04-07",
+  "quote": "All Psychedelic Science 2017 presentations will be video recorded and posted free",
+  "context": "Announces presentations will be recorded and posted.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/850415407047393280",
+   "title": "All Psychedelic Science 2017 presentations will be video recorded and posted free on the @MAPS YouTube channel http://yo",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "other",
+   "note": "Plan announcement; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0287",
+  "forecaster": "doblin",
+  "statement_date": "2017-10-25",
+  "quote": "We’re witnessing the turning of the tide for marijuana prohibition.",
+  "context": "Claims marijuana prohibition is turning.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/923280508166926336",
+   "title": "We’re witnessing the turning of the tide for marijuana prohibition. #NoMoreDrugWar #DrugPolicyReform",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": false,
+   "area_guess": "other",
+   "note": "Mostly present trend claim."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "witnessing",
+   "entities": [
+    "marijuana"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "NOT_FORECAST"
+  }
+ },
+ {
+  "id": "doblin-0288",
+  "forecaster": "doblin",
+  "statement_date": "2017-11-30",
+  "quote": "MDMA is on the way to becoming a legal prescription medicine.",
+  "context": "Expects MDMA to become legal prescription medicine.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/936334607523315712",
+   "title": "Today is my 64th birthday! What a great time to be alive—we’re witnessing the revival of psychedelic research, the turni",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "on the way to",
+   "entities": [
+    "MDMA",
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0289",
+  "forecaster": "doblin",
+  "statement_date": "2018-03-09",
+  "quote": "MDMA-assisted psychotherapy will be a gift to the world from the #psychedelic and #cryptocurrency communities",
+  "context": "Says MDMA-assisted psychotherapy will be a gift to the world, funded by crypto and psychedelic communities.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/972218909158866944",
+   "title": "We can now truly say that #MDMA-assisted psychotherapy will be a gift to the world from the #psychedelic and #cryptocurr",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related; implies eventual availability."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "MDMA",
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0290",
+  "forecaster": "doblin",
+  "statement_date": "2018-03-15",
+  "quote": "The medicalization of these drugs is a stepping stone to, I think, broader drug policy reform.",
+  "context": "Medicalization of psychedelics will lead to broader drug policy reform.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/974362557090705408",
+   "title": "The drugs are illegal, unless you can have approval from the FDA, the DEA, and Institutional Review boards to conduct sc",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory"
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "I think",
+   "entities": [
+    "psychedelics"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0291",
+  "forecaster": "doblin",
+  "statement_date": "2018-08-09",
+  "quote": "FDA approval of whole plant medical marijuana would mean that patients could have their medical marijuana covered by insurance",
+  "context": "Conditional: FDA approval of whole plant marijuana would allow insurance coverage.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1027687678253268994",
+   "title": "FDA approval of whole plant medical marijuana would mean that patients could have their medical marijuana covered by ins",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "payer_policy",
+   "note": "Conditional."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "would mean",
+   "entities": [
+    "FDA",
+    "marijuana",
+    "DOJ",
+    "NIDA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0292",
+  "forecaster": "doblin",
+  "statement_date": "2018-11-17",
+  "quote": "we may be able to make MDMA-assisted psychotherapy for PTSD a legal treatment by 2021",
+  "context": "With enough donations, MAPS may make MDMA-assisted therapy for PTSD a legal treatment by 2021.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1063584060159647744",
+   "title": "I started MAPS in 1986 as a non-profit psychedelic pharmaceutical company with the goal of making MDMA a prescription me",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related; conditional on donations."
+  },
+  "finder": {
+   "horizon_text": "by 2021",
+   "confidence_phrase": "may",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0293",
+  "forecaster": "doblin",
+  "statement_date": "2018-11-21",
+  "quote": "@MAPS is about to begin Phase 3 clinical trials of MDMA-assisted psychotherapy for PTSD",
+  "context": "MAPS about to start Phase 3.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1065389931382468608",
+   "title": "After 32 years of hard work, @MAPS is about to begin Phase 3 clinical trials of MDMA-assisted psychotherapy for PTSD. Do",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "MAPS-related; near-term event."
+  },
+  "finder": {
+   "horizon_text": "about to",
+   "confidence_phrase": "about to",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0294",
+  "forecaster": "doblin",
+  "statement_date": "2019-01-01",
+  "quote": "In 2019, more scientific research will be happening into the therapeutic uses of psychedelic compounds than at any time in history.",
+  "context": "Predicts 2019 will see record psychedelic research.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1080229681406898178",
+   "title": "In 2019, more scientific research will be happening into the therapeutic uses of psychedelic compounds than at any time ",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial"
+  },
+  "finder": {
+   "horizon_text": "In 2019",
+   "confidence_phrase": "will",
+   "entities": [
+    "psychedelics",
+    "STAT"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0295",
+  "forecaster": "doblin",
+  "statement_date": "2019-01-04",
+  "quote": "I am confident that this year will be even more astonishing than last year.",
+  "context": "Confident 2019 will be more astonishing for MAPS than 2018.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1081325844448960512",
+   "title": "Thank you to everyone in the MAPS community who helped us raise $386,140 for our year-end fundraising campaign! With the",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "other",
+   "note": "MAPS-related; vague."
+  },
+  "finder": {
+   "horizon_text": "this year",
+   "confidence_phrase": "I am confident",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0296",
+  "forecaster": "doblin",
+  "statement_date": "2019-12-04",
+  "quote": "help us make MDMA-assisted psychotherapy for PTSD into a prescription medicine. Together, we can do it.",
+  "context": "Fundraising: with donations MAPS can make MDMA therapy a prescription medicine.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1202355363741192193",
+   "title": "I am thrilled to announce the launch of MAPS’ annual year-end fundraising campaign! With your donation, you'll be able t",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related; fundraising."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "we can do it",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0297",
+  "forecaster": "doblin",
+  "statement_date": "2020-05-12",
+  "quote": "could help transform the lives of people suffering from PTSD",
+  "context": "Interim Phase 3 results show MDMA-assisted psychotherapy could help PTSD patients.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1260313066635276288",
+   "title": "The results of the interim analysis of MAPS’ pivotal first Phase 3 trial are the most powerful evidence yet that MDMA-as",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0298",
+  "forecaster": "doblin",
+  "statement_date": "2020-11-11",
+  "quote": "a PTSD treatment that may prove to be more effective than other currently available options",
+  "context": "MDMA-assisted psychotherapy may prove more effective than current PTSD options.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1326642792139952128",
+   "title": "By supporting the advancement of research into MDMA-assisted psychotherapy for PTSD, @NavySEALfnd is responding to an ur",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "may",
+   "entities": [
+    "MDMA",
+    "Navy SEAL Foundation",
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0299",
+  "forecaster": "doblin",
+  "statement_date": "2021-02-07",
+  "quote": "I predict that there will be thousands of psychedelic clinics and enhanced access to psychedelics in the next decade.",
+  "context": "Predicts thousands of psychedelic clinics within a decade.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1358514369244483585",
+   "title": "At last year's World Economic Forum (@WEF) in Davos, I forecast the future of psychedelic legalization. Through our work",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "Restates a Davos forecast; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "in the next decade",
+   "confidence_phrase": "I predict ... will",
+   "entities": [
+    "MAPS",
+    "WEF"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0300",
+  "forecaster": "doblin",
+  "statement_date": "2021-06-15",
+  "quote": "the long road that lies ahead until psychedelics are responsibly integrated into society",
+  "context": "Long road ahead before psychedelics are responsibly integrated.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1404849936827572227",
+   "title": "On the @GoBelowTheLine podcast, I speak with @JamesBeshara about the long journey @MAPS has undergone to publish the res",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "Weak prediction; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "long road that lies ahead",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0301",
+  "forecaster": "doblin",
+  "statement_date": "2021-10-25",
+  "quote": "We think it’s going to require a decade of psychedelic clinics being rolled out for people to hear about the positive experiences.",
+  "context": "Expects a decade of clinic rollout before public hears positive experiences.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1452715320104288259",
+   "title": "We think it’s going to require a decade of psychedelic clinics being rolled out for people to hear about the positive ex",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "Compound with licensed legalization in 2035."
+  },
+  "finder": {
+   "horizon_text": "a decade",
+   "confidence_phrase": "going to require",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0302",
+  "forecaster": "doblin",
+  "statement_date": "2021-10-25",
+  "quote": "We’ll have licensed legalization, I think, in 2035.",
+  "context": "Predicts licensed legalization of psychedelics in 2035.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1452715320104288259",
+   "title": "We think it’s going to require a decade of psychedelic clinics being rolled out for people to hear about the positive ex",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "regulatory",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "in 2035",
+   "confidence_phrase": "I think",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0303",
+  "forecaster": "doblin",
+  "statement_date": "2021-10-27",
+  "quote": "There's a lot of work to be done to build a psychedelic-informed culture—it will take decades.",
+  "context": "Building psychedelic-informed culture will take decades.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1453397838667288579",
+   "title": "There's a lot of work to be done to build a psychedelic-informed culture—it will take decades.",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption"
+  },
+  "finder": {
+   "horizon_text": "decades",
+   "confidence_phrase": "will",
+   "entities": [],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0304",
+  "forecaster": "doblin",
+  "statement_date": "2021-11-05",
+  "quote": "If we do succeed with our second Phase 3 study of MDMA-assisted therapy for PTSD, the whole field of psychedelic psychotherapy will have been proven in one instance",
+  "context": "Conditional: success in second MAPS Phase 3 will prove psychedelic psychotherapy field and pathbreak with FDA.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1456697291029422084",
+   "title": "If we do succeed with our second Phase 3 study of MDMA-assisted therapy for PTSD, the whole field of psychedelic psychot",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "clinical_trial",
+   "note": "MAPS-related; conditional."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "If ... will",
+   "entities": [
+    "MAPS",
+    "FDA",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0305",
+  "forecaster": "doblin",
+  "statement_date": "2021-11-26",
+  "quote": "a day when psychedelics will be more than a last-ditch treatment: they will be a catalyst for mass mental health",
+  "context": "MAPS envisions psychedelics becoming a catalyst for mass mental health.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1464297527734267908",
+   "title": "Today, The @Guardian published my op-ed outlining why @MAPS envisions a day when psychedelics will be more than a last-d",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "MAPS-related; vision."
+  },
+  "finder": {
+   "horizon_text": "a day when",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS",
+    "Guardian"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0306",
+  "forecaster": "doblin",
+  "statement_date": "2021-12-10",
+  "quote": "If @MAPS doesn't have financial pressures, then we can really focus on mass mental health.",
+  "context": "Conditional: absent financial pressure MAPS can focus on mass mental health.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1469371201692725250",
+   "title": "If @MAPS doesn't have financial pressures, then we can really focus on mass mental health. Learn about MAPS' nuanced reg",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "other",
+   "note": "MAPS-related; conditional."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "can",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0307",
+  "forecaster": "doblin",
+  "statement_date": "2022-02-18",
+  "quote": "A profound focus on methodology will anchor what we’re doing going forward without this historical backlash against psychedelics.",
+  "context": "Predicts methodological rigor will prevent a repeat backlash.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1494766166723678220",
+   "title": "A profound focus on methodology will anchor what we’re doing going forward without this historical backlash against psyc",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "going forward",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0308",
+  "forecaster": "doblin",
+  "statement_date": "2022-08-05",
+  "quote": "@MAPS aims to train 25,000 therapists in MDMA-assisted therapy for PTSD by 2030.",
+  "context": "MAPS goal of training 25,000 therapists by 2030.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1555634432354045952",
+   "title": "100,000 is a very large number of therapists, but considering the millions of people with PTSD and depression, it’s not ",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": true,
+   "area_guess": "practice_adoption",
+   "note": "MAPS-related; goal."
+  },
+  "finder": {
+   "horizon_text": "by 2030",
+   "confidence_phrase": "aims to",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": null
+ },
+ {
+  "id": "doblin-0309",
+  "forecaster": "doblin",
+  "statement_date": "2023-01-30",
+  "quote": "MDMA-assisted therapy for PTSD is closer to potential FDA approval than ever before",
+  "context": "Says MDMA therapy is closer to FDA approval than ever.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1620128944065482755",
+   "title": "At this moment, when MDMA-assisted therapy for PTSD is closer to potential FDA approval than ever before, @MAPS and MAPS",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": false,
+   "forward_looking": false,
+   "area_guess": "regulatory",
+   "note": "MAPS-related; implied approval path."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "closer to potential FDA approval",
+   "entities": [
+    "MAPS",
+    "MAPS PBC",
+    "FDA",
+    "MDMA"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "NOT_FORECAST"
+  }
+ },
+ {
+  "id": "doblin-0310",
+  "forecaster": "doblin",
+  "statement_date": "2023-01-30",
+  "quote": "@MAPS and MAPS PBC must faithfully retain our values",
+  "context": "MAPS and MAPS PBC must retain values against systems they operate in.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1620128944065482755",
+   "title": "At this moment, when MDMA-assisted therapy for PTSD is closer to potential FDA approval than ever before, @MAPS and MAPS",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "extraction": {
+   "run": "extract-2026-12-04",
+   "sincere": true,
+   "own_claim": true,
+   "normative": true,
+   "forward_looking": true,
+   "area_guess": "other",
+   "note": "Normative; MAPS-related."
+  },
+  "finder": {
+   "horizon_text": "none",
+   "confidence_phrase": "must",
+   "entities": [
+    "MAPS",
+    "MAPS PBC"
+   ],
+   "runs": [
+    "extract-2026-12-04"
+   ]
+  },
+  "prefilter": {
+   "code": "NORMATIVE"
+  }
  }
 ]

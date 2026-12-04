@@ -2,13 +2,13 @@
 // (prefiltered rejects) and decided admission only. This script turns that file into one summary record,
 // data/intake/prefilter-audit.json, which the methodology page reports next to the coder agreement.
 import fs from "node:fs";
-import { rel, readJson, writeJson, appendAudit } from "./common";
+import { rel, readJson, writeJson, appendAudit, forecasterSlugs } from "./common";
 
 type Row = { id: string; prefilter: { code: string } | null };
 type Sample = { records: { id: string; admit: boolean; reason_code: string | null; note: string | null }[] };
 
 const rows: Row[] = [];
-for (const f of ["owen", "angermayer", "doblin"]) { const p = rel(`data/census/${f}.json`); if (fs.existsSync(p)) rows.push(...readJson<Row[]>(p)); }
+for (const f of forecasterSlugs()) { const p = rel(`data/census/${f}.json`); if (fs.existsSync(p)) rows.push(...readJson<Row[]>(p)); }
 const rejects = rows.filter((r) => r.prefilter);
 const sample = readJson<Sample>(rel("data/intake/coded/coder-b-sample-b.json"));
 const admitted = sample.records.filter((r) => r.admit);

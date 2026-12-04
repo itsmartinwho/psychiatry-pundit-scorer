@@ -51,9 +51,11 @@ export function perForecasterFile(kind: PerForecasterKind, slug: ForecasterSlug 
   return `${PER_FORECASTER_DIRS[kind]}/${slug}.json`;
 }
 
-/** The two places a raw post can live, in lookup order. */
-export function rawPostFiles(slug: string): string[] {
-  return [`${PATHS.raw.postsDir}/${slug}.json`, `${PATHS.raw.paidDir}/${slug}.json`];
+/** The places a raw post can live, in lookup order: the primary forecaster's free and paid bodies, then the
+ *  forecaster's own corpus (raw/comparators/<forecaster>/posts) for every other Substack. */
+export function rawPostFiles(slug: string, forecaster?: string): string[] {
+  const own = forecaster ? [`raw/comparators/${forecaster}/posts/${slug}.json`] : [];
+  return forecaster && forecaster !== FORECASTER_SLUGS[0] ? own : [`${PATHS.raw.postsDir}/${slug}.json`, `${PATHS.raw.paidDir}/${slug}.json`, ...own];
 }
 
 export const FORECASTER_FILES = FORECASTER_SLUGS.map((slug) => ({

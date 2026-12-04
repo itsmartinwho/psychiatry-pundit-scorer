@@ -378,8 +378,7 @@
   "phrase": "I think what's going to happen is that it will take 10 years ... That will be 2035",
   "stated_number": null,
   "tags": [
-   "prospective",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1658,8 +1657,7 @@
   "phrase": "the clinics could become sites of initiation ... could receive a license to purchase psychedelics to do on their own",
   "stated_number": null,
   "tags": [
-   "prospective",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -1891,7 +1889,7 @@
   "phrase": "my prediction is ... there's going to be",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -2100,8 +2098,7 @@
   "phrase": "I think we'll have licensed legalization and people will be legally able to buy psilocybin, MDMA, LSD, all these drugs",
   "stated_number": null,
   "tags": [
-   "prospective",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -2693,7 +2690,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -2730,7 +2727,7 @@
   "phrase": "probably ... very likely",
   "stated_number": null,
   "tags": [
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "post_crl_eventual_approval",
@@ -2774,7 +2771,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "post_crl_eventual_approval",
@@ -2908,7 +2905,7 @@
   "tags": [
    "denial",
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -2947,7 +2944,7 @@
   "tags": [
    "affiliated",
    "denial",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -2985,7 +2982,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "post_crl_eventual_approval",
@@ -3029,7 +3026,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": {
    "class": "post_crl_eventual_approval",
@@ -3073,7 +3070,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -3112,7 +3109,7 @@
   "tags": [
    "affiliated",
    "conditional",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -3150,7 +3147,7 @@
   "stated_number": null,
   "tags": [
    "affiliated",
-   "retrospective"
+   "prospective"
   ],
   "base_rate": null,
   "market_ref_id": null,
@@ -3652,6 +3649,288 @@
   "coder": "A",
   "rule_version": "1.1.0",
   "intake_at": "2026-09-14",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0282",
+  "forecaster": "doblin",
+  "statement_date": "2016-02-22",
+  "quote": "I’m more confident than ever that MDMA-assisted psychotherapy will soon be a legal medicine.",
+  "context": "Doblin expects MDMA-assisted psychotherapy to become legal medicine soon, based on preliminary data.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/701868805153099776",
+   "title": "Looking at the preliminary data, I’m more confident than ever that MDMA-assisted psychotherapy will soon be a legal medi",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0001",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": "soon",
+  "panel": "undated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "will soon be",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": {
+   "class": "phase2_to_approval_all",
+   "p_raw": 0.15,
+   "p": 0.075,
+   "halved": true,
+   "median_months": 72
+  },
+  "market_ref_id": "M-001",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0284",
+  "forecaster": "doblin",
+  "statement_date": "2016-12-29",
+  "quote": "that doesn’t mean that the new Attorney General will follow through on that.",
+  "context": "Doubts the incoming Attorney General will follow through on DEA's pledge to end the NIDA marijuana monopoly.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/814574142057914368",
+   "title": "Even though the DEA said that it would end the NIDA monopoly, that doesn’t mean that the new Attorney General will follo",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0073",
+  "condition_event_id": null,
+  "asserts": false,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "that doesn’t mean that the new Attorney General will follow through",
+  "stated_number": null,
+  "tags": [
+   "denial",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0288",
+  "forecaster": "doblin",
+  "statement_date": "2017-11-30",
+  "quote": "MDMA is on the way to becoming a legal prescription medicine.",
+  "context": "Expects MDMA to become legal prescription medicine.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/936334607523315712",
+   "title": "Today is my 64th birthday! What a great time to be alive—we’re witnessing the revival of psychedelic research, the turni",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0001",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "is on the way to becoming",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": {
+   "class": "btd_to_approval",
+   "p_raw": 0.72,
+   "p": 0.36,
+   "halved": true,
+   "median_months": 48
+  },
+  "market_ref_id": "M-001",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0291",
+  "forecaster": "doblin",
+  "statement_date": "2018-08-09",
+  "quote": "FDA approval of whole plant medical marijuana would mean that patients could have their medical marijuana covered by insurance",
+  "context": "Conditional: FDA approval of whole plant marijuana would allow insurance coverage.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1027687678253268994",
+   "title": "FDA approval of whole plant medical marijuana would mean that patients could have their medical marijuana covered by ins",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "payer_policy",
+  "event_id": "E-0071",
+  "condition_event_id": "E-0070",
+  "asserts": true,
+  "deadline": null,
+  "deadline_origin": null,
+  "deadline_text": null,
+  "panel": "undated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "would mean that patients could",
+  "stated_number": null,
+  "tags": [
+   "conditional",
+   "retrospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0292",
+  "forecaster": "doblin",
+  "statement_date": "2018-11-17",
+  "quote": "we may be able to make MDMA-assisted psychotherapy for PTSD a legal treatment by 2021",
+  "context": "With enough donations, MAPS may make MDMA-assisted therapy for PTSD a legal treatment by 2021.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1063584060159647744",
+   "title": "I started MAPS in 1986 as a non-profit psychedelic pharmaceutical company with the goal of making MDMA a prescription me",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "regulatory",
+  "event_id": "E-0001",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2021-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "by 2021",
+  "panel": "dated",
+  "p": 0.5,
+  "p_origin": "lexicon",
+  "bin": "C",
+  "phrase": "may be able to",
+  "stated_number": null,
+  "tags": [
+   "affiliated",
+   "retrospective"
+  ],
+  "base_rate": {
+   "class": "btd_to_approval",
+   "p_raw": 0.72,
+   "p": 0.36,
+   "halved": true,
+   "median_months": 48
+  },
+  "market_ref_id": "M-001",
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0299",
+  "forecaster": "doblin",
+  "statement_date": "2021-02-07",
+  "quote": "I predict that there will be thousands of psychedelic clinics and enhanced access to psychedelics in the next decade.",
+  "context": "Predicts thousands of psychedelic clinics within a decade.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1358514369244483585",
+   "title": "At last year's World Economic Forum (@WEF) in Davos, I forecast the future of psychedelic legalization. Through our work",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "practice_adoption",
+  "event_id": "E-0138",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2031-02-07",
+  "deadline_origin": "anchor",
+  "deadline_text": "in the next decade",
+  "panel": "dated",
+  "p": 0.9,
+  "p_origin": "lexicon",
+  "bin": "A",
+  "phrase": "I predict that there will be",
+  "stated_number": null,
+  "tags": [
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
+  "hindsight_scan": "clean",
+  "version": 1,
+  "history": []
+ },
+ {
+  "id": "doblin-0302",
+  "forecaster": "doblin",
+  "statement_date": "2021-10-25",
+  "quote": "We’ll have licensed legalization, I think, in 2035.",
+  "context": "Predicts licensed legalization of psychedelics in 2035.",
+  "source": {
+   "url": "https://x.com/RickDoblin/status/1452715320104288259",
+   "title": "We think it’s going to require a decade of psychedelic clinics being rolled out for people to hear about the positive ex",
+   "type": "tweet",
+   "accessed": "2026-12-04"
+  },
+  "area": "payer_policy",
+  "event_id": "E-0134",
+  "condition_event_id": null,
+  "asserts": true,
+  "deadline": "2035-12-31",
+  "deadline_origin": "anchor",
+  "deadline_text": "in 2035",
+  "panel": "dated",
+  "p": 0.7,
+  "p_origin": "lexicon",
+  "bin": "B",
+  "phrase": "We’ll have ..., I think",
+  "stated_number": null,
+  "tags": [
+   "prospective"
+  ],
+  "base_rate": null,
+  "market_ref_id": null,
+  "coder": "A",
+  "rule_version": "1.1.0",
+  "intake_at": "2026-12-04",
   "hindsight_scan": "clean",
   "version": 1,
   "history": []

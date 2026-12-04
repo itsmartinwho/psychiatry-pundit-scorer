@@ -1,0 +1,62 @@
+{
+ "rechecker": "X2",
+ "run": "recheck-6-2026-12-04",
+ "rechecks": [
+  {
+   "event_id": "E-0025",
+   "challenged": "state",
+   "argument": "Argued a second prosecution exists. Checked DOJ, DEA and HHS-OIG releases through search (justice.gov site search returns 403) and Arnold & Porter digital health digests dated 2026-10-27 and 2026-11-30. Best candidate: DOJ release of 2026-10-02 on Jonathan Decker (W.D. Mich.), convicted of distributing over 2 million stimulant pills on the Done platform. He is an individual prescriber and DOJ calls him the 11th defendant convicted in the Done Global scheme, so it is neither a company or executive case nor a non-Done case. Other candidates fail: Qayum (Texas, in-person pill mill); TelevisitMD, Kimble and Quality Healthcare Services (billing fraud, no controlled-substance counts). No DOJ indictment or complaint against another telehealth or digital health company, or its executives, for platform prescribing found through 2026-12-04. Gap: district-only or sealed matters not indexed by search.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0026",
+   "challenged": "state",
+   "argument": "Argued a PTSD or nightmare indication was added. openFDA Drugs@FDA (updated 2026-12-04) lists 30 prazosin applications: the newest actions are generic ANDA approvals (latest 2024-09-17); NDA 017442's last supplements are labeling (2015-02-27) and manufacturing (2016-01-08); no efficacy supplement on any application. openFDA label set (72 current prazosin labels, newest effective 2026-11-24): every indications section is hypertension only, and a query for PTSD, post-traumatic or nightmares in prazosin indications returns no match. Web search finds no sponsor approval announcement and no new NDA. Use for PTSD nightmares remains off-label.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0028",
+   "challenged": "state",
+   "argument": "Argued a close at or above US$10B was missed. EDGAR XBRL cover-page share counts (CIK 1840904 and 2081043) peak at 370,864,669 (10-Q filed 2026-08-11); they were 155M-168M in 2021-2024, when the price peaked. The largest share count ever times the all-time high close ($19.89, June 2021) gives about $7.4B, so no close can have reached $10B on the named series. EDGAR shows the closing 8-K (items 2.01, 3.01) and Form 25-NSE on 2026-09-11 and Form 15 on 2026-09-21; Lilly's closing release gives $6.75 cash per share plus a CVR, about $2.8B upfront equity value. Shares were cancelled for cash, so there is no successor listing. The all-time-high close rests on the recorded price source and my own recollection of the 2021 IPO range; I did not re-fetch a price series.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0030",
+   "challenged": "state",
+   "argument": "Argued the FDA granted the appeal or approved on existing data. openFDA Drugs@FDA (updated 2026-12-04) holds no midomafetamine application; FDA's 2026 novel approvals page (current as of 2026-11-24) lists none. Psychedelic Alpha (2026-08-12) and DoubleBlind (2026-08-24) on Resilient's August 2026 resubmission report no FDA statement withdrawing the Phase 3 request, no reconsideration or dispute-resolution decision, no acceptance for review and no goal date. Healing Maps (updated 2026-11-19) still reports no FDA decision, and searches for October-December 2026 return nothing later. Resubmitting without a new Phase 3 is the sponsor's choice, not an FDA grant, and acceptance for review would not count in any case. Gap: Resilient publishes nothing and FDA dispute letters are not public.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0033",
+   "challenged": "state",
+   "argument": "Argued a qualifying action was missed. Opened today: Massachusetts Division of Insurance parity exam report on UnitedHealthcare (2026-05-15, exam year 2022), which never mentions pre-payment or post-service review and notes no concerns on retrospective review; Connecticut Insurance Department release (2026-04-22) opening enforcement against UnitedHealthcare and four others, on documentation, network access and reimbursement, not pre-payment review; Delaware release (2025-09-17), same. Economic Liberties' UnitedHealth tracker lists J.B. v. UBH (2026-08-20, level-of-care guidelines), Maryland's suit (False Claims Act, Medicaid payments) and Massachusetts' suit (2026-05-29, upcoding): none pleads parity over pre-payment review. Searches for a provider or class suit over Optum's 2024 pre-payment reviews found only the October 2024 APA letters and Optum's pause. CourtListener returned 403/401 today, so the recorded docket searches were not re-run.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0034",
+   "challenged": "state",
+   "argument": "Argued a bipolar indication was approved. Drugs@FDA for NDA 216158 (opened today) and openFDA (updated 2026-12-04) show two actions: ORIG-1 on 2024-09-26 and SUPPL-5 on 2026-11-25, classed Labeling-Container/Carton Labels; no efficacy supplement. I read the SUPPL-5 label PDF: the only indication is schizophrenia in adults and the word bipolar does not appear. ClinicalTrials.gov lists all four KarXT bipolar mania trials (NCT06951698, NCT06951711, NCT07140913, NCT06929273) as recruiting with no results, updated October-November 2026. Searches found no BMS topline result, filing or approval announcement for bipolar disorder.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0035",
+   "challenged": "state",
+   "argument": "Argued the primary result was reported. ClinicalTrials.gov API for NCT06545474 (last update posted 2026-11-10): status Recruiting, actual start 2024-09-15, primary completion estimated 2027-07-31, no results posted. PubMed queries on the NCT number and on the trial's rTMS-versus-SSRI early-treatment terms return only the protocol (PMID 39985658); Becker-Sadzio's 2025-2026 papers report other trials (EEG-triggered rTMS; theta burst for hallucinations). No investigator topline release found. The recorded registry facts are now stale (the record moved from 'Not yet recruiting' to 'Recruiting' and completion slipped from 2026-12-31 to 2027-07-31), which strengthens not_occurred. The registry still lists antidepressant-naive adults aged 18-65, so the proposition's 'pregnant women' wording remains wrong, as the resolver noted.",
+   "verdict": "upheld",
+   "corrected": null
+  },
+  {
+   "event_id": "E-0047",
+   "challenged": "state",
+   "argument": "Argued approval landed after the September check. Compass completed its rolling NDA on 2026-11-09 (Psychiatric Times, same date) under a priority voucher with a 1-2 month review target, so an approval by today was plausible. None found: openFDA Drugs@FDA (updated 2026-12-04) has no psilocybin application and no Compass sponsor; FDA's 2026 novel approvals page (current as of 2026-11-24) lists none; on EDGAR, Compass's latest 8-K (2026-11-30) is a legal-officer appointment, followed only by Forms 3 and 4 on 2026-12-02, with no approval 8-K. News searches for early December show no acceptance, goal date or decision. Caveat: an action dated 2026-12-03 or 2026-12-04 might not yet show in EDGAR or Drugs@FDA; given the voucher clock this event should be rechecked soon.",
+   "verdict": "upheld",
+   "corrected": null
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "resolver": "R1",
+ "run": "resolve-6-2026-12-04",
+ "outcomes": [
+  {
+   "event_id": "E-0028",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": 3080000000,
+   "evidence": [
+    {
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001840904/dei/EntityCommonStockSharesOutstanding.json",
+     "title": "XBRL cover-page shares outstanding, atai Life Sciences N.V. / Atai Beckley N.V. (CIK 1840904), 2021-2025 periodic filings",
+     "publisher": "SEC EDGAR",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002081043/dei/EntityCommonStockSharesOutstanding.json",
+     "title": "XBRL cover-page shares outstanding, AtaiBeckley Inc. (CIK 2081043), 2026 periodic filings",
+     "publisher": "SEC EDGAR",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=ataibeckley&type=&dateb=&owner=include&count=40&action=getcompany",
+     "title": "EDGAR filing index, AtaiBeckley Inc. (Form 25-NSE filed 2026-09-11; Form 15-12G filed 2026-09-21)",
+     "publisher": "SEC EDGAR",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://stockanalysis.com/stocks/atai/market-cap/",
+     "title": "Atai Life Sciences (ATAI) market cap history; delisted 2026-09-11, acquired by LLY",
+     "publisher": "StockAnalysis",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.macrotrends.net/stocks/charts/ATAI/atai-life-sciences/stock-price-history",
+     "title": "Atai Life Sciences stock price history (all-time high close 19.89 on 2021-06-21)",
+     "publisher": "Macrotrends",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://finviz.com/news/391233/lilly-completes-acquisition-of-ataibeckley-to-advance-therapies-for-treatment-resistant-depression-and-other-mental-health-conditions",
+     "title": "Lilly completes acquisition of AtaiBeckley",
+     "publisher": "Eli Lilly and Company (PR Newswire via Finviz)",
+     "date": "2026-09-11",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "No close reached US$10B. ATAI traded on Nasdaq from 2021-06-18 to 2026-09-10; Lilly closed its cash acquisition on 2026-09-11 (Form 25-NSE that day), no successor listing. Largest cover-page share count in any periodic filing: 370,864,669 (10-Q filed 2026-08-11); all-time high close $19.89 (intraday $22.91), so even the two maxima multiplied give about $8.5B. Actual peak about $3.1B in June 2021 (19.89 x 154.8M shares; realized_value, approximate); last close cap $2.73B. Macrotrends page came from search results; it blocked a direct fetch."
+  },
+  {
+   "event_id": "E-0033",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%22parity%22+%28Optum+OR+%22United+Behavioral+Health%22+OR+UnitedHealthcare+OR+%22United+Healthcare%22%29&type=r&order_by=dateFiled+desc&filed_after=08%2F01%2F2021",
+     "title": "RECAP docket search: pre-payment/prepayment review + parity + United/Optum names, filed after 2021-08-01 (5 cases, none with a United or Optum defendant on a parity claim over pre-payment review)",
+     "publisher": "CourtListener (Free Law Project)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.courtlistener.com/?q=%28%22pre-payment+review%22+OR+%22prepayment+review%22%29+%28Optum+OR+%22United+Behavioral+Health%22%29&type=r&order_by=dateFiled+desc&filed_after=01%2F01%2F2024",
+     "title": "RECAP docket search: pre-payment/prepayment review + Optum or United Behavioral Health, filed after 2024-01-01 (6 cases, none a mental health parity action)",
+     "publisher": "CourtListener (Free Law Project)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.apaservices.org/practice/legal/managed/optum-pauses-prepayment-review",
+     "title": "Optum pauses prepayment review of psychologists' claims",
+     "publisher": "APA Services",
+     "date": "2024-10-25",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://news.delaware.gov/2025/09/17/450k-in-mental-health-parity-penalties-issued-to-unitedhealthcare/",
+     "title": "$450K in mental health parity penalties issued to UnitedHealthcare",
+     "publisher": "Delaware Department of Insurance",
+     "date": "2025-09-17",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://mn.gov/commerce/news/?id=17-624065",
+     "title": "Minnesota Department of Commerce consent order with UnitedHealthcare over mental health parity",
+     "publisher": "Minnesota Department of Commerce",
+     "date": "2024-05-14",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.prnewswire.com/news-releases/kantor--kantor-llp-new-suit-highlights-closing-window-for-thousands-denied-unitedhealthcare-mental-health-and-addiction-coverage-302900553.html",
+     "title": "Kantor & Kantor: new suit (J.B. v. United Behavioral Health, N.D. Cal. 3:26-cv-08713, filed 2026-08-20)",
+     "publisher": "Kantor & Kantor LLP (PR Newswire)",
+     "date": "2026-08-20",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20210812",
+     "title": "US Department of Labor, New York Attorney General settlements with United Behavioral Health, United Healthcare Insurance Co. (the 2021 matter, excluded)",
+     "publisher": "US Department of Labor",
+     "date": "2021-08-12",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "No qualifying complaint or enforcement action found. CourtListener RECAP searches for pre-payment/prepayment review with parity terms return no post-2021 case naming UnitedHealthcare, UBH or Optum as defendant on that theory (nearest hits name Cigna, Aetna, Health Net, Anthem). Parity actions found against United do not name pre-payment review: Delaware penalties (Sept 2025), Minnesota consent order (May 2024), J.B. v. UBH (care guidelines, Aug 2026). APA groups sent Optum a letter in Oct 2024 but filed nothing. RECAP and state dockets are incomplete; the DOL newsroom blocked a fetch."
+  },
+  {
+   "event_id": "E-0034",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216158",
+     "title": "Drugs@FDA: COBENFY (xanomeline tartrate; trospium chloride), NDA 216158, approval and supplement history",
+     "publisher": "US Food and Drug Administration",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.psychiatrictimes.com/view/xanomeline-trospium-in-treatment-refractory-bipolar-i-disorder-with-psychosis",
+     "title": "Xanomeline-trospium in treatment-refractory bipolar I disorder with psychosis",
+     "publisher": "Psychiatric Times",
+     "date": "2026-08-05",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://ctv.veeva.com/study/a-study-to-evaluate-the-efficacy-and-safety-of-karxt-for-the-treatment-of-manic-episodes-in-bipolar-1",
+     "title": "A study to evaluate the efficacy and safety of KarXT for the treatment of manic episodes in bipolar I disorder (BALSAM, phase 3, recruiting)",
+     "publisher": "Veeva Clinical Trials (registry mirror)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "Drugs@FDA lists two actions for NDA 216158: the original approval of 2024-09-26 (schizophrenia) and SUPPL-5 of 2026-11-25, a container/carton labeling supplement. No efficacy supplement and no bipolar indication. The BMS phase 3 BALSAM mania trials are listed as still recruiting, and an August 2026 Psychiatric Times case report states the drug is not indicated for bipolar disorder. No BMS filing or approval announcement for bipolar disorder was found."
+  },
+  {
+   "event_id": "E-0067",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+     "title": "openFDA Drugs@FDA query, active ingredient PSILOCYBIN: no matches (same result for MIDOMAFETAMINE and LYSERGIDE; control query for esketamine returns NDA 211243, data last updated 2026-12-04)",
+     "publisher": "US Food and Drug Administration (openFDA)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
+     "title": "Approved Risk Evaluation and Mitigation Strategies (REMS@FDA): no psilocybin, midomafetamine or lysergide REMS listed",
+     "publisher": "US Food and Drug Administration",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
+     "title": "NDA submission complete: COMP360 psilocybin for treatment-resistant depression",
+     "publisher": "Psychiatric Times",
+     "date": "2026-11-09",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+     "title": "Is psilocybin getting closer to FDA approval for treatment-resistant depression?",
+     "publisher": "UTHealth Houston, Department of Psychiatry",
+     "date": "2026-11-27",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd",
+     "title": "MDMA-assisted therapy NDA resubmitted to FDA for PTSD",
+     "publisher": "HCPLive",
+     "date": "2026-08-10",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.clinicaltrialsarena.com/news/definium-dt120-psychedelic-gad-anxiety-phase-iii/",
+     "title": "Definium DT120 phase III GAD results; NDA filing planned for H1 2027",
+     "publisher": "Clinical Trials Arena",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "No psilocybin, LSD or MDMA drug product is FDA-approved as of 2026-12-04, so no label or REMS permits retail-pharmacy dispensing. Drugs@FDA (openFDA, updated 2026-12-04) has no product with these active ingredients and REMS@FDA lists no such REMS. Compass completed its COMP360 NDA on 2026-11-09 (decision pending); Resilient resubmitted the MDMA NDA in Aug 2026 (pending); Definium plans a DT120 NDA in H1 2027. The criterion's presupposition (at least one approval) is unmet today, which the registry treats as void rather than FALSE."
+  },
+  {
+   "event_id": "E-0138",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
+     "title": "Approved Risk Evaluation and Mitigation Strategies (REMS@FDA): no psilocybin, midomafetamine or lysergide REMS listed",
+     "publisher": "US Food and Drug Administration",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MIDOMAFETAMINE%22&limit=3",
+     "title": "openFDA Drugs@FDA query, active ingredient MIDOMAFETAMINE: no matches (same result for PSILOCYBIN and LYSERGIDE; data last updated 2026-12-04)",
+     "publisher": "US Food and Drug Administration (openFDA)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+     "title": "Is psilocybin getting closer to FDA approval for treatment-resistant depression?",
+     "publisher": "UTHealth Houston, Department of Psychiatry",
+     "date": "2026-11-27",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "The named series does not exist yet: no psychedelic-assisted therapy product is FDA-approved as of 2026-12-04, so REMS@FDA has no certified-site list to count (the only related REMS is Spravato, esketamine, which the criterion does not name). The count of sites certified for an approved product is therefore zero by construction; realized_value is left null because no list has published. No certified-centre list for a psychedelic medicine approved by another regulator was found; Australia and Czechia run prescriber-access schemes, not product approvals. Not checked regulator by regulator."
+  },
+  {
+   "event_id": "E-0139",
+   "state": "occurred",
+   "date": "2021-11-01",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.stocktitan.net/news/ATAI/atai-life-sciences-announces-supportive-interim-data-from-first-8-omd9y31zsnpa.html",
+     "title": "atai Life Sciences Announces Supportive Interim Data from First 8-Patient Cohort of Phase 2a Trial for Novel Treatment of Cognitive Impairment Associated with Schizophrenia",
+     "publisher": "atai Life Sciences (GlobeNewswire via Stock Titan)",
+     "date": "2021-11-01",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.biospace.com/atai-life-sciences-announces-successful-outcome-of-phase-2a-biomarker-trial-of-rl-007-in-cognitive-impairment-associated-with-schizophrenia",
+     "title": "atai Life Sciences Announces Successful Outcome of Phase 2a Biomarker Trial of RL-007 in Cognitive Impairment Associated with Schizophrenia",
+     "publisher": "atai Life Sciences (GlobeNewswire via BioSpace)",
+     "date": "2021-12-14",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://cm.healio.com/news/psychiatry/20211214/schizophrenia-drug-improves-cognitive-function-in-phase-2a-trial",
+     "title": "Schizophrenia drug improves cognitive function in phase 2a trial",
+     "publisher": "Healio",
+     "date": "2021-12-14",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "Two sponsor releases report data from the trial. On 2021-11-01 atai announced interim data from the first 8-patient cohort (qEEG and ERP changes described as consistent with improved cognition, qualitative only, no figures). On 2021-12-14 atai announced topline results for all 32 patients (pro-cognitive profile, dose-related qEEG changes). The criterion asks for the first public report of data and does not exclude interim data, so the date is 2021-11-01. If only the full-trial readout counts, the date is 2021-12-14."
+  },
+  {
+   "event_id": "E-0140",
+   "state": "occurred",
+   "date": "2026-02-26",
+   "checked_through": "2026-12-04",
+   "realized_value": 4,
+   "evidence": [
+    {
+     "url": "https://finviz.com/news/61429/atai-life-sciences-announces-positive-topline-data-from-part-2-of-beckley-psytechs-phase-2a-study-of-bpl-003-in-combination-with-ssris-for-treatment-resistant-depression",
+     "title": "atai Life Sciences Announces Positive Topline Data from Part 2 of Beckley Psytech's Phase 2a Study of BPL-003 in Combination with SSRIs for Treatment-Resistant Depression",
+     "publisher": "atai Life Sciences (GlobeNewswire via Finviz)",
+     "date": "2025-05-20",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://finviz.com/news/92838/atai-life-sciences-and-beckley-psytech-announce-positive-topline-results-from-the-phase-2b-study-of-bpl-003-in-patients-with-treatment-resistant-depression",
+     "title": "atai Life Sciences and Beckley Psytech Announce Positive Topline Results from the Phase 2b Study of BPL-003 in Patients with Treatment-Resistant Depression",
+     "publisher": "atai Life Sciences (GlobeNewswire via Finviz)",
+     "date": "2025-07-01",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://markets.financialcontent.com/clarkebroadcasting.mymotherlode/article/gnwcq-2025-7-25-recognify-life-sciences-provides-update-on-phase-2b-trial-of-inidascamine-in-patients-with-cognitive-impairment-associated-with-schizophrenia",
+     "title": "Recognify Life Sciences Provides Update on Phase 2b Trial of Inidascamine in Patients with Cognitive Impairment Associated with Schizophrenia",
+     "publisher": "Recognify Life Sciences / atai Life Sciences (GlobeNewswire via FinancialContent)",
+     "date": "2025-07-25",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.financialcontent.com/article/gnwcq-2026-2-26-ataibeckley-announces-positive-topline-results-from-an-exploratory-phase-2a-trial-of-emp-01-oral-r-mdma-in-social-anxiety-disorder",
+     "title": "AtaiBeckley Announces Positive Topline Results from an Exploratory Phase 2a Trial of EMP-01 (Oral R-MDMA) in Social Anxiety Disorder",
+     "publisher": "AtaiBeckley Inc. (GlobeNewswire via FinancialContent)",
+     "date": "2026-02-26",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002081043&type=8-K&dateb=&owner=include&count=40",
+     "title": "EDGAR 8-K index, AtaiBeckley Inc. (8-K of 2026-02-26, items 7.01 and 9.01)",
+     "publisher": "SEC EDGAR",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.biospace.com/press-releases/ataibeckley-doses-last-patient-in-vls-01-phase-2b-trd-study-plans-phase-3-in-major-depressive-disorder",
+     "title": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder (topline expected Q4 2026)",
+     "publisher": "AtaiBeckley Inc. (via BioSpace)",
+     "date": "2026-07-06",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "Four Phase 2 topline releases in the window, each a different trial: BPL-003 Phase 2a Part 2 (2025-05-20), BPL-003 Phase 2b (2025-07-01), inidascamine/RL-007 Phase 2b (2025-07-25, missed) and EMP-01 Phase 2a (2026-02-26, the fourth). Judgement call: the first is one open-label 12-patient cohort of a multi-part Phase 2a; the sponsor titled it topline data and it is not an extension study, so it is counted. If it is excluded as a partial readout the count is 3 and the event is not_occurred. VLS-01 Phase 2b topline was guided to Q4 2026, outside the window; OLE and Part 3 reports not counted."
+  }
+ ]
+}

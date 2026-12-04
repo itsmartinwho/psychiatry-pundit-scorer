@@ -2,18 +2,20 @@
 // census as new rows. Existing rows keep their ids; new rows continue the numbering. A row whose quote already
 // exists in the census (same normalized wording, or one contains the other) is skipped. Low-confidence rows
 // (paraphrase, not the person's own words) enter with the PARAPHRASE prefilter: shown, never coded.
-// Usage: tsx scripts/pipeline/import-sweep.ts <slug> <research file> [run id]
+// Usage: tsx scripts/pipeline/import-sweep.ts <slug> <research file> [run id] [--today YYYY-MM-DD]
+// The row's `accessed` date is the round date (--today, else the system date).
 import fs from "node:fs";
-import { rel, readJson, writeJson, appendAudit, norm } from "./common";
+import { rel, readJson, writeJson, appendAudit, norm, today, forecasterSlugs } from "./common";
 
 interface P { date: string; quote: string; paraphrase: string; source_title: string; source_url: string; source_type: string; area: string; ptype: string; horizon: string; confidence_language: string; specificity: number; source_confidence: string; note?: string }
 type Row = { id: string; forecaster: string; statement_date: string; date_precision?: "day" | "month"; quote: string; context?: string; source: Record<string, unknown>; extraction: Record<string, unknown>; finder: Record<string, unknown>; prefilter: { code: string } | null };
 
 const TYPE: Record<string, string> = { own_post: "own_post", interview: "interview", article: "article", conference: "conference", podcast: "podcast", video: "talk", talk: "talk", social: "tweet", tweet: "tweet", filing: "filing", press: "article", other: "other" };
-const slug = process.argv[2] as "owen" | "angermayer" | "doblin";
+const slug = process.argv[2];
 const file = process.argv[3];
-const run = process.argv[4] ?? "sweep2-2026-09-14";
-if (!slug || !file) { console.error("usage: import-sweep.ts <slug> <research file> [run id]"); process.exit(2); }
+const accessed = today();
+const run = process.argv[4] && !process.argv[4].startsWith("--") ? process.argv[4] : `sweep-${accessed}`;
+if (!slug || !file || !forecasterSlugs().includes(slug)) { console.error("usage: import-sweep.ts <slug> <research file> [run id] [--today YYYY-MM-DD]"); process.exit(2); }
 const censusPath = rel(`data/census/${slug}.json`);
 const census = fs.existsSync(censusPath) ? readJson<Row[]>(censusPath) : [];
 const src = readJson<{ predictions: P[] }>(rel(file)).predictions;
@@ -36,7 +38,7 @@ for (const p of sorted) {
   const row: Row = {
     id: `${slug}-${String(next++).padStart(4, "0")}`, forecaster: slug, statement_date: date, date_precision: month ? "month" : "day",
     quote, context: (p.paraphrase ?? "").slice(0, 600),
-    source: { url: p.source_url, title: (p.source_title ?? "").slice(0, 300), type: TYPE[p.source_type] ?? "other", accessed: "2026-09-14" },
+    source: { url: p.source_url, title: (p.source_title ?? "").slice(0, 300), type: /linkedin\.com\//.test(p.source_url) ? "own_post" : TYPE[p.source_type] ?? "other", accessed },
     extraction: { run, sincere: true, own_claim: !isPara, normative: false, forward_looking: true, area_guess: p.area, note: `source confidence ${p.source_confidence}; ${p.ptype}${p.note ? "; " + p.note.slice(0, 200) : ""}`.slice(0, 300) },
     finder: { horizon_text: p.horizon ?? "none", confidence_phrase: p.confidence_language ?? "none", entities: [], runs: [run] },
     prefilter: isPara ? { code: "PARAPHRASE" } : null,

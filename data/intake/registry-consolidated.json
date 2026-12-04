@@ -1,150 +1,103 @@
 {
  "events": [
   {
-   "id": "E-0132",
-   "template": "coverage_decision",
-   "area": "payer_policy",
-   "asset": "Psychedelic medicines (class): payment by a US health insurer or public health program",
-   "entity": "US health insurers and public health programs",
-   "title": "A US health care payer pays for a psychedelic medicine",
-   "proposition": "A US health insurer or public health program publishes a coverage policy or bulletin that pays for a psychedelic medicine.",
-   "criterion": "TRUE on the effective date of a published coverage policy, bulletin, fee schedule, national coverage determination or local coverage determination of a US health insurer or US public health program (Medicare, Medicaid, the Veterans Health Administration or a commercial plan) that pays for a psychedelic medicine, meaning a drug product whose active ingredient is a classic psychedelic (for example psilocybin, LSD or ibogaine) or MDMA, or for the administration of such a product. A pilot grant, a research grant, a cash-pay price list and a single negotiated case are not coverage. FALSE at the deadline when no such policy has taken effect. Resolution source: the CMS Medicare Coverage Database and the published policy bulletins of the paying insurer or program.",
-   "resolution_source": {
-    "name": "CMS Medicare Coverage Database; published payer policy bulletins of the paying insurer or program",
-    "url": "https://www.cms.gov/medicare-coverage-database/"
-   },
-   "base_rate_class": null,
-   "market_ref_id": null,
-   "quantity": null,
-   "readings": [],
-   "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
-   "version": "1.1.0"
-  },
-  {
-   "id": "E-0133",
-   "template": "drug_approval",
-   "area": "regulatory",
-   "asset": "Midomafetamine (MDMA-assisted therapy) for PTSD: approval by a medicines regulator outside the United States",
-   "entity": "Any national or regional medicines regulator outside the United States",
-   "title": "A regulator outside the United States approves MDMA-assisted therapy for PTSD",
-   "proposition": "A medicines regulator outside the United States approves midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder.",
-   "criterion": "TRUE on the date of the first marketing authorisation, registration or approval decision by a national or regional medicines regulator outside the United States (for example the European Commission on a CHMP positive opinion, the MHRA, Health Canada, the TGA or the Israel Ministry of Health) for a midomafetamine (MDMA) product for post-traumatic stress disorder, under any sponsor name. A special access, compassionate use, authorised prescriber or named-patient scheme, a designation, a rescheduling and a filing acceptance are not approvals. FALSE at the deadline when no such approval has been granted. Resolution source: the approving regulator's own medicines database or decision notice, with the sponsor's press release as a secondary source.",
-   "resolution_source": {
-    "name": "The approving regulator's medicines database (EMA EPAR, MHRA, Health Canada Drug Product Database, TGA ARTG, Israel Ministry of Health); sponsor press release as a secondary source",
-    "url": "https://www.ema.europa.eu/en/medicines"
-   },
-   "base_rate_class": "phase3_to_approval_psychiatry",
-   "market_ref_id": null,
-   "quantity": null,
-   "readings": [
-    "'Regulatory approvals around the world' is read as approval by at least one medicines regulator outside the United States; the forecaster names no country, so any non-US regulator counts.",
-    "The claim is conditional on FDA approval of midomafetamine for PTSD (E-0001); that is carried as the condition, not written into this criterion.",
-    "The clinics clause in the same passage is the second half of the compound claim and is coded separately."
-   ],
-   "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
-   "version": "1.1.0"
-  },
-  {
-   "id": "E-0134",
-   "template": "rule_or_policy",
-   "area": "payer_policy",
-   "asset": "Licensed adult access to psychedelics in the United States: a licence to buy a psychedelic and take it without supervision",
-   "entity": "The United States Congress, a US federal agency (FDA or DEA) or a US state legislature or regulator",
-   "title": "A US licence lets adults legally buy psychedelics for unsupervised personal use",
-   "proposition": "A United States federal or state law, regulation or programme takes effect under which an adult who holds a licence may lawfully buy a psychedelic drug and take it without medical supervision.",
-   "criterion": "TRUE on the effective date of the first federal or state law, regulation or licensed programme in the United States, as published in the Federal Register, a state register or the text of the enacted bill, under which an adult who holds a licence, permit or certificate may lawfully purchase a psychedelic drug (for example psilocybin, MDMA or LSD) and take it on their own, outside medical or facilitator supervision. A programme that requires the dose to be taken under supervision at a licensed service centre, a medical prescription route, a decriminalisation measure that removes penalties without creating a licence to purchase, and a bill that has not taken effect, do not count. FALSE at the deadline when no such law, regulation or programme has taken effect. Resolution source: the Federal Register and state legislature records.",
-   "resolution_source": {
-    "name": "Federal Register; state registers and enacted state legislation (state legislature records)",
-    "url": "https://www.federalregister.gov/"
-   },
-   "base_rate_class": null,
-   "market_ref_id": null,
-   "quantity": null,
-   "readings": [
-    "'Licensed legalization' and 'a licensed regulatory system for adults to legally access psychedelics to take on their own' are read as one outcome: a licence that lets an adult buy a psychedelic and take it unsupervised.",
-    "'We' is read as the United States, the jurisdiction the forecaster speaks about in every version of this claim.",
-    "A supervised-use service-centre programme does not count, because the forecaster's own words say 'to do on their own' and 'without supervision by therapists'.",
-    "'Access to minors only with permission from their parents or guardians' is a detail of the vision, not part of the criterion.",
-    "'After a decade of clinics' and 'in a post-prohibition world' are the forecaster's reasons, not second conditions.",
-    "Psilocybin, MDMA and LSD are the drugs the forecaster names ('A or B' is one event).",
-    "The forecaster names no jurisdiction beyond the United States, so the first enacting US jurisdiction, federal or a state, counts; this reading is logged at intake."
-   ],
-   "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
-   "version": "1.1.0"
-  },
-  {
-   "id": "E-0135",
+   "id": "E-0138",
    "template": "quantity_threshold",
    "area": "practice_adoption",
-   "asset": "Psychedelic clinics in Europe: count of clinics",
-   "entity": "European psychedelic treatment clinics (count)",
-   "title": "About 6,000 psychedelic clinics in Europe",
-   "proposition": "The number of clinics in Europe that deliver an approved psychedelic-assisted therapy is about 6,000 by the period end, per the named series.",
-   "criterion": "Resolved on the named data series only: the count of European sites certified or registered to administer an approved psychedelic-assisted therapy (an MDMA or psilocybin medicine), per the certified treatment-centre list published under that medicine's controlled-distribution or risk-management plan on the European Medicines Agency medicine page and by the marketing authorisation holder, summed across approved medicines with duplicate sites counted once. 'Another 6,000' is a bare point number and takes the template's fixed band of plus or minus 20 percent: TRUE when the count at the deadline is 4,800 to 7,200, FALSE otherwise. If no such list has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+   "asset": "Psychedelic clinics (clinics that deliver psychedelic-assisted therapy), no geography stated: count of clinics",
+   "entity": "Psychedelic clinics (count)",
+   "title": "Thousands of psychedelic clinics (at or above 2,000)",
+   "proposition": "The number of psychedelic clinics is at or above 2,000 by the period end, per the named series.",
+   "criterion": "Resolved on the named data series only. The forecaster named no series and no public series counts psychedelic clinics as such; the closest named public source is the count of sites certified to administer an FDA-approved psychedelic-assisted therapy (for example an MDMA or psilocybin drug product) under that product's REMS, per the certified-site lists in REMS@FDA, summed across approved products with a duplicate site counted once. No geography is stated, so sites on the equivalent certified-centre list of a psychedelic medicine approved by another regulator are added when such a list is published. 'Thousands' resolves as binary at 2,000 with no band: TRUE when the count at the deadline is 2,000 or more, FALSE otherwise. If no such list has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
    "resolution_source": {
-    "name": "Certified treatment-centre lists published under the controlled-distribution or risk-management plan of an EMA-approved psychedelic medicine (EMA medicine page and marketing authorisation holder site)",
-    "url": "https://www.ema.europa.eu/en/medicines"
-   },
-   "base_rate_class": null,
-   "market_ref_id": null,
-   "quantity": {
-    "metric": "Count of European clinics certified to deliver an approved psychedelic-assisted therapy",
-    "threshold": 6000,
-    "direction": "band",
-    "unit": "clinics",
-    "series": "Certified treatment-centre lists under the risk-management plan of an EMA-approved psychedelic medicine"
-   },
-   "readings": [
-    "'Another 6,000 in Europe' = European sites delivering an approved psychedelic-assisted therapy.",
-    "Europe = the countries covered by the EMA marketing authorisation, with the equivalent national register of another European country counted when it publishes one."
-   ],
-   "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
-   "version": "1.1.0"
-  },
-  {
-   "id": "E-0136",
-   "template": "quantity_threshold",
-   "area": "practice_adoption",
-   "asset": "Psychedelic clinics in the United States: count of clinics",
-   "entity": "US psychedelic clinics (count)",
-   "title": "About 6,000 to 7,000 psychedelic clinics in the United States",
-   "proposition": "The number of clinics in the United States that deliver an approved psychedelic-assisted therapy is about 6,500 by the period end, per the named series.",
-   "criterion": "Resolved on the named data series only: the count of US sites certified to administer an FDA-approved psychedelic-assisted therapy (an MDMA or psilocybin drug product) under that product's REMS, per the REMS programme's published certified-site list, summed across approved products with a duplicate site counted once. 'Six or 7,000' is a point estimate of 6,500 and takes the template's fixed band of plus or minus 20 percent: TRUE when the count at the deadline is 5,200 to 7,800, FALSE otherwise. If no such list has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored. Resolution source: the REMS certified-site lists in REMS@FDA.",
-   "resolution_source": {
-    "name": "REMS certified-site lists in REMS@FDA",
+    "name": "REMS certified-site lists of FDA-approved psychedelic-assisted therapy products (FDA REMS@FDA database and the REMS program websites)",
     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/"
    },
    "base_rate_class": null,
    "market_ref_id": null,
    "quantity": {
-    "metric": "Count of US clinics certified to deliver an FDA-approved psychedelic-assisted therapy",
-    "threshold": 6500,
-    "direction": "band",
+    "metric": "Count of clinics certified to deliver an approved psychedelic-assisted therapy",
+    "threshold": 2000,
+    "direction": ">=",
     "unit": "clinics",
-    "series": "REMS certified-site lists of FDA-approved psychedelic-assisted therapy products (REMS@FDA)"
+    "series": "REMS certified-site lists of FDA-approved psychedelic-assisted therapy products (REMS@FDA), plus the equivalent certified-centre lists of other regulators when published"
    },
    "readings": [
-    "'Six or 7,000 psychedelic clinics in America' is a bare point number of 6,500 and takes the template's fixed band of plus or minus 20 percent (5,200 to 7,800), the same reading the registry applies in E-0087.",
-    "'Psychedelic clinics' = clinics that deliver an FDA-approved psychedelic-assisted therapy, the subject of the passage.",
-    "The European figure in the same sentence is the second half of the compound claim (doblin-0023-b) and is not part of this event; 'who knows another 10,000 or more in the rest of the world' is a hedge, not a third number."
+    "'Thousands' is read as at or above 2,000.",
+    "No geography is stated; the count is not limited to the United States.",
+    "A psychedelic clinic is a clinic that delivers psychedelic-assisted therapy.",
+    "The forecaster named no series and no public series counts psychedelic clinics; the registry's series for E-0087 and E-0136 (REMS certified-site lists) is used as the closest named public source, so the count is of clinics certified to deliver an approved therapy."
    ],
    "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
+   "created_at": "2026-12-04",
    "version": "1.1.0"
   },
   {
-   "id": "E-0137",
+   "id": "E-0139",
+   "template": "trial_result",
+   "area": "clinical_trial",
+   "asset": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia (CIAS)",
+   "entity": "Recognify Life Sciences (atai Life Sciences)",
+   "title": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia reports data",
+   "proposition": "The sponsor reports data, positive or negative, from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia.",
+   "criterion": "TRUE on the date of the first public report of data from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia: the press release of Recognify Life Sciences or atai Life Sciences, the ClinicalTrials.gov results posting, or the publication that first reports the result. The direction of the result does not matter; the event is the report of data. An announcement of timing, of enrolment or of trial completion without data is not a result. FALSE at the deadline when no data from that trial have been reported. Resolution source: the sponsor's press release, with the ClinicalTrials.gov record of the trial fixing the date if the sponsor publishes none.",
+   "resolution_source": {
+    "name": "Recognify Life Sciences / atai Life Sciences press release; ClinicalTrials.gov record of the RL-007 Phase 2a CIAS trial as the secondary source",
+    "url": "https://clinicaltrials.gov/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Phase 2a data expected' is read as the sponsor reporting data in either direction, not as a positive result.",
+    "'With Phase 2a data expected in late 2021' is read on RL-007, the nearest antecedent and the reading in the packet context; the R-ketamine programme is not coded because the sentence does not clearly attach the date to it."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0140",
+   "template": "quantity_threshold",
+   "area": "clinical_trial",
+   "asset": "atai Life Sciences late-stage clinical-trial topline readouts announced between 13 May 2025 and 13 May 2026 (count)",
+   "entity": "atai Life Sciences",
+   "title": "atai announces four late-stage topline readouts within 12 months of 13 May 2025",
+   "proposition": "atai Life Sciences announces topline results of at least four clinical trials between 13 May 2025 and 13 May 2026, per atai press releases.",
+   "criterion": "Resolved on the named data series only: atai Life Sciences (or successor company) press releases (SEC filings as the secondary source). TRUE on the date of the fourth press release announcing topline results of a clinical trial of a programme atai sponsors, directly or through a company it controls or partners with, counted over announcements dated 13 May 2025 to 13 May 2026 inclusive. Results in either direction count; each trial counts once. 'Late-stage' is read as Phase 2 or later: Phase 1 readouts, interim analyses and open-label extension reports do not count. The count resolves as binary at the threshold in the forecaster's words ('4 ... catalysts'). FALSE at the window end when fewer than four such announcements have appeared. If no such release series has published 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+   "resolution_source": {
+    "name": "atai Life Sciences press releases; SEC EDGAR filings as a secondary source",
+    "url": "https://www.sec.gov/edgar/search/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": {
+    "metric": "Count of atai late-stage clinical-trial topline readouts announced from 13 May 2025 to 13 May 2026",
+    "threshold": 4,
+    "direction": ">=",
+    "unit": "topline readouts (count)",
+    "series": "atai Life Sciences press releases"
+   },
+   "readings": [
+    "'late-stage catalysts' read as clinical-trial topline readouts: the post names the topline data of the EMP-01 Phase 2 study as 'this one'",
+    "'4 ... in total' read as at least four",
+    "'the next 12 months' = 13 May 2025 to 13 May 2026",
+    "'Late-stage' is read as Phase 2 or later, the stage of the EMP-01 study the post names; Phase 1 readouts are not counted.",
+    "Nearest registry entry is E-0100 (four Phase 2 readouts counted from 20 March 2025 to 20 March 2026); this entry keeps the forecaster's own 12-month window, which runs to 13 May 2026."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0141",
    "template": "quantity_threshold",
    "area": "company_market",
-   "asset": "Spravato (esketamine nasal spray, Johnson & Johnson): worldwide net sales in calendar year 2026",
+   "asset": "Spravato (esketamine nasal spray, Johnson & Johnson): worldwide annual net sales above US$3 billion",
    "entity": "Johnson & Johnson (reports Spravato product sales)",
-   "title": "Spravato 2026 sales at or above US$3 billion",
-   "proposition": "Worldwide net sales of Spravato (esketamine nasal spray) in calendar year 2026 are at or above US$3 billion, per Johnson & Johnson's reported product sales.",
-   "criterion": "Resolved on the named data series only: worldwide net trade sales of Spravato (esketamine nasal spray) in Johnson & Johnson's product-sales tables in its periodic reports on SEC EDGAR (Form 10-K and Form 10-Q) and the sales exhibits of its quarterly earnings releases (Form 8-K). TRUE on the date of the first Johnson & Johnson report that shows Spravato worldwide net sales at or above US$3 billion for calendar year 2026. 'Several billion revenues in 2026' is read at its lower bound, US$3 billion, the smallest count that is 'several' billion, so the event resolves as binary at US$3 billion with no band. FALSE at the deadline when the reported calendar-2026 figure is below US$3 billion. Unresolvable if no calendar-2026 figure has published 12 months after the deadline. Realized values are stored, not scored.",
+   "title": "Spravato annual sales above US$3 billion",
+   "proposition": "Worldwide net sales of Spravato (esketamine nasal spray) are above US$3 billion in a calendar year, per Johnson & Johnson's reported product sales.",
+   "criterion": "Resolved on the named data series only: worldwide net trade sales of Spravato (esketamine nasal spray) in Johnson & Johnson's product-sales tables in its periodic reports on SEC EDGAR (Form 10-K and Form 10-Q) and the sales exhibits of its quarterly earnings releases (Form 8-K). TRUE on the date of the first Johnson & Johnson report that shows Spravato worldwide net sales above US$3 billion for a full calendar year that ends on or before the item's deadline; the year of the sales, not the date of the report, is held against the deadline. 'Over USD 3 billion' resolves as binary at US$3 billion with no band. FALSE when no such calendar year has reported sales above US$3 billion. Unresolvable if no figure for the deadline year has published 12 months after the deadline. Realized values are stored, not scored.",
    "resolution_source": {
     "name": "Johnson & Johnson product sales tables in its Form 10-K, Form 10-Q and earnings-release sales exhibits on SEC EDGAR",
     "url": "https://www.sec.gov/edgar/search/"
@@ -152,31 +105,157 @@
    "base_rate_class": null,
    "market_ref_id": null,
    "quantity": {
-    "metric": "Spravato worldwide net sales in calendar year 2026",
+    "metric": "Spravato worldwide net sales in a calendar year",
     "threshold": 3000000000,
-    "direction": ">=",
+    "direction": ">",
     "unit": "USD",
     "series": "Johnson & Johnson product sales tables (SEC EDGAR Form 10-K, Form 10-Q and earnings-release sales exhibits)"
    },
    "readings": [
-    "'Several billion' is read at its lower bound, US$3 billion, the same lower-bound reading the registry applies to 'hundreds of thousands' in E-0097.",
-    "The passive 'projected to' is adopted by the forecaster: he uses the Spravato revenue trajectory as the precedent for his own psychedelics thesis in the same post (the reading logged on E-0092).",
-    "'Blockbuster' in the first clause is the present state of the asset and is not the claim; the claim is the calendar-2026 revenue figure."
+    "'over USD 3 billion in revenues for J&J by 2027' read as worldwide net sales above US$3 billion in a single calendar year, calendar 2027 at the latest",
+    "'by 2027' = 31 December 2027; calendar-2027 sales count although the sponsor reports them after the year ends",
+    "Nearest registry entries are E-0137 (calendar 2026 only, at or above US$3 billion) and E-0092 (US$1 billion); this entry counts any calendar year up to the item's deadline, so calendar-2027 sales can resolve it."
    ],
    "created_by": "registry-consolidation",
-   "created_at": "2026-09-14",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0142",
+   "template": "device_authorization",
+   "area": "regulatory",
+   "asset": "ProlivRx (Neurolief) neuromodulation therapy: FDA marketing authorization for home use",
+   "entity": "US Food and Drug Administration (CDRH)",
+   "title": "FDA authorizes ProlivRx (Neurolief) for at-home use",
+   "proposition": "The FDA grants a marketing authorization (510(k) clearance, De Novo grant or PMA approval) for Neurolief's ProlivRx neuromodulation therapy whose intended use includes use at home.",
+   "criterion": "TRUE on the decision date in the FDA 510(k), De Novo or PMA database (Devices@FDA) of a marketing authorization for ProlivRx (Neurolief) whose intended use includes use in the home. The claim names no pathway and no indication, so any pathway and any indication in the authorization count. A breakthrough device designation, a filing acceptance, an investigational device exemption or a CE mark is not an authorization, and an authorization limited to in-clinic use does not count. FALSE at the deadline when no such authorization decision is dated in the FDA databases by then. Resolution source: Devices@FDA; the sponsor's announcement is a secondary pointer only.",
+   "resolution_source": {
+    "name": "Devices@FDA (FDA 510(k), De Novo and PMA databases); Neurolief press release as a secondary source",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/devicesatfda/index.cfm"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Pending approval' is read as an FDA marketing authorization by any pathway; the forecaster names no pathway.",
+    "'Available ... at home' is read as an authorization whose intended use includes home use.",
+    "The quote names no indication; any indication in the authorization counts."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0143",
+   "template": "company_event",
+   "area": "company_market",
+   "asset": "AtaiBeckley common stock (Nasdaq: ATAI): trading on German and other European venues, suspended at 8 January 2026",
+   "entity": "AtaiBeckley (atai Life Sciences); Clearstream and the European trading venues decide",
+   "title": "European trading in AtaiBeckley (ATAI) shares resumes",
+   "proposition": "Trading in AtaiBeckley (Nasdaq: ATAI) shares on German or other European venues resumes after the suspension in effect on 8 January 2026.",
+   "criterion": "TRUE on the date of the definitive public announcement (an AtaiBeckley press release or public statement; a notice from the trading venue or from Clearstream as a secondary source) that trading in AtaiBeckley shares on a German or other European venue has resumed after the suspension in effect on 8 January 2026; when the announcement states the day trading resumed, that day counts. Resumption on any one such venue counts. Rumors, statements of intent and statements that resumption is expected do not count; trading on Nasdaq is not the event. FALSE at the deadline when no such announcement exists. Resolution source: AtaiBeckley press releases.",
+   "resolution_source": {
+    "name": "AtaiBeckley press releases; trading venue or Clearstream notice as a secondary source"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Trading' read as trading of AtaiBeckley shares on German and other European venues, per the post's address to German and European shareholders.",
+    "Resumption on any one German or other European venue counts."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0144",
+   "template": "company_event",
+   "area": "company_market",
+   "asset": "AtaiBeckley common stock (Nasdaq: ATAI): addition to two or more major stock market indices",
+   "entity": "AtaiBeckley (atai Life Sciences); the index providers decide",
+   "title": "AtaiBeckley (ATAI) added to two or more major stock indices",
+   "proposition": "AtaiBeckley (atai Life Sciences, Nasdaq: ATAI) is added to at least two major stock market indices, per the index providers' announcements.",
+   "criterion": "TRUE on the date of the index provider announcement (an addition notice or a reconstitution list), dated after 20 February 2026, that brings to two the distinct major stock market indices to which AtaiBeckley (Nasdaq: ATAI) has been named as an addition. 'Major' is read as: the S&P 500, S&P MidCap 400 or S&P SmallCap 600; the Russell 1000, 2000 or 3000; the Nasdaq-100 or the Nasdaq Biotechnology Index; or an MSCI standard or small-cap country, regional or world index. An index of which ATAI was already a constituent on the statement date, a thematic or custom index, a total-market index that admits every listed stock automatically, a rumor and an eligibility estimate do not count. FALSE at the deadline when fewer than two such additions have been announced. Resolution source: the index providers' announcements.",
+   "resolution_source": {
+    "name": "Index provider announcements (S&P Dow Jones Indices, FTSE Russell, Nasdaq, MSCI); AtaiBeckley press release or SEC filing as a secondary source"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'Multiple major indices' read as two or more.",
+    "Nearest registry entry is E-0059 (added to a major stock index), which resolves on a single addition; this entry keeps the forecaster's 'multiple'.",
+    "'Major' index takes the list in the criterion of E-0059; only the count differs."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0145",
+   "template": "company_event",
+   "area": "regulatory",
+   "asset": "BPL-003 (intranasal 5-MeO-DMT, mebufotenin): notes of the End-of-Phase-2 (End-of-Phase-2b) meeting with the FDA",
+   "entity": "AtaiBeckley (atai Life Sciences), sponsor of BPL-003; the FDA issues the meeting notes",
+   "title": "BPL-003 End-of-Phase-2b FDA meeting notes are published",
+   "proposition": "The notes (outcome) of the End-of-Phase-2b meeting with the FDA for BPL-003 (intranasal 5-MeO-DMT) are published.",
+   "criterion": "TRUE on the date of the sponsor's definitive public announcement (press release, SEC filing or investor presentation) that reports the FDA's notes (minutes) or the outcome of the End-of-Phase-2 (End-of-Phase-2b) meeting for BPL-003 (intranasal 5-MeO-DMT, mebufotenin). A statement that the meeting has been held, or that the notes are awaited or expected, a meeting on another program, and a rumour do not count. The sponsor is atai Life Sciences under any corporate name, including AtaiBeckley or a successor. FALSE at the deadline when no such announcement exists. Resolution source: AtaiBeckley press releases; SEC EDGAR filings as the secondary source.",
+   "resolution_source": {
+    "name": "AtaiBeckley (atai Life Sciences) press releases; SEC EDGAR filings as a secondary source",
+    "url": "https://www.sec.gov/edgar/search/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'End of P2b FDA meeting notes ... published' read as the sponsor's public report of the FDA's End-of-Phase-2b meeting notes or outcome.",
+    "Nearest registry entry is E-0114 (the meeting is held); this entry is on the publication of the notes, a later step."
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
+   "version": "1.1.0"
+  },
+  {
+   "id": "E-0146",
+   "template": "trial_result",
+   "area": "clinical_trial",
+   "asset": "SWIFT trial (accelerated TMS, BrainsWay): peer-reviewed paper reporting the 12-month durability data",
+   "entity": "SWIFT trial investigators and BrainsWay (sponsor); the publishing journal decides",
+   "title": "SWIFT trial (accelerated TMS) 12-month durability paper is published",
+   "proposition": "The paper that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay) is published in a peer-reviewed journal.",
+   "criterion": "TRUE on the publication date (online-first or in print, whichever is earlier) of the first peer-reviewed paper (PubMed-indexed) that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay), in any direction of result. A preprint, a conference abstract or poster, a press release, and a paper on the SWIFT trial that omits the 12-month durability data are not the paper. FALSE at the deadline when no such paper has been published. Resolution source: PubMed (the record of the peer-reviewed publication).",
+   "resolution_source": {
+    "name": "PubMed (peer-reviewed publication of the SWIFT trial 12-month durability paper)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/"
+   },
+   "base_rate_class": null,
+   "market_ref_id": null,
+   "quantity": null,
+   "readings": [
+    "'That paper' is read from the immediate context as the SWIFT trial paper with the 12-month durability data",
+    "Publication in any direction of result counts; the claim is about publication, not about the result"
+   ],
+   "created_by": "registry-consolidation",
+   "created_at": "2026-12-04",
    "version": "1.1.0"
   }
  ],
  "map": {
-  "B:new:health-plan-pays-for-a-psychedelic-medicine": "E-0132",
-  "A:new:non-us-approval-of-midomafetamine": "E-0133",
-  "A:new:us-licensed-adult-access-to-psychedelics": "E-0134",
-  "C:new:us-licensed-psychedelic-legalization": "E-0134",
-  "C:new:europe-psychedelic-clinics-6000": "E-0135",
-  "A:new:us-psychedelic-clinics-6500": "E-0136",
-  "C:new:us-psychedelic-clinics-6500": "E-0136",
-  "C:new:spravato-2026-sales-several-billion": "E-0137"
+  "A:new:psychedelic-clinics-thousands": "E-0138",
+  "B:new:psychedelic-clinics-thousands": "E-0138",
+  "A:new:rl-007-phase2a-cias-data": "E-0139",
+  "B:new:rl-007-phase-2a-cias-data": "E-0139",
+  "A:new:atai-four-topline-readouts-12m-from-2025-05-13": "E-0140",
+  "A:new:spravato-annual-sales-above-3bn": "E-0141",
+  "A:new:prolivrx-fda-home-use-authorization": "E-0142",
+  "B:new:prolivrx-fda-approval": "E-0142",
+  "A:new:ataibeckley-european-trading-resumes": "E-0143",
+  "B:new:ataibeckley-european-trading-resumes": "E-0143",
+  "A:new:ataibeckley-multiple-index-inclusion": "E-0144",
+  "A:new:bpl-003-eop2b-fda-meeting-notes": "E-0145",
+  "B:new:swift-trial-paper-publication": "E-0146",
+  "C:new:swift-trial-12-month-durability-paper-published": "E-0146"
  },
  "inverted": []
 }

@@ -1095,6 +1095,78 @@
    "asset": "Spravato (esketamine nasal spray, Johnson & Johnson): worldwide net sales in calendar year 2026",
    "template": "quantity_threshold",
    "area": "company_market"
+  },
+  {
+   "id": "E-0138",
+   "title": "Thousands of psychedelic clinics (at or above 2,000)",
+   "proposition": "The number of psychedelic clinics is at or above 2,000 by the period end, per the named series.",
+   "asset": "Psychedelic clinics (clinics that deliver psychedelic-assisted therapy), no geography stated: count of clinics",
+   "template": "quantity_threshold",
+   "area": "practice_adoption"
+  },
+  {
+   "id": "E-0139",
+   "title": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia reports data",
+   "proposition": "The sponsor reports data, positive or negative, from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia.",
+   "asset": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia (CIAS)",
+   "template": "trial_result",
+   "area": "clinical_trial"
+  },
+  {
+   "id": "E-0140",
+   "title": "atai announces four late-stage topline readouts within 12 months of 13 May 2025",
+   "proposition": "atai Life Sciences announces topline results of at least four clinical trials between 13 May 2025 and 13 May 2026, per atai press releases.",
+   "asset": "atai Life Sciences late-stage clinical-trial topline readouts announced between 13 May 2025 and 13 May 2026 (count)",
+   "template": "quantity_threshold",
+   "area": "clinical_trial"
+  },
+  {
+   "id": "E-0141",
+   "title": "Spravato annual sales above US$3 billion",
+   "proposition": "Worldwide net sales of Spravato (esketamine nasal spray) are above US$3 billion in a calendar year, per Johnson & Johnson's reported product sales.",
+   "asset": "Spravato (esketamine nasal spray, Johnson & Johnson): worldwide annual net sales above US$3 billion",
+   "template": "quantity_threshold",
+   "area": "company_market"
+  },
+  {
+   "id": "E-0142",
+   "title": "FDA authorizes ProlivRx (Neurolief) for at-home use",
+   "proposition": "The FDA grants a marketing authorization (510(k) clearance, De Novo grant or PMA approval) for Neurolief's ProlivRx neuromodulation therapy whose intended use includes use at home.",
+   "asset": "ProlivRx (Neurolief) neuromodulation therapy: FDA marketing authorization for home use",
+   "template": "device_authorization",
+   "area": "regulatory"
+  },
+  {
+   "id": "E-0143",
+   "title": "European trading in AtaiBeckley (ATAI) shares resumes",
+   "proposition": "Trading in AtaiBeckley (Nasdaq: ATAI) shares on German or other European venues resumes after the suspension in effect on 8 January 2026.",
+   "asset": "AtaiBeckley common stock (Nasdaq: ATAI): trading on German and other European venues, suspended at 8 January 2026",
+   "template": "company_event",
+   "area": "company_market"
+  },
+  {
+   "id": "E-0144",
+   "title": "AtaiBeckley (ATAI) added to two or more major stock indices",
+   "proposition": "AtaiBeckley (atai Life Sciences, Nasdaq: ATAI) is added to at least two major stock market indices, per the index providers' announcements.",
+   "asset": "AtaiBeckley common stock (Nasdaq: ATAI): addition to two or more major stock market indices",
+   "template": "company_event",
+   "area": "company_market"
+  },
+  {
+   "id": "E-0145",
+   "title": "BPL-003 End-of-Phase-2b FDA meeting notes are published",
+   "proposition": "The notes (outcome) of the End-of-Phase-2b meeting with the FDA for BPL-003 (intranasal 5-MeO-DMT) are published.",
+   "asset": "BPL-003 (intranasal 5-MeO-DMT, mebufotenin): notes of the End-of-Phase-2 (End-of-Phase-2b) meeting with the FDA",
+   "template": "company_event",
+   "area": "regulatory"
+  },
+  {
+   "id": "E-0146",
+   "title": "SWIFT trial (accelerated TMS) 12-month durability paper is published",
+   "proposition": "The paper that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay) is published in a peer-reviewed journal.",
+   "asset": "SWIFT trial (accelerated TMS, BrainsWay): peer-reviewed paper reporting the 12-month durability data",
+   "template": "trial_result",
+   "area": "clinical_trial"
   }
  ],
  "proposals": []

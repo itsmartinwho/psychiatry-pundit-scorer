@@ -1,0 +1,379 @@
+{
+ "packet": "recheck-6-04.json",
+ "cases": [
+  {
+   "event": {
+    "id": "E-0124",
+    "template": "quantity_threshold",
+    "area": "practice_adoption",
+    "asset": "Approved psilocybin drug products versus classic antidepressants (SSRIs, SNRIs, tricyclics and MAOIs): annual US prescription volume",
+    "entity": "IQVIA (publisher of the named prescription-volume series)",
+    "title": "Psilocybin prescriptions exceed classic antidepressant prescriptions",
+    "proposition": "Annual prescription volume of approved psilocybin drug products is at or above the annual prescription volume of classic antidepressants, per a named prescription-volume series.",
+    "criterion": "Resolved on the named data series only: annual US prescription counts in the IQVIA National Prescription Audit. TRUE for the first calendar year in which that series reports prescriptions dispensed for approved psilocybin drug products at or above prescriptions dispensed for classic antidepressants (SSRIs, SNRIs, tricyclics and MAOIs) in the same year and the same series. The threshold is a comparison of the two counts, so it resolves as binary at a ratio of 1, with no band. A year with no dispensed psilocybin prescriptions resolves FALSE for that year. FALSE at the deadline when no published year meets the comparison. If the series has not published the figures for the deadline year 12 months after the deadline, the event is unresolvable. Realized values are stored, not scored.",
+    "resolution_source": {
+     "name": "IQVIA National Prescription Audit, annual US prescription counts by product class"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": {
+     "metric": "Annual US prescriptions dispensed for approved psilocybin drug products, divided by annual US prescriptions dispensed for classic antidepressants (SSRIs, SNRIs, tricyclics and MAOIs)",
+     "threshold": 1,
+     "direction": ">=",
+     "unit": "ratio",
+     "series": "IQVIA National Prescription Audit, annual US prescription counts by product class"
+    },
+    "readings": [],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0124",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": 0,
+    "evidence": [
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+      "title": "Drugs@FDA query for active ingredient PSILOCYBIN (openFDA): NOT_FOUND, No matches found",
+      "publisher": "US Food and Drug Administration (openFDA, Drugs@FDA)",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-First-Quarter-2026-Financial-Results-and-Business-Highlights/default.aspx",
+      "title": "Compass Pathways Announces First Quarter 2026 Financial Results and Business Highlights",
+      "publisher": "Compass Pathways",
+      "date": "2026-05-13",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "title": "Drugs@FDA: FDA-Approved Drugs",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No psilocybin drug product has FDA approval as of 2026-09-14: Drugs@FDA returns no product with psilocybin as an active ingredient. The furthest-advanced candidate, Compass Pathways COMP360, is in a rolling NDA submission with final submission targeted for Q4 2026 and launch guided to H1 2027. With no approved product, no calendar year through 2025 can show dispensed psilocybin prescriptions in the IQVIA National Prescription Audit, so the ratio to classic antidepressant prescriptions is 0 and the criterion resolves FALSE for every published year. The IQVIA NPA is a subscription series and I could not read its tables directly; the zero rests on the absence of any approved product to dispense.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0134",
+    "template": "rule_or_policy",
+    "area": "payer_policy",
+    "asset": "Licensed adult access to psychedelics in the United States: a licence to buy a psychedelic and take it without supervision",
+    "entity": "The United States Congress, a US federal agency (FDA or DEA) or a US state legislature or regulator",
+    "title": "A US licence lets adults legally buy psychedelics for unsupervised personal use",
+    "proposition": "A United States federal or state law, regulation or programme takes effect under which an adult who holds a licence may lawfully buy a psychedelic drug and take it without medical supervision.",
+    "criterion": "TRUE on the effective date of the first federal or state law, regulation or licensed programme in the United States, as published in the Federal Register, a state register or the text of the enacted bill, under which an adult who holds a licence, permit or certificate may lawfully purchase a psychedelic drug (for example psilocybin, MDMA or LSD) and take it on their own, outside medical or facilitator supervision. A programme that requires the dose to be taken under supervision at a licensed service centre, a medical prescription route, a decriminalisation measure that removes penalties without creating a licence to purchase, and a bill that has not taken effect, do not count. FALSE at the deadline when no such law, regulation or programme has taken effect. Resolution source: the Federal Register and state legislature records.",
+    "resolution_source": {
+     "name": "Federal Register; state registers and enacted state legislation (state legislature records)",
+     "url": "https://www.federalregister.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Licensed legalization' and 'a licensed regulatory system for adults to legally access psychedelics to take on their own' are read as one outcome: a licence that lets an adult buy a psychedelic and take it unsupervised.",
+     "'We' is read as the United States, the jurisdiction the forecaster speaks about in every version of this claim.",
+     "A supervised-use service-centre programme does not count, because the forecaster's own words say 'to do on their own' and 'without supervision by therapists'.",
+     "'Access to minors only with permission from their parents or guardians' is a detail of the vision, not part of the criterion.",
+     "'After a decade of clinics' and 'in a post-prohibition world' are the forecaster's reasons, not second conditions.",
+     "Psilocybin, MDMA and LSD are the drugs the forecaster names ('A or B' is one event).",
+     "The forecaster names no jurisdiction beyond the United States, so the first enacting US jurisdiction, federal or a state, counts; this reading is logged at intake."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0134",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://leg.colorado.gov/bills/HB26-1325",
+      "title": "HB26-1325 Natural Medicine (signed 2026-06-04, effective 2026-08-12)",
+      "publisher": "Colorado General Assembly",
+      "date": "2026-06-04",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/04/fact-sheet-president-donald-j-trump-is-accelerating-medical-treatments-for-serious-mental-illness/",
+      "title": "Fact Sheet: President Donald J. Trump is Accelerating Medical Treatments for Serious Mental Illness (Executive Order 14401)",
+      "publisher": "The White House",
+      "date": "2026-04-18",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx",
+      "title": "Oregon Psilocybin Services (ORS 475A; OAR 333-333)",
+      "publisher": "Oregon Health Authority",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No US federal or state law, rule or licensed programme lets a licence holder buy a psychedelic and take it unsupervised, as of 2026-09-14. The closest development is Colorado HB26-1325, signed 2026-06-04 and effective 2026-08-12, with emergency rules for a Limited Regulated Natural Medicine Sales License. That licence is tied to supervision: the bill widens administration session to cover product the participant buys to consume during the administration session, and healing centers may not sell except through a co-located limited sales licensee. Oregon keeps consumption at a licensed service center with a facilitator. Executive Order 14401 of 2026-04-18 speeds research, investigational access and rescheduling review; it creates no purchase licence. This says nothing about later dates.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0139",
+    "template": "trial_result",
+    "area": "clinical_trial",
+    "asset": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia (CIAS)",
+    "entity": "Recognify Life Sciences (atai Life Sciences)",
+    "title": "RL-007 Phase 2a trial in cognitive impairment associated with schizophrenia reports data",
+    "proposition": "The sponsor reports data, positive or negative, from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia.",
+    "criterion": "TRUE on the date of the first public report of data from the Phase 2a trial of RL-007 in cognitive impairment associated with schizophrenia: the press release of Recognify Life Sciences or atai Life Sciences, the ClinicalTrials.gov results posting, or the publication that first reports the result. The direction of the result does not matter; the event is the report of data. An announcement of timing, of enrolment or of trial completion without data is not a result. FALSE at the deadline when no data from that trial have been reported. Resolution source: the sponsor's press release, with the ClinicalTrials.gov record of the trial fixing the date if the sponsor publishes none.",
+    "resolution_source": {
+     "name": "Recognify Life Sciences / atai Life Sciences press release; ClinicalTrials.gov record of the RL-007 Phase 2a CIAS trial as the secondary source",
+     "url": "https://clinicaltrials.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Phase 2a data expected' is read as the sponsor reporting data in either direction, not as a positive result.",
+     "'With Phase 2a data expected in late 2021' is read on RL-007, the nearest antecedent and the reading in the packet context; the R-ketamine programme is not coded because the sentence does not clearly attach the date to it."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-12-04",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0139",
+    "state": "occurred",
+    "date": "2021-11-01",
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.stocktitan.net/news/ATAI/atai-life-sciences-announces-supportive-interim-data-from-first-8-omd9y31zsnpa.html",
+      "title": "atai Life Sciences Announces Supportive Interim Data from First 8-Patient Cohort of Phase 2a Trial for Novel Treatment of Cognitive Impairment Associated with Schizophrenia",
+      "publisher": "atai Life Sciences (GlobeNewswire via Stock Titan)",
+      "date": "2021-11-01",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.biospace.com/atai-life-sciences-announces-successful-outcome-of-phase-2a-biomarker-trial-of-rl-007-in-cognitive-impairment-associated-with-schizophrenia",
+      "title": "atai Life Sciences Announces Successful Outcome of Phase 2a Biomarker Trial of RL-007 in Cognitive Impairment Associated with Schizophrenia",
+      "publisher": "atai Life Sciences (GlobeNewswire via BioSpace)",
+      "date": "2021-12-14",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://cm.healio.com/news/psychiatry/20211214/schizophrenia-drug-improves-cognitive-function-in-phase-2a-trial",
+      "title": "Schizophrenia drug improves cognitive function in phase 2a trial",
+      "publisher": "Healio",
+      "date": "2021-12-14",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "Two sponsor releases report data from the trial. On 2021-11-01 atai announced interim data from the first 8-patient cohort (qEEG and ERP changes described as consistent with improved cognition, qualitative only, no figures). On 2021-12-14 atai announced topline results for all 32 patients (pro-cognitive profile, dose-related qEEG changes). The criterion asks for the first public report of data and does not exclude interim data, so the date is 2021-11-01. If only the full-trial readout counts, the date is 2021-12-14.",
+    "resolver": "R1",
+    "resolved_at": "2026-12-04",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0142",
+    "template": "device_authorization",
+    "area": "regulatory",
+    "asset": "ProlivRx (Neurolief) neuromodulation therapy: FDA marketing authorization for home use",
+    "entity": "US Food and Drug Administration (CDRH)",
+    "title": "FDA authorizes ProlivRx (Neurolief) for at-home use",
+    "proposition": "The FDA grants a marketing authorization (510(k) clearance, De Novo grant or PMA approval) for Neurolief's ProlivRx neuromodulation therapy whose intended use includes use at home.",
+    "criterion": "TRUE on the decision date in the FDA 510(k), De Novo or PMA database (Devices@FDA) of a marketing authorization for ProlivRx (Neurolief) whose intended use includes use in the home. The claim names no pathway and no indication, so any pathway and any indication in the authorization count. A breakthrough device designation, a filing acceptance, an investigational device exemption or a CE mark is not an authorization, and an authorization limited to in-clinic use does not count. FALSE at the deadline when no such authorization decision is dated in the FDA databases by then. Resolution source: Devices@FDA; the sponsor's announcement is a secondary pointer only.",
+    "resolution_source": {
+     "name": "Devices@FDA (FDA 510(k), De Novo and PMA databases); Neurolief press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/devicesatfda/index.cfm"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Pending approval' is read as an FDA marketing authorization by any pathway; the forecaster names no pathway.",
+     "'Available ... at home' is read as an authorization whose intended use includes home use.",
+     "The quote names no indication; any indication in the authorization counts."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-12-04",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0142",
+    "state": "occurred",
+    "date": "2025-12-31",
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250010",
+      "title": "Premarket Approval (PMA) database record P250010: Proliv Rx System, Neurolief Ltd., decision date 12/31/2025",
+      "publisher": "FDA (CDRH PMA database)",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250010B.pdf",
+      "title": "P250010 Summary of Safety and Effectiveness Data (Proliv Rx System)",
+      "publisher": "FDA (CDRH)",
+      "date": "2025-12-31",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.prnewswire.com/il/news-releases/neurolief-receives-fda-pma-approval-for-first-at-home-brain-neuromodulation-therapy-for-adults-whose-depression-was-not-adequately-improved-by-antidepressants-302658106.html",
+      "title": "Neurolief Receives FDA PMA Approval for First At-Home Brain Neuromodulation Therapy for Adults Whose Depression Was Not Adequately Improved by Antidepressants",
+      "publisher": "Neurolief via PR Newswire",
+      "date": "2026-01-12",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "FDA PMA database lists P250010 (Proliv Rx System, Neurolief Ltd., product code JXK), received 26 Mar 2025, decision date 31 Dec 2025. The approval order statement gives the intended use as adjunctive treatment of MDD in adults who failed at least one antidepressant, 'for use at home or in clinic', prescription only. The criterion dates the event on the FDA database decision date (31 Dec 2025); Neurolief announced it on 12 Jan 2026. The SSED PDF and the PR Newswire page were returned by search and not opened.",
+    "resolver": "R2",
+    "resolved_at": "2026-12-04",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0143",
+    "template": "company_event",
+    "area": "company_market",
+    "asset": "AtaiBeckley common stock (Nasdaq: ATAI): trading on German and other European venues, suspended at 8 January 2026",
+    "entity": "AtaiBeckley (atai Life Sciences); Clearstream and the European trading venues decide",
+    "title": "European trading in AtaiBeckley (ATAI) shares resumes",
+    "proposition": "Trading in AtaiBeckley (Nasdaq: ATAI) shares on German or other European venues resumes after the suspension in effect on 8 January 2026.",
+    "criterion": "TRUE on the date of the definitive public announcement (an AtaiBeckley press release or public statement; a notice from the trading venue or from Clearstream as a secondary source) that trading in AtaiBeckley shares on a German or other European venue has resumed after the suspension in effect on 8 January 2026; when the announcement states the day trading resumed, that day counts. Resumption on any one such venue counts. Rumors, statements of intent and statements that resumption is expected do not count; trading on Nasdaq is not the event. FALSE at the deadline when no such announcement exists. Resolution source: AtaiBeckley press releases.",
+    "resolution_source": {
+     "name": "AtaiBeckley press releases; trading venue or Clearstream notice as a secondary source"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Trading' read as trading of AtaiBeckley shares on German and other European venues, per the post's address to German and European shareholders.",
+     "Resumption on any one German or other European venue counts."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-12-04",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0143",
+    "state": "occurred",
+    "date": "2026-02-23",
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-02/67767645-xfra-b72-wiederaufnahme-resumption-029.htm",
+      "title": "XFRA B72: Wiederaufnahme/Resumption (ATAIBECKLEY INC. O.N., US04650F1012, from 23.02.2026 18:58 CET)",
+      "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+      "date": "2026-02-23",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351183-xetr-us04650f1012-aussetzung-suspension-029.htm",
+      "title": "XETR US04650F1012: Aussetzung/Suspension (ATAIBECKLEY INC. O.N., until further notice)",
+      "publisher": "Xetra Newsboard (Deutsche Boerse) via FinanzNachrichten.de",
+      "date": "2026-01-05",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351182-xfra-b72-aussetzung-suspension-029.htm",
+      "title": "XFRA B72: Aussetzung/Suspension",
+      "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+      "date": "2026-01-05",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/newsroom/Xetra-Frankfurt-Newsboard/XETR-ISIN-Change-4882550",
+      "title": "XETR: ISIN Change (Atai Beckley N.V. NL0015000DX5 to AtaiBeckley Inc. US04650F1012, exchange 1:1)",
+      "publisher": "Deutsche Boerse (Xetra/Frankfurt Newsboard)",
+      "date": "2026-01-02",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "Frankfurt Stock Exchange (XFRA) notice of 23 Feb 2026: trading in ATAIBECKLEY INC. (B72, US04650F1012) resumed from 23.02.2026 18:58 CET, after XFRA and Xetra suspended it 'until further notice' on 5 Jan 2026 following the ISIN change. Thin: this is a venue notice (the secondary source in the criterion) read through an aggregator copy; the Deutsche Boerse original was not found. No AtaiBeckley press release on the resumption was found. An earlier resumption on another European venue (e.g. Tradegate) was searched for and not found, but cannot be excluded.",
+    "resolver": "R2",
+    "resolved_at": "2026-12-04",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0146",
+    "template": "trial_result",
+    "area": "clinical_trial",
+    "asset": "SWIFT trial (accelerated TMS, BrainsWay): peer-reviewed paper reporting the 12-month durability data",
+    "entity": "SWIFT trial investigators and BrainsWay (sponsor); the publishing journal decides",
+    "title": "SWIFT trial (accelerated TMS) 12-month durability paper is published",
+    "proposition": "The paper that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay) is published in a peer-reviewed journal.",
+    "criterion": "TRUE on the publication date (online-first or in print, whichever is earlier) of the first peer-reviewed paper (PubMed-indexed) that reports the 12-month durability data of the SWIFT trial of accelerated TMS (BrainsWay), in any direction of result. A preprint, a conference abstract or poster, a press release, and a paper on the SWIFT trial that omits the 12-month durability data are not the paper. FALSE at the deadline when no such paper has been published. Resolution source: PubMed (the record of the peer-reviewed publication).",
+    "resolution_source": {
+     "name": "PubMed (peer-reviewed publication of the SWIFT trial 12-month durability paper)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'That paper' is read from the immediate context as the SWIFT trial paper with the 12-month durability data",
+     "Publication in any direction of result counts; the claim is about publication, not about the result"
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-12-04",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0146",
+    "state": "occurred",
+    "date": "2026-10-30",
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42957088&rettype=abstract&retmode=text",
+      "title": "PubMed record PMID 42957088: Reddy MS, et al. Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study. Brain Stimul. 2026 Nov-Dec;19(6):103247. Epub 2026 Oct 30",
+      "publisher": "PubMed (NCBI E-utilities)",
+      "date": "2026-10-30",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://doi.org/10.1016/j.brs.2026.103247",
+      "title": "Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study",
+      "publisher": "Brain Stimulation (Elsevier)",
+      "date": "2026-10-30",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://finviz.com/news/360432/brainsway-presents-first-swift-accelerated-deep-tms-12-month-durability-data-at-clinical-tms-society-annual-meeting",
+      "title": "BrainsWay Presents First SWIFT Accelerated Deep TMS 12-Month Durability Data at Clinical TMS Society Annual Meeting",
+      "publisher": "BrainsWay via GlobeNewswire (Finviz copy)",
+      "date": "2026-06-09",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "PubMed PMID 42957088 (indexed for MEDLINE): Brain Stimulation 2026;19(6):103247, Epub 30 Oct 2026, reports 12-month durability of accelerated iTBS vs standard H1-coil deep TMS (BrainsWay authors); 65 of 89 parent-trial completers, HDRS-21 remission 83.3% vs 88.0% at 12 months. The abstract does not use the name SWIFT; the match rests on BrainsWay's 9 Jun 2026 release, which describes the SWIFT durability study with the same cohort (65 of 89, 73%). Date is the PubMed Epub date; the publisher page (DOI) redirected and its online date was not read.",
+    "resolver": "R2",
+    "resolved_at": "2026-12-04",
+    "version": 1
+   }
+  }
+ ]
+}

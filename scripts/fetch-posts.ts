@@ -1,15 +1,21 @@
 // Fetch every free post body from the Substack API into data/raw/posts/<slug>.json.
 // Serial, one request per second, resumable (skips slugs already stored with a body).
+//   --forecaster <slug>   another forecaster's Substack (host, archive and output directory from data/sources.json)
+//   --all                 also try posts that are not free (the API returns only their preview)
 import fs from "node:fs";
 import path from "node:path";
 import { createHash } from "node:crypto";
 import { getJson, retryCount } from "./lib/http";
 import { htmlToText } from "./lib/html-to-text";
+import { corpus } from "./pipeline/common";
 
-const HOST = "https://thefrontierpsychiatrists.substack.com";
+const fc = process.argv.indexOf("--forecaster");
+const cp = corpus(fc >= 0 ? process.argv[fc + 1] : undefined);
+if (!cp.host) throw new Error(`data/sources.json lists no substack channel for ${cp.forecaster}`);
+const HOST = `https://${cp.host}`;
 const ROOT = path.resolve(__dirname, "..");
-const ARCHIVE = path.join(ROOT, "data/raw/archive.json");
-const OUT = path.join(ROOT, "data/raw/posts");
+const ARCHIVE = path.join(ROOT, cp.archive);
+const OUT = path.join(ROOT, cp.postDirs[0]);
 
 type ArchiveRow = { id: number; slug: string; title: string; post_date: string; audience: string; canonical_url: string; wordcount: number | null; type: string };
 type PostApi = { id: number; slug: string; title: string; subtitle?: string; post_date: string; audience: string; canonical_url: string; wordcount: number | null; body_html: string | null; type: string };

@@ -1,0 +1,547 @@
+{
+ "packet": "recheck-6-03.json",
+ "cases": [
+  {
+   "event": {
+    "id": "E-0050",
+    "template": "coverage_decision",
+    "area": "payer_policy",
+    "asset": "Accelerated TMS (more than one session per day, such as accelerated iTBS or SAINT/SNT protocols) in outpatient clinics",
+    "entity": "A US health payer with national scope (a national commercial insurer or a federal program)",
+    "title": "A national US payer covers accelerated TMS in the outpatient clinic setting",
+    "proposition": "A US health payer with national scope covers accelerated TMS delivered in outpatient clinics, through a published coverage policy or a publicly announced pilot or network agreement.",
+    "criterion": "TRUE on the effective date of (a) a published medical policy, bulletin or fee schedule of a US health payer with national scope (a national commercial insurer or a federal program) that lists an accelerated TMS protocol (more than one session per day, e.g. accelerated iTBS or SAINT/SNT) as covered or medically necessary in an outpatient clinic, or (b) a public announcement by such a payer, alone or with a provider, of a pilot or network agreement that pays for accelerated TMS in outpatient clinics. Once-daily TMS coverage, trial-only coverage, case exceptions, a single-state or regional plan, an unpublished contract, or inpatient-only coverage does not count. FALSE at the deadline when no such policy or announcement is dated by then. Resolution source: the payer's policy bulletin or fee schedule, or the payer's or provider's press release for the agreement.",
+    "resolution_source": {
+     "name": "The payer's published medical policy bulletin or fee schedule; payer or provider press release for a pilot or network agreement"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'or Accelerated TMS' is read as 'for Accelerated TMS' (typo), per the finder and the sentence structure.",
+     "'A national payor—or two' = at least one payer with national scope; a single-state or regional plan does not count.",
+     "'It won't be broad—it will start with pilots and narrow network deals': the forecaster counts pilots and narrow network arrangements as coverage, so a publicly announced pilot or network agreement satisfies the event.",
+     "'Accelerated TMS' = protocols with more than one TMS session per day (accelerated iTBS, SAINT/SNT-type), as in the related proposals new:uhc-covers-accelerated-tms-depression and new:additional-health-plan-covers-accelerated-tms.",
+     "'We' is read as accelerated-TMS providers, which include the forecaster's employer Radial."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0050",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.aetna.com/cpb/medical/data/400_499/0469.html",
+      "title": "Transcranial Magnetic Stimulation and Cranial Electrical Stimulation - Medical Clinical Policy Bulletin 0469",
+      "publisher": "Aetna",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/medical/en_mm_0383_coveragepositioncriteria_transcranial_magnetic_stimulation.pdf",
+      "title": "Evernorth Coverage Policy EN0383: Transcranial Magnetic Stimulation",
+      "publisher": "Evernorth (The Cigna Group)",
+      "date": "2026-03-15",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/transcranial-magnetic-stimulation.pdf",
+      "title": "Transcranial Magnetic Stimulation for Treating Physical Health Conditions (Commercial Medical Policy 2026T0536W)",
+      "publisher": "UnitedHealthcare",
+      "date": "2026-02-01",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.magnusmedical.com/providers/",
+      "title": "Accelerated SAINT TMS Therapy for Rapid Remission | Providers",
+      "publisher": "Magnus Medical",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://finance.yahoo.com/news/magnus-medical-announces-uninterrupted-2026-140100544.html",
+      "title": "Magnus Medical Announces Uninterrupted 2026 Payment Stability for SAINT Neuromodulation in CMS OPPS Final Rule",
+      "publisher": "Magnus Medical via Yahoo Finance (Business Wire)",
+      "date": "2025-11-24",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/06/22/3315193/17676/en/brainsway-reports-favorable-coverage-for-accelerated-deep-tms-rises-to-over-57-million-covered-lives.html",
+      "title": "BrainsWay Reports Favorable Coverage for Accelerated Deep TMS Rises to Over 57 Million Covered Lives",
+      "publisher": "BrainsWay via GlobeNewswire",
+      "date": "2026-06-22",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.prnewswire.com/news-releases/radial-celebrates-blue-cross-blue-shield-of-south-carolinas-decision-to-cover-tms-for-ocd-and-accelerated-tms-for-depression-302773941.html",
+      "title": "Radial Celebrates Blue Cross Blue Shield of South Carolina Decision to Cover TMS for OCD and Accelerated TMS for Depression",
+      "publisher": "Radial Health via PR Newswire",
+      "date": "2026-05-18",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.premera.com/medicalpolicies/2.01.526.pdf",
+      "title": "Medical Policy 2.01.526: Transcranial Magnetic Stimulation as a Treatment of Depression and Other Psychiatric/Neurologic Disorders",
+      "publisher": "Premera Blue Cross",
+      "date": "2026-08-01",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Checked national-scope payers as of 2026-09-13. Aetna CPB 0469 lists accelerated TMS incl. SAINT as experimental; Cigna/Evernorth EN0383 (eff. 2026-03-15) lists accelerated protocols (TBS, SAINT, SNT) as experimental; UHC policy 2026T0536W (eff. 2026-02-01) lists theta-burst incl. accelerated protocols as unproven. Medicare pays SAINT codes 0889T-0892T only under OPPS at hospital outpatient sites (Magnus: MA, commercial and Medicaid case by case); this hospital-only payment, in place since 2025, is read as not a coverage policy for accelerated TMS in outpatient clinics. The 2026 accelerated-TMS policies found are regional (Premera eff. 2026-01-01, Highmark draft Jan 2026, BCBS South Carolina May 2026) and excluded. BrainsWay (2026-06-22) says the VA has policy language supporting accelerated TMS but names no published policy; unverified. No national pilot or network agreement found.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0067",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "Psilocybin, LSD and MDMA drug products: retail-pharmacy dispensing under the FDA-approved labeling or REMS",
+    "entity": "US Food and Drug Administration",
+    "title": "Psilocybin, LSD or MDMA drug product approved with retail-pharmacy dispensing",
+    "proposition": "The FDA approves a psilocybin, LSD or MDMA drug product whose approved labeling or REMS permits a retail pharmacy to dispense it to the patient for use outside a healthcare setting.",
+    "criterion": "Resolved on Drugs@FDA (approval letters and approved labeling) read with the FDA REMS database (REMS@FDA). For each drug product whose active ingredient is psilocybin, LSD (lysergide, any salt) or MDMA (midomafetamine, any salt) that the FDA approves between the statement date and the deadline, check the approved labeling and any REMS in force on the approval date. TRUE on the approval date of the first such product whose labeling or REMS permits a retail or community pharmacy to dispense it to the patient or caregiver for use outside a healthcare setting. FALSE at the deadline if at least one such product has been approved and every such approval restricts dispensing to certified healthcare settings or requires administration under healthcare-provider supervision in a healthcare setting. If no such product is approved in the window, the condition is unmet and the item is void.",
+    "resolution_source": {
+     "name": "Drugs@FDA (approval letters and labeling) with the FDA REMS database (REMS@FDA)",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Go through a retail pharmacy' reads as the FDA-approved labeling or REMS permitting a retail or community pharmacy to dispense the product to the patient for use outside a healthcare setting.",
+     "A product restricted to certified healthcare settings, or whose label requires administration under healthcare-provider supervision in a healthcare setting (the Spravato model the author uses as the reference), does not go through a retail pharmacy.",
+     "'Them' and 'these drugs' = drug products whose active ingredient is psilocybin, LSD (lysergide) or MDMA (midomafetamine), in any salt or formulation the sponsor names as such. 'None of them' denies the disjunction, so one event covers all three ('A or B' is one event).",
+     "Denial: the forecaster asserts that the proposition is false. The claim presupposes at least one approval; if none occurs in the window, the condition is unmet and the item is void rather than scored as a correct denial."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0067",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-12-04",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+      "title": "openFDA Drugs@FDA query, active ingredient PSILOCYBIN: no matches (same result for MIDOMAFETAMINE and LYSERGIDE; control query for esketamine returns NDA 211243, data last updated 2026-12-04)",
+      "publisher": "US Food and Drug Administration (openFDA)",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/rems/index.cfm",
+      "title": "Approved Risk Evaluation and Mitigation Strategies (REMS@FDA): no psilocybin, midomafetamine or lysergide REMS listed",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
+      "title": "NDA submission complete: COMP360 psilocybin for treatment-resistant depression",
+      "publisher": "Psychiatric Times",
+      "date": "2026-11-09",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+      "title": "Is psilocybin getting closer to FDA approval for treatment-resistant depression?",
+      "publisher": "UTHealth Houston, Department of Psychiatry",
+      "date": "2026-11-27",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd",
+      "title": "MDMA-assisted therapy NDA resubmitted to FDA for PTSD",
+      "publisher": "HCPLive",
+      "date": "2026-08-10",
+      "accessed": "2026-12-04"
+     },
+     {
+      "url": "https://www.clinicaltrialsarena.com/news/definium-dt120-psychedelic-gad-anxiety-phase-iii/",
+      "title": "Definium DT120 phase III GAD results; NDA filing planned for H1 2027",
+      "publisher": "Clinical Trials Arena",
+      "date": "2026-12-04",
+      "accessed": "2026-12-04"
+     }
+    ],
+    "note": "No psilocybin, LSD or MDMA drug product is FDA-approved as of 2026-12-04, so no label or REMS permits retail-pharmacy dispensing. Drugs@FDA (openFDA, updated 2026-12-04) has no product with these active ingredients and REMS@FDA lists no such REMS. Compass completed its COMP360 NDA on 2026-11-09 (decision pending); Resilient resubmitted the MDMA NDA in Aug 2026 (pending); Definium plans a DT120 NDA in H1 2027. The criterion's presupposition (at least one approval) is unmet today, which the registry treats as void rather than FALSE.",
+    "resolver": "R1",
+    "resolved_at": "2026-12-04",
+    "version": 2
+   }
+  },
+  {
+   "event": {
+    "id": "E-0072",
+    "template": "rule_or_policy",
+    "area": "regulatory",
+    "asset": "DEA Schedule I manufacturer registration for Prof. Lyle Craker (University of Massachusetts Amherst) to produce marijuana for research",
+    "entity": "US Drug Enforcement Administration (DEA)",
+    "title": "DEA registers Prof. Lyle Craker to manufacture cannabis for research",
+    "proposition": "The DEA grants Prof. Lyle Craker (University of Massachusetts Amherst) a Schedule I manufacturer registration to produce marijuana for research.",
+    "criterion": "TRUE on the date the DEA issues a Schedule I bulk manufacturer registration to Prof. Lyle Craker, or to the University of Massachusetts Amherst facility he directs, for the manufacture of marijuana for research, as published in the Federal Register or announced by the DEA Diversion Control Division. A DEA policy statement that it will accept applications, an acceptance of an application for filing, or a court or administration order directing the DEA to act is not a registration. Resolution source: the Federal Register DEA registration notices. FALSE at the deadline when no such registration has been issued.",
+    "resolution_source": {
+     "name": "Federal Register (DEA registration notices); DEA Diversion Control Division announcements",
+     "url": "https://www.federalregister.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Order the DEA to ... issue a license to Prof. Craker' resolves on the DEA registration itself, whoever ordered it; the administration's order is the means, the registration the outcome.",
+     "The words tie the registration to the end of the NIDA monopoly on research cannabis supply; the registration of Craker is the outcome this entry holds."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0072",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.deadiversion.usdoj.gov/drugreg/nor/manufacturers/manufacturers.html",
+      "title": "Notice of Registration (NOR), Bulk Manufacturers, 2019 to 2026: no entry for the University of Massachusetts, Amherst or Lyle Craker",
+      "publisher": "DEA Diversion Control Division",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.deadiversion.usdoj.gov/drugreg/marihuana.html",
+      "title": "Marihuana Growers Information: DEA-registered bulk manufacturers of marihuana (BRC, Groff NA Hemplex, Irvine Labs, Maridose, National Center for Development of Natural Products, Royal Emerald, Scottsdale Research Institute)",
+      "publisher": "DEA Diversion Control Division",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.federalregister.gov/documents/2009/01/14/E9-521/lyle-e-craker-denial-of-application",
+      "title": "Lyle E. Craker; Denial of Application",
+      "publisher": "Federal Register (Drug Enforcement Administration)",
+      "date": "2009-01-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "The DEA has never registered Prof. Lyle Craker or a University of Massachusetts Amherst facility as a bulk manufacturer of marihuana. His June 2001 application was denied by the DEA on 2009-01-14. The DEA Notice of Registration lists for bulk manufacturers, 2019 through 2026, contain no University of Massachusetts, Amherst or Craker entry, and the DEA marihuana growers page lists seven registered growers, none of them UMass. Craker died in May 2022. Not resolved by inference: this is the DEA's own registration record as of 2026-09-14.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0078",
+    "template": "rule_or_policy",
+    "area": "regulatory",
+    "asset": "midomafetamine (MDMA-assisted therapy) for PTSD: FDA labeling or REMS requirement of supervised administration in a healthcare setting with no take-home dispensing",
+    "entity": "US Food and Drug Administration (FDA)",
+    "title": "FDA labeling or REMS requires supervised in-clinic administration of midomafetamine, with no take-home dispensing",
+    "proposition": "The FDA approves midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder with labeling or a REMS that requires the drug to be administered under direct supervision in a certified healthcare setting and not dispensed to patients for use outside that setting.",
+    "criterion": "TRUE on the date of an FDA approval of midomafetamine (MDMA-assisted therapy) for PTSD, under any sponsor name, whose approved labeling or REMS document requires that each dose is administered in a certified healthcare setting under the supervision of a healthcare provider, and does not permit dispensing the drug to the patient for use outside that setting. FALSE on the date of an approval whose labeling or REMS permits a pharmacy to dispense the product to the patient for use outside a healthcare setting, or permits unsupervised use. The event is unresolved while no approval exists. Resolution source: Drugs@FDA (approved labeling) read with REMS@FDA.",
+    "resolution_source": {
+     "name": "Drugs@FDA (approved labeling) with REMS@FDA",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/rems/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Only be able to administer MDMA under direct supervision in clinic settings', 'not as a take-home drug but only for use in controlled therapeutic settings' and 'it will be approved only under direct supervision of therapists' name the same restriction.",
+     "'Not like a normal drug that's approved' is the contrast with retail dispensing.",
+     "A REMS that certifies healthcare settings and requires monitoring during the session counts as 'direct supervision'; whether the supervising person is a licensed therapist or another healthcare provider does not change the reading.",
+     "The claim presupposes FDA approval of midomafetamine for PTSD; if no approval occurs in the window the condition is unmet and the item is void rather than scored.",
+     "E-0067 (retail-pharmacy dispensing for a psilocybin, LSD or MDMA product, class reading) is the mirror image on a wider asset; this entry is on midomafetamine alone, so that a psilocybin decision does not resolve it. The relation is logged for the registry.",
+     "Distinct from mdma-rems-sponsor-trained-therapists (who may administer) and mdma-approval-carries-rems (any REMS)."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0078",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://maps.org/2026/08/10/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda/",
+      "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2026-08-10",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://psychedelicalpha.com/news/two-years-after-rejection-resilient-quietly-refiles-mdma-for-ptsd-application/",
+      "title": "Two Years After Rejection, Resilient Quietly Refiles MDMA for PTSD Application",
+      "publisher": "Psychedelic Alpha",
+      "date": "2026-08-12",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.fda.gov/media/178984/download",
+      "title": "FDA Briefing Document, NDA 215455, midomafetamine capsules, Psychopharmacologic Drugs Advisory Committee",
+      "publisher": "US Food and Drug Administration",
+      "date": "2024-06-04",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/",
+      "title": "Drugs@FDA: FDA-Approved Drugs (search for midomafetamine / MDMA)",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No FDA approval of midomafetamine for PTSD exists, so no approved labeling or REMS can be read. FDA issued a complete response letter on 2024-08-09 for NDA 215455 (Lykos). Resilient Pharmaceuticals (ex-Lykos) resubmitted the NDA on about 2026-08-09, announced 2026-08-10, without a new phase 3; the application is under review with no action date reported. Drugs@FDA lists no approved midomafetamine product at the access date. A resubmission and an open review are not an approval, so the criterion stays unmet as of 2026-09-14. This says nothing about later dates.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0082",
+    "template": "rule_or_policy",
+    "area": "regulatory",
+    "asset": "MAPS MDMA-assisted therapy for PTSD program: FDA agreement to the three MAPS proposals on therapist MDMA experience, Expanded Access and co-therapist credentials",
+    "entity": "US Food and Drug Administration (FDA)",
+    "title": "FDA accepts MAPS' three MDMA program proposals",
+    "proposition": "The FDA accepts all three of MAPS' proposals for the MDMA-assisted therapy for PTSD program: the therapist MDMA-experience protocol, the Expanded Access program and the co-therapist credential requirements.",
+    "criterion": "TRUE on the date MAPS, MAPS Public Benefit Corporation or its successor first states publicly that the FDA has agreed to all three proposals named in the claim: the protocol under which therapists receive MDMA themselves, the Expanded Access program for MDMA-assisted therapy for PTSD, and the co-therapist credential requirements. All three must be reported as accepted; acceptance of one or two does not resolve TRUE. A submitted proposal, a scheduled or held FDA meeting, a pending request or an FDA comment short of agreement is not acceptance. Resolution source: MAPS announcements (press releases and the MAPS Bulletin). FALSE at the deadline when MAPS has not reported all three as accepted.",
+    "resolution_source": {
+     "name": "MAPS (MAPS Public Benefit Corporation) press releases and MAPS Bulletin announcements"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Our three proposals' = the therapist MDMA-experience protocol, the Expanded Access program and the co-therapist credential requirements, the three items named in the statement; 'A and B' would split, but the claim is one package the FDA accepts or does not.",
+     "'Accepts' = the FDA agrees to the proposals as reported by the sponsor, not a published rule or guidance."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0082",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://maps.org/2020/01/17/press-release-fda-agrees-to-expanded-access-program-for-mdma-assisted-psychotherapy-for-ptsd/",
+      "title": "FDA Agrees to Expanded Access Program for MDMA-Assisted Therapy for PTSD",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2020-01-17",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://maps.org/2021/05/12/maps-wins-appeal-and-authorization-to-study-mdma-in-healthy-volunteer-therapists/",
+      "title": "MAPS Wins Appeal and Authorization to Study MDMA in Healthy Volunteer Therapists",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2021-05-12",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://maps.org/news/bulletin/articles/491-bulletin-winter-2021/8908-from-the-desk-of-rick-doblin-ph-d-winter-2021",
+      "title": "From the Desk of Rick Doblin, Ph.D. - Winter 2021 (MAPS Bulletin)",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2021-01-01",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://maps.org/news/bulletin/research-news-spring-2020/",
+      "title": "Research News - Spring 2020 (MAPS Bulletin)",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2020-04-01",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "Two of the three proposals are reported accepted, the third is not. MAPS announced FDA agreement to the Expanded Access programme on 2020-01-17 (FDA notice 2019-12-20), and on 2021-05-12 announced that FDA granted its appeal and authorized the study giving MDMA to healthy volunteer therapists. On co-therapist credentials MAPS reports the opposite of acceptance: the Expanded Access release states FDA is requiring at least one therapist of each pair to hold a medical or clinical doctorate. No MAPS press release or Bulletin reports all three as accepted. Checked 2026-09-14; this says nothing about later dates.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0098",
+    "template": "trial_result",
+    "area": "clinical_trial",
+    "asset": "VLS-01 (buccal film DMT) Phase 2 trial in treatment-resistant depression",
+    "entity": "atai Life Sciences (sponsor)",
+    "title": "VLS-01 (DMT) Phase 2 trial in treatment-resistant depression reports topline results",
+    "proposition": "atai Life Sciences reports topline results, positive or negative, of the Phase 2 trial of VLS-01 (buccal film DMT) in treatment-resistant depression.",
+    "criterion": "TRUE on the date of the first public report of topline results of the Phase 2 trial of VLS-01 (buccal film DMT) in treatment-resistant depression: atai Life Sciences' topline press release, the ClinicalTrials.gov results posting, or the publication that first reports the result. The direction of the result does not matter; the event is the readout. Enrolment or dosing news, an interim or blinded update, a safety update, open-label data from another VLS-01 study, and a conference abstract without the primary-endpoint result do not count. FALSE at the deadline when no topline result has been reported. Resolution source: atai Life Sciences' topline press release, with the ClinicalTrials.gov record of the trial fixing the date if the sponsor publishes none.",
+    "resolution_source": {
+     "name": "atai Life Sciences topline press release; ClinicalTrials.gov record of the VLS-01 Phase 2 trial in treatment-resistant depression",
+     "url": "https://clinicaltrials.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Phase 2 for DMT (TRD), anticipated in Q1 2026 (fully owned program)' and 'Phase 2 readout for VLS-01 (buccal film DMT) for TRD, anticipated in Q1 2026' name the same trial and the same readout.",
+     "'We have DMT data in the first quarter' is the same readout stated again in speech.",
+     "The claim is about the readout, not about the direction of the result; the direction is a separate event."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0098",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/07/06/3322260/0/en/AtaiBeckley-Doses-Last-Patient-in-VLS-01-Phase-2b-TRD-Study-Plans-Phase-3-in-Major-Depressive-Disorder.html",
+      "title": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder",
+      "publisher": "AtaiBeckley Inc. / GlobeNewswire",
+      "date": "2026-07-06",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/03/06/3250955/0/en/AtaiBeckley-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Provides-Business-and-Clinical-Update.html",
+      "title": "AtaiBeckley Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Business and Clinical Update",
+      "publisher": "AtaiBeckley Inc. / GlobeNewswire",
+      "date": "2026-03-06",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No topline result of the VLS-01 Phase 2 Elumina trial in treatment-resistant depression has been reported. The sponsor's latest release, 2026-07-06, says the last patient was dosed in the 156-patient trial and that topline data are anticipated in Q4 2026; the 2026-03-06 full-year release said H2 2026. Last-patient-out news does not count under the criterion. Checked the sponsor releases on 2026-09-14; the readout slipped from the earlier Q1 2026 plan. This says nothing about dates after 2026-09-14.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0109",
+    "template": "trial_result",
+    "area": "clinical_trial",
+    "asset": "VLS-01 (buccal film DMT) Phase 2 trial in treatment-resistant depression: primary endpoint",
+    "entity": "atai Life Sciences (sponsor)",
+    "title": "VLS-01 (DMT) Phase 2 trial in treatment-resistant depression meets its primary endpoint",
+    "proposition": "atai Life Sciences reports that the Phase 2 trial of VLS-01 (buccal film DMT) in treatment-resistant depression met its prespecified primary endpoint with statistical significance.",
+    "criterion": "TRUE on the date atai Life Sciences' topline press release, the ClinicalTrials.gov results posting, or the first publication reports that the Phase 2 trial of VLS-01 (buccal film DMT) in treatment-resistant depression met its prespecified primary endpoint with statistical significance, as reported by the sponsor at the trial's prespecified alpha. FALSE on the date the sponsor first reports that the primary endpoint was not met, and FALSE at the deadline when no primary-endpoint result has been reported. Secondary endpoints, subgroup analyses, interim analyses and open-label data do not count. Resolution source: atai Life Sciences' topline press release, with the ClinicalTrials.gov record of the trial as the secondary source.",
+    "resolution_source": {
+     "name": "atai Life Sciences topline press release; ClinicalTrials.gov record of the VLS-01 Phase 2 trial in treatment-resistant depression",
+     "url": "https://clinicaltrials.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'We're going to have the same quality of data as that for DMT' is read as the VLS-01 Phase 2 trial meeting its prespecified primary endpoint with statistical significance; 'the same quality' points at a positive result, not only at a readout.",
+     "'In the first quarter next year ... just nine months behind' sets the timing of the item, not the content of the event.",
+     "The readout itself, in either direction, is the separate event vls-01-phase2-trd-readout."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0109",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.globenewswire.com/news-release/2026/07/06/3322260/0/en/AtaiBeckley-Doses-Last-Patient-in-VLS-01-Phase-2b-TRD-Study-Plans-Phase-3-in-Major-Depressive-Disorder.html",
+      "title": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder",
+      "publisher": "AtaiBeckley via GlobeNewswire",
+      "date": "2026-07-06",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://clinicaltrials.gov/study/NCT06524830",
+      "title": "A Study to Assess the Efficacy, Safety and Tolerability of VLS-01 Buccal Film, Compared to Placebo in Patients With Treatment Resistant Depression (ELUMINA)",
+      "publisher": "ClinicalTrials.gov",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No primary-endpoint result for the VLS-01 Phase 2b (Elumina, NCT06524830) has been reported at checked_through. The sponsor dosed the last of 156 randomised patients on 2026-07-06 and guides topline data to Q4 2026; the primary endpoint is the change from baseline in MADRS total score at day 29 versus placebo. No ClinicalTrials.gov results posting and no publication exist yet. Eli Lilly completed its acquisition of AtaiBeckley on 2026-09-11, so the successor sponsor will report the readout. This supports not_occurred as of today only; it says nothing about later dates.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0111",
+    "template": "rule_or_policy",
+    "area": "practice_adoption",
+    "asset": "Psychedelic medicines (class) as a first-line treatment in a major clinical practice guideline for a psychiatric disorder",
+    "entity": "American Psychiatric Association or another major clinical practice guideline body",
+    "title": "A major practice guideline lists a psychedelic medicine as a first-line treatment",
+    "proposition": "A major clinical practice guideline for a psychiatric disorder lists a psychedelic medicine as a first-line treatment option.",
+    "criterion": "TRUE on the publication date, in the guideline body's own published guideline document, of a clinical practice guideline for a psychiatric disorder that lists a psychedelic medicine (for example psilocybin, MDMA, LSD or 5-MeO-DMT) as a first-line treatment option for that disorder. A major guideline body is the American Psychiatric Association, NICE, the VA/DoD, the WFSBP or CANMAT. A draft, a proposal or a public-comment version is not adoption. A guideline that names the medicine only for treatment-resistant, second-line, adjunctive or last-resort use does not count. FALSE at the deadline when no such guideline is published.",
+    "resolution_source": {
+     "name": "The published clinical practice guideline of the guideline body (American Psychiatric Association, NICE, VA/DoD, WFSBP or CANMAT)"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'Psychedelics can become first-line' is read as the class, so any one psychedelic medicine listed as first-line resolves the event.",
+     "'Potentially even preventive treatments' is a second, weaker step in the same words and is not part of the condition; first-line listing alone resolves it."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-14",
+    "version": "1.1.0"
+   },
+   "outcome": {
+    "event_id": "E-0111",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-14",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/",
+      "title": "Management of Major Depressive Disorder (MDD) (2022) - VA/DOD Clinical Practice Guidelines",
+      "publisher": "US Department of Veterans Affairs / Department of Defense",
+      "date": "2022-09-01",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://www.acpjournals.org/doi/10.7326/M22-1603",
+      "title": "The Management of Major Depressive Disorder: Synopsis of the 2022 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline",
+      "publisher": "Annals of Internal Medicine",
+      "date": "2022-09-20",
+      "accessed": "2026-09-14"
+     },
+     {
+      "url": "https://psychiatryonline.org/books/guidelines",
+      "title": "American Psychiatric Association Practice Guidelines",
+      "publisher": "American Psychiatric Association (Psychiatry Online)",
+      "date": "2026-09-14",
+      "accessed": "2026-09-14"
+     }
+    ],
+    "note": "No guideline from the named bodies lists a psychedelic medicine as a first-line option. The VA/DoD major depressive disorder guideline page still shows the 2022 version as current; that work group considered psilocybin and other hallucinogens, MDMA and cannabis and recommended against them on safety and efficacy grounds. The APA practice guideline list shows no psychedelic guideline, and the APA position statement still calls the evidence inadequate outside approved research. The 2026 Monash (Australia) MDMA guideline is not from a named body and treats MDMA-assisted psychotherapy as non-routine, not first-line. Searched through 2026-09-14; no NICE, WFSBP or CANMAT first-line listing found.",
+    "resolver": "R2",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  }
+ ]
+}

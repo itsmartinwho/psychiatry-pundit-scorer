@@ -1,0 +1,487 @@
+{
+ "packet": "screen-04.json",
+ "note": "decision-model gate below 0.1 or labelled OUT_OF_AREA: the screener decides admission only",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "owen-2577",
+   "forecaster": "owen",
+   "statement_date": "2024-06-21",
+   "quote": "They know they will get pardoned if he wins.",
+   "context": "Author says people committing crimes for Trump will be pardoned if Trump wins the 2024 election; Martin Shkreli named as an example.",
+   "post_title": "It's strange, but I would argue that anyone who's thinking of committing crimes in the service of Donald Trump is making",
+   "source_url": "https://x.com/ScottMuirMD/status/1804131456022724759",
+   "area_guess": "other",
+   "horizon_text": "if he wins",
+   "confidence_phrase": "will",
+   "entities": [
+    "Donald Trump",
+    "Martin Shkreli"
+   ],
+   "finder_note": "Conditional on election outcome."
+  },
+  {
+   "id": "owen-2580",
+   "forecaster": "owen",
+   "statement_date": "2024-09-18",
+   "quote": "I don't think the government sticks the landing on this case against Diddy.",
+   "context": "Predicts the federal case against Sean Combs will not fully succeed, maybe only a gun charge.",
+   "post_title": "I'm gonna make a prediction, I don't think the government sticks the landing on this case against Diddy.  I think maybe ",
+   "source_url": "https://x.com/ScottMuirMD/status/1836227715545919780",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I don't think",
+   "entities": [
+    "Sean Combs",
+    "US government"
+   ],
+   "finder_note": "Compound with next statement on jury verdict."
+  },
+  {
+   "id": "owen-2581",
+   "forecaster": "owen",
+   "statement_date": "2024-09-18",
+   "quote": "I don't think a jury is going to convict him.",
+   "context": "Predicts a jury will not convict Sean Combs.",
+   "post_title": "I'm gonna make a prediction, I don't think the government sticks the landing on this case against Diddy.  I think maybe ",
+   "source_url": "https://x.com/ScottMuirMD/status/1836227715545919780",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I don't think",
+   "entities": [
+    "Sean Combs"
+   ],
+   "finder_note": "Same post as the gun-charge hedge ('maybe they're going to get a gun charge out of it')."
+  },
+  {
+   "id": "owen-2582",
+   "forecaster": "owen",
+   "statement_date": "2024-09-21",
+   "quote": "I have a suspicion the discovery process in these myriad cases is going to be quite illuminating.",
+   "context": "Predicts discovery in the many lawsuits against Combs-linked defendants will reveal a lot.",
+   "post_title": "To everyone getting served in lawsuits they so deeply deserve?   You were warned.  \n\nIt's been quite the week, and I hav",
+   "source_url": "https://x.com/ScottMuirMD/status/1837612198543126733",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I have a suspicion",
+   "entities": [
+    "Sean Combs"
+   ],
+   "finder_note": "Cases are not named in the post; inferred from timing."
+  },
+  {
+   "id": "owen-2583",
+   "forecaster": "owen",
+   "statement_date": "2024-09-28",
+   "quote": "Does anyone think this is gonna go well for @OnDeckCapital ?",
+   "context": "Rhetorical question implying On Deck Capital's lawsuit against the author will not go well for On Deck.",
+   "post_title": "@OnDeckCapital Does anyone think this is gonna go well for @OnDeckCapital ?  We have to see!  But if you take out a loan",
+   "source_url": "https://x.com/ScottMuirMD/status/1839828280456745420",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "none",
+   "entities": [
+    "On Deck Capital"
+   ],
+   "finder_note": "Rhetorical question; implied call; author is a party to the suit."
+  },
+  {
+   "id": "owen-2584",
+   "forecaster": "owen",
+   "statement_date": "2024-10-02",
+   "quote": "in what I'm going to predict is not what will happen any time JD Vance opens his mouth",
+   "context": "Predicts JD Vance will not avoid harming himself when he speaks, in contrast to Priebus's pre-debate prediction.",
+   "post_title": "\"I don't think these guys are going to harm themselves\". \n\n--pre-debate predictions by Reince Priebus, in what I'm going",
+   "source_url": "https://x.com/ScottMuirMD/status/1841281400294543624",
+   "area_guess": "other",
+   "horizon_text": "any time JD Vance opens his mouth",
+   "confidence_phrase": "I'm going to predict",
+   "entities": [
+    "JD Vance",
+    "Reince Priebus"
+   ],
+   "finder_note": "Priebus's prediction is quoted, not adopted; the author's own call is the contrary."
+  },
+  {
+   "id": "owen-2585",
+   "forecaster": "owen",
+   "statement_date": "2024-10-02",
+   "quote": "Honestly, I think she's gonna do great.",
+   "context": "Predicts an unnamed woman who suddenly became famous will do great, and handle decisions well.",
+   "post_title": "Honestly, I think she's gonna do great.   I'm not actually kidding here, I think the way she handled her sudden drop int",
+   "source_url": "https://x.com/ScottMuirMD/status/1841565189512253926",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I think ... gonna",
+   "entities": [],
+   "finder_note": "Referent not named in the post."
+  },
+  {
+   "id": "owen-2589",
+   "forecaster": "owen",
+   "statement_date": "2024-11-06",
+   "quote": "it's just gonna take us time to realize that.",
+   "context": "Replying to Mark: says people will eventually realize he is that leader.",
+   "post_title": "Or you are that leader Mark, \nAnd it's just gonna take us time to realize that.",
+   "source_url": "https://x.com/ScottMuirMD/status/1854309964489392153",
+   "area_guess": "other",
+   "horizon_text": "time",
+   "confidence_phrase": "gonna",
+   "entities": [
+    "Mark"
+   ],
+   "finder_note": "Referent unclear; borderline."
+  },
+  {
+   "id": "doblin-0273",
+   "forecaster": "doblin",
+   "statement_date": "2014-05-08",
+   "quote": "Research indicates that MDMA-assisted psychotherapy could be a promising future treatment for people suffering",
+   "context": "MDMA-assisted psychotherapy could be a promising future treatment.",
+   "post_title": "Research indicates that MDMA-assisted psychotherapy could be a promising future treatment for people suffering... http:/",
+   "source_url": "https://x.com/RickDoblin/status/464463503328567296",
+   "area_guess": "clinical_trial",
+   "horizon_text": "future",
+   "confidence_phrase": "could",
+   "entities": [
+    "MDMA"
+   ],
+   "finder_note": "Shared news summary; truncated."
+  },
+  {
+   "id": "doblin-0277",
+   "forecaster": "doblin",
+   "statement_date": "2014-10-27",
+   "quote": "All #psychedelics have a role to play in the treatment of #PTSD & other conditions.",
+   "context": "Claims all psychedelics will have a role in treating PTSD and other conditions.",
+   "post_title": "All #psychedelics have a role to play in the treatment of #PTSD & other conditions. #ThisIsLife @CNNOrigSeries #Ayahuasc",
+   "source_url": "https://x.com/RickDoblin/status/526567223670743040",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "have a role to play",
+   "entities": [
+    "psychedelics",
+    "PTSD"
+   ],
+   "finder_note": "Mostly present-tense advocacy with a predictive reading."
+  },
+  {
+   "id": "doblin-0278",
+   "forecaster": "doblin",
+   "statement_date": "2014-10-27",
+   "quote": "more research is needed to make them into prescription medicines",
+   "context": "Ayahuasca and other psychedelics can be legally researched but need more research before becoming prescription medicines.",
+   "post_title": "#Ayahuasca & other #psychedelics can be legally researched, but more research is needed to make them into prescription m",
+   "source_url": "https://x.com/RickDoblin/status/526573004923207681",
+   "area_guess": "regulatory",
+   "horizon_text": "none",
+   "confidence_phrase": "more research is needed",
+   "entities": [
+    "ayahuasca",
+    "psychedelics"
+   ],
+   "finder_note": "Conditional; weak prediction."
+  },
+  {
+   "id": "doblin-0285",
+   "forecaster": "doblin",
+   "statement_date": "2017-04-06",
+   "quote": "Psychedelic Science 2017 will be the largest conference about psychedelics ever with attendance of 2300+!",
+   "context": "Predicts record attendance for Psychedelic Science 2017.",
+   "post_title": "Amazing, Psychedelic Science 2017 will be the largest conference about psychedelics ever with attendance of 2300+! The t",
+   "source_url": "https://x.com/RickDoblin/status/850110852111806464",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS",
+    "Psychedelic Science 2017"
+   ],
+   "finder_note": "MAPS-related."
+  },
+  {
+   "id": "doblin-0286",
+   "forecaster": "doblin",
+   "statement_date": "2017-04-07",
+   "quote": "All Psychedelic Science 2017 presentations will be video recorded and posted free",
+   "context": "Announces presentations will be recorded and posted.",
+   "post_title": "All Psychedelic Science 2017 presentations will be video recorded and posted free on the @MAPS YouTube channel http://yo",
+   "source_url": "https://x.com/RickDoblin/status/850415407047393280",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS"
+   ],
+   "finder_note": "Plan announcement; MAPS-related."
+  },
+  {
+   "id": "doblin-0295",
+   "forecaster": "doblin",
+   "statement_date": "2019-01-04",
+   "quote": "I am confident that this year will be even more astonishing than last year.",
+   "context": "Confident 2019 will be more astonishing for MAPS than 2018.",
+   "post_title": "Thank you to everyone in the MAPS community who helped us raise $386,140 for our year-end fundraising campaign! With the",
+   "source_url": "https://x.com/RickDoblin/status/1081325844448960512",
+   "area_guess": "other",
+   "horizon_text": "this year",
+   "confidence_phrase": "I am confident",
+   "entities": [
+    "MAPS"
+   ],
+   "finder_note": "MAPS-related; vague."
+  },
+  {
+   "id": "doblin-0296",
+   "forecaster": "doblin",
+   "statement_date": "2019-12-04",
+   "quote": "help us make MDMA-assisted psychotherapy for PTSD into a prescription medicine. Together, we can do it.",
+   "context": "Fundraising: with donations MAPS can make MDMA therapy a prescription medicine.",
+   "post_title": "I am thrilled to announce the launch of MAPS’ annual year-end fundraising campaign! With your donation, you'll be able t",
+   "source_url": "https://x.com/RickDoblin/status/1202355363741192193",
+   "area_guess": "regulatory",
+   "horizon_text": "none",
+   "confidence_phrase": "we can do it",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "finder_note": "MAPS-related; fundraising."
+  },
+  {
+   "id": "doblin-0297",
+   "forecaster": "doblin",
+   "statement_date": "2020-05-12",
+   "quote": "could help transform the lives of people suffering from PTSD",
+   "context": "Interim Phase 3 results show MDMA-assisted psychotherapy could help PTSD patients.",
+   "post_title": "The results of the interim analysis of MAPS’ pivotal first Phase 3 trial are the most powerful evidence yet that MDMA-as",
+   "source_url": "https://x.com/RickDoblin/status/1260313066635276288",
+   "area_guess": "clinical_trial",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "finder_note": "MAPS-related."
+  },
+  {
+   "id": "doblin-0300",
+   "forecaster": "doblin",
+   "statement_date": "2021-06-15",
+   "quote": "the long road that lies ahead until psychedelics are responsibly integrated into society",
+   "context": "Long road ahead before psychedelics are responsibly integrated.",
+   "post_title": "On the @GoBelowTheLine podcast, I speak with @JamesBeshara about the long journey @MAPS has undergone to publish the res",
+   "source_url": "https://x.com/RickDoblin/status/1404849936827572227",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "long road that lies ahead",
+   "entities": [
+    "MAPS"
+   ],
+   "finder_note": "Weak prediction; MAPS-related."
+  },
+  {
+   "id": "doblin-0303",
+   "forecaster": "doblin",
+   "statement_date": "2021-10-27",
+   "quote": "There's a lot of work to be done to build a psychedelic-informed culture—it will take decades.",
+   "context": "Building psychedelic-informed culture will take decades.",
+   "post_title": "There's a lot of work to be done to build a psychedelic-informed culture—it will take decades.",
+   "source_url": "https://x.com/RickDoblin/status/1453397838667288579",
+   "area_guess": "practice_adoption",
+   "horizon_text": "decades",
+   "confidence_phrase": "will",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "doblin-0305",
+   "forecaster": "doblin",
+   "statement_date": "2021-11-26",
+   "quote": "a day when psychedelics will be more than a last-ditch treatment: they will be a catalyst for mass mental health",
+   "context": "MAPS envisions psychedelics becoming a catalyst for mass mental health.",
+   "post_title": "Today, The @Guardian published my op-ed outlining why @MAPS envisions a day when psychedelics will be more than a last-d",
+   "source_url": "https://x.com/RickDoblin/status/1464297527734267908",
+   "area_guess": "practice_adoption",
+   "horizon_text": "a day when",
+   "confidence_phrase": "will",
+   "entities": [
+    "MAPS",
+    "Guardian"
+   ],
+   "finder_note": "MAPS-related; vision."
+  },
+  {
+   "id": "doblin-0306",
+   "forecaster": "doblin",
+   "statement_date": "2021-12-10",
+   "quote": "If @MAPS doesn't have financial pressures, then we can really focus on mass mental health.",
+   "context": "Conditional: absent financial pressure MAPS can focus on mass mental health.",
+   "post_title": "If @MAPS doesn't have financial pressures, then we can really focus on mass mental health. Learn about MAPS' nuanced reg",
+   "source_url": "https://x.com/RickDoblin/status/1469371201692725250",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "can",
+   "entities": [
+    "MAPS"
+   ],
+   "finder_note": "MAPS-related; conditional."
+  },
+  {
+   "id": "doblin-0308",
+   "forecaster": "doblin",
+   "statement_date": "2022-08-05",
+   "quote": "@MAPS aims to train 25,000 therapists in MDMA-assisted therapy for PTSD by 2030.",
+   "context": "MAPS goal of training 25,000 therapists by 2030.",
+   "post_title": "100,000 is a very large number of therapists, but considering the millions of people with PTSD and depression, it’s not ",
+   "source_url": "https://x.com/RickDoblin/status/1555634432354045952",
+   "area_guess": "practice_adoption",
+   "horizon_text": "by 2030",
+   "confidence_phrase": "aims to",
+   "entities": [
+    "MAPS",
+    "MDMA"
+   ],
+   "finder_note": "MAPS-related; goal."
+  }
+ ]
+}

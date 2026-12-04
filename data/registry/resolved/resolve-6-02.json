@@ -1,0 +1,199 @@
+{
+ "resolver": "R2",
+ "run": "resolve-6-2026-12-04",
+ "outcomes": [
+  {
+   "event_id": "E-0141",
+   "state": "not_occurred",
+   "date": null,
+   "checked_through": "2026-12-04",
+   "realized_value": 1696000000,
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000002/a2025q4exhibit992.htm",
+     "title": "Johnson & Johnson Form 8-K (filed 2026-01-21), Exhibit 99.2: Q4 and full-year 2025 sales of key products",
+     "publisher": "SEC EDGAR / Johnson & Johnson",
+     "date": "2026-01-21",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/a2026q3exhibit992.htm",
+     "title": "Johnson & Johnson Form 8-K (filed 2026-10-13), Exhibit 99.2: Q3 and nine-month 2026 sales of key products",
+     "publisher": "SEC EDGAR / Johnson & Johnson",
+     "date": "2026-10-13",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q3-2026-results-raises-2026-guidance",
+     "title": "Johnson & Johnson reports Q3 2026 results, raises 2026 guidance",
+     "publisher": "Johnson & Johnson",
+     "date": "2026-10-13",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "No full calendar year in J&J's product-sales tables shows Spravato worldwide sales above US$3bn. Full-year 2025: US$1,696M (2024: US$1,077M). Latest report (Q3 2026 8-K, 13 Oct 2026): Q3 2026 US$624M, nine months 2026 US$1,676M. Full-year 2026 is not yet reported (due January 2027). realized_value is the latest reported full calendar year (2025), the highest to date."
+  },
+  {
+   "event_id": "E-0142",
+   "state": "occurred",
+   "date": "2025-12-31",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250010",
+     "title": "Premarket Approval (PMA) database record P250010: Proliv Rx System, Neurolief Ltd., decision date 12/31/2025",
+     "publisher": "FDA (CDRH PMA database)",
+     "date": "2026-12-04",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250010B.pdf",
+     "title": "P250010 Summary of Safety and Effectiveness Data (Proliv Rx System)",
+     "publisher": "FDA (CDRH)",
+     "date": "2025-12-31",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.prnewswire.com/il/news-releases/neurolief-receives-fda-pma-approval-for-first-at-home-brain-neuromodulation-therapy-for-adults-whose-depression-was-not-adequately-improved-by-antidepressants-302658106.html",
+     "title": "Neurolief Receives FDA PMA Approval for First At-Home Brain Neuromodulation Therapy for Adults Whose Depression Was Not Adequately Improved by Antidepressants",
+     "publisher": "Neurolief via PR Newswire",
+     "date": "2026-01-12",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "FDA PMA database lists P250010 (Proliv Rx System, Neurolief Ltd., product code JXK), received 26 Mar 2025, decision date 31 Dec 2025. The approval order statement gives the intended use as adjunctive treatment of MDD in adults who failed at least one antidepressant, 'for use at home or in clinic', prescription only. The criterion dates the event on the FDA database decision date (31 Dec 2025); Neurolief announced it on 12 Jan 2026. The SSED PDF and the PR Newswire page were returned by search and not opened."
+  },
+  {
+   "event_id": "E-0143",
+   "state": "occurred",
+   "date": "2026-02-23",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-02/67767645-xfra-b72-wiederaufnahme-resumption-029.htm",
+     "title": "XFRA B72: Wiederaufnahme/Resumption (ATAIBECKLEY INC. O.N., US04650F1012, from 23.02.2026 18:58 CET)",
+     "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+     "date": "2026-02-23",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351183-xetr-us04650f1012-aussetzung-suspension-029.htm",
+     "title": "XETR US04650F1012: Aussetzung/Suspension (ATAIBECKLEY INC. O.N., until further notice)",
+     "publisher": "Xetra Newsboard (Deutsche Boerse) via FinanzNachrichten.de",
+     "date": "2026-01-05",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-01/67351182-xfra-b72-aussetzung-suspension-029.htm",
+     "title": "XFRA B72: Aussetzung/Suspension",
+     "publisher": "Xetra Newsboard (Deutsche Boerse / Frankfurt Stock Exchange) via FinanzNachrichten.de",
+     "date": "2026-01-05",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/newsroom/Xetra-Frankfurt-Newsboard/XETR-ISIN-Change-4882550",
+     "title": "XETR: ISIN Change (Atai Beckley N.V. NL0015000DX5 to AtaiBeckley Inc. US04650F1012, exchange 1:1)",
+     "publisher": "Deutsche Boerse (Xetra/Frankfurt Newsboard)",
+     "date": "2026-01-02",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "Frankfurt Stock Exchange (XFRA) notice of 23 Feb 2026: trading in ATAIBECKLEY INC. (B72, US04650F1012) resumed from 23.02.2026 18:58 CET, after XFRA and Xetra suspended it 'until further notice' on 5 Jan 2026 following the ISIN change. Thin: this is a venue notice (the secondary source in the criterion) read through an aggregator copy; the Deutsche Boerse original was not found. No AtaiBeckley press release on the resumption was found. An earlier resumption on another European venue (e.g. Tradegate) was searched for and not found, but cannot be excluded."
+  },
+  {
+   "event_id": "E-0144",
+   "state": "occurred",
+   "date": "2026-05-22",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-additions-20260522.pdf",
+     "title": "Russell US Indexes Reconstitution: Russell 3000 Index - Additions (preliminary list, 22 May 2026)",
+     "publisher": "FTSE Russell (LSEG)",
+     "date": "2026-05-22",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-russell-begins-june-2026-semi-annual-russell-us-indexes-reconstitution",
+     "title": "FTSE Russell Begins June 2026 Semi-Annual Russell US Indexes Reconstitution",
+     "publisher": "FTSE Russell (LSEG)",
+     "date": "2026-05-22",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.stocktitan.net/news/ATAI/atai-beckley-to-join-the-russell-indexes-expanding-visibility-across-9ldxns89dgga.html",
+     "title": "AtaiBeckley to Join the Russell Indexes, Expanding Visibility Across U.S. Equity Markets",
+     "publisher": "AtaiBeckley via GlobeNewswire (StockTitan copy)",
+     "date": "2026-06-25",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "FTSE Russell's preliminary reconstitution list of 22 May 2026 names ATAIBECKLEY INC (ATAI) as a Russell 3000 addition; AtaiBeckley's 25 Jun 2026 release confirms addition to both the Russell 2000 and Russell 3000, effective 29 Jun 2026. Both are on the criterion's list: two additions after 20 Feb 2026. Date caveat: the 22 May list names only the Russell 3000; the Russell 2000 is first named in the 25 Jun release. If both must be named, the date is 2026-06-25. Not counted: NBI (Dec 2025), S&P Total Market, S&P Completion and CRSP (Mar 2026). No S&P 600/400 or MSCI addition found."
+  },
+  {
+   "event_id": "E-0145",
+   "state": "occurred",
+   "date": "2026-03-03",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://finviz.com/news/327953/ataibeckley-announces-successful-end-of-phase-2-meeting-for-bpl-003-in-treatment-resistant-depression",
+     "title": "AtaiBeckley Announces Successful End-of-Phase 2 Meeting for BPL-003 in Treatment-Resistant Depression",
+     "publisher": "AtaiBeckley via GlobeNewswire (Finviz copy)",
+     "date": "2026-03-03",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2081043/000114036126008178/ef20066741_ex99-1.htm",
+     "title": "AtaiBeckley Inc. Form 8-K (filed 2026-03-06), Exhibit 99.1: fourth quarter and full year 2025 results and business update",
+     "publisher": "SEC EDGAR / AtaiBeckley Inc.",
+     "date": "2026-03-06",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://ir.ataibeckley.com/news-releases/news-release-details/ataibeckley-announces-successful-end-phase-2-meeting-bpl-003",
+     "title": "AtaiBeckley Announces Successful End-of-Phase 2 Meeting for BPL-003 in Treatment-Resistant Depression",
+     "publisher": "AtaiBeckley",
+     "date": "2026-03-03",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "AtaiBeckley's press release of 3 Mar 2026 reports the outcome of the End-of-Phase 2 meeting for BPL-003 and cites the minutes: they 'show that the FDA indicated support' for the proposed pivotal programme and advancement into Phase 3 in TRD, with feedback on design and safety-database size. The 6 Mar 2026 8-K exhibit repeats the outcome. The FDA minutes themselves are not public; the criterion asks for the sponsor's report. The company IR page was returned by search but no longer resolves; the Finviz copy and the 8-K exhibit were read."
+  },
+  {
+   "event_id": "E-0146",
+   "state": "occurred",
+   "date": "2026-10-30",
+   "checked_through": "2026-12-04",
+   "realized_value": null,
+   "evidence": [
+    {
+     "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42957088&rettype=abstract&retmode=text",
+     "title": "PubMed record PMID 42957088: Reddy MS, et al. Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study. Brain Stimul. 2026 Nov-Dec;19(6):103247. Epub 2026 Oct 30",
+     "publisher": "PubMed (NCBI E-utilities)",
+     "date": "2026-10-30",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://doi.org/10.1016/j.brs.2026.103247",
+     "title": "Clinical efficacy of accelerated vs. standard H1-coil TMS dosing: a prospective, multisite, 12-month durability study",
+     "publisher": "Brain Stimulation (Elsevier)",
+     "date": "2026-10-30",
+     "accessed": "2026-12-04"
+    },
+    {
+     "url": "https://finviz.com/news/360432/brainsway-presents-first-swift-accelerated-deep-tms-12-month-durability-data-at-clinical-tms-society-annual-meeting",
+     "title": "BrainsWay Presents First SWIFT Accelerated Deep TMS 12-Month Durability Data at Clinical TMS Society Annual Meeting",
+     "publisher": "BrainsWay via GlobeNewswire (Finviz copy)",
+     "date": "2026-06-09",
+     "accessed": "2026-12-04"
+    }
+   ],
+   "note": "PubMed PMID 42957088 (indexed for MEDLINE): Brain Stimulation 2026;19(6):103247, Epub 30 Oct 2026, reports 12-month durability of accelerated iTBS vs standard H1-coil deep TMS (BrainsWay authors); 65 of 89 parent-trial completers, HDRS-21 remission 83.3% vs 88.0% at 12 months. The abstract does not use the name SWIFT; the match rests on BrainsWay's 9 Jun 2026 release, which describes the SWIFT durability study with the same cohort (65 of 89, 73%). Date is the PubMed Epub date; the publisher page (DOI) redirected and its online date was not read."
+  }
+ ]
+}

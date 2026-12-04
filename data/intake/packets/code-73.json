@@ -1,0 +1,821 @@
+{
+ "packet": "code-73.json",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "angermayer-0461",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-28",
+   "quote": "And I believe it will monetize into telehealth revenues as well.",
+   "context": "Attention monetizes into telehealth revenue.",
+   "post_title": "The Inaugural Enhanced Games – Review and Outlook",
+   "source_url": "https://christianangermayer.substack.com/p/the-inaugural-enhanced-games-review",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "Live Enhanced"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0462",
+   "forecaster": "angermayer",
+   "statement_date": "2026-05-28",
+   "quote": "Over time, I believe we can achieve comparable growth trajectories with only a fraction of that spend",
+   "context": "Enhanced matches Hims growth with much less marketing spend.",
+   "post_title": "The Inaugural Enhanced Games – Review and Outlook",
+   "source_url": "https://christianangermayer.substack.com/p/the-inaugural-enhanced-games-review",
+   "area_guess": "company_market",
+   "horizon_text": "Over time",
+   "confidence_phrase": "I believe ... can",
+   "entities": [
+    "Enhanced Group",
+    "Hims & Hers"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0464",
+   "forecaster": "angermayer",
+   "statement_date": "2026-07-16",
+   "quote": "I genuinely believe we can push healthy human life expectancy beyond 100 within the next decade while meaningfully extending health span during that period.",
+   "context": "Longevity call tied to Cambrian Bio, which the author co-founded.",
+   "post_title": "My Love Letter to Psychedelics and Humanity’s Future",
+   "source_url": "https://christianangermayer.substack.com/p/my-love-letter-to-psychedelics-and",
+   "area_guess": "other",
+   "horizon_text": "within the next decade",
+   "confidence_phrase": "I genuinely believe ... can",
+   "entities": [
+    "Cambrian Bio"
+   ],
+   "finder_note": "Author-affiliated company (not on the stated list, flagged for coder)."
+  },
+  {
+   "id": "angermayer-0478",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "The aim is to break-even on the event through sponsorships, media rights, ticket sales, and Formula 1-like economic-development financing being negotiated with prospective host cities.",
+   "context": "Goal for the 2027 Enhanced Games to break even.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "The aim is",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Goal, not firm prediction; Apeiron-affiliated company."
+  },
+  {
+   "id": "angermayer-0482",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "And soon, Enhanced OS is planning to go live.",
+   "context": "Enhanced OS platform launch.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "soon",
+   "confidence_phrase": "is planning to",
+   "entities": [
+    "Enhanced OS",
+    "Enhanced Group"
+   ],
+   "finder_note": "Product launch timing."
+  },
+  {
+   "id": "angermayer-0486",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "this operational success has not translated into stock market performance - at least not yet.",
+   "context": "Implies author expects ENHA stock performance to catch up with operations.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "at least not yet",
+   "confidence_phrase": "at least not yet",
+   "entities": [
+    "Enhanced Group",
+    "ENHA"
+   ],
+   "finder_note": "Implicit call."
+  },
+  {
+   "id": "angermayer-0488",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "sport and live entertainment are the flip side of AI and will be among the best-performing growth sectors of the coming years.",
+   "context": "Third founding belief of Enhanced Group; author's investment thesis.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "of the coming years",
+   "confidence_phrase": "will",
+   "entities": [
+    "Enhanced Group",
+    "AI"
+   ],
+   "finder_note": "Repeated later as 'biggest growth sectors in the coming years'."
+  },
+  {
+   "id": "angermayer-0490",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "I expect productivity gains from AI and robotics to allow governments and corporations to provide some sort of universal basic income",
+   "context": "Author expects some form of UBI giving people today's purchasing power without traditional labor.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "payer_policy",
+   "horizon_text": "none",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "AI",
+    "robotics",
+    "universal basic income"
+   ],
+   "finder_note": "none"
+  },
+  {
+   "id": "angermayer-0492",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "I believe AI will, to a certain extent, eat its own parents – disrupting some of the very industries that created it. AI will intensify winner-takes-all dynamics, potentially reducing overall IRRs in tech and biotech.",
+   "context": "AI disruption of tech and biotech returns, said while explaining Apeiron's refocus.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... will / potentially",
+   "entities": [
+    "AI",
+    "Apeiron Investment Group"
+   ],
+   "finder_note": "Compound claim; Apeiron is author's own organization."
+  },
+  {
+   "id": "angermayer-0495",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "I believe DEAG is well positioned for continued consolidation and growth.",
+   "context": "DEAG, European live entertainment company being acquired by Enhanced Group.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe",
+   "entities": [
+    "DEAG",
+    "Enhanced Group"
+   ],
+   "finder_note": "Apeiron is a significant DEAG shareholder."
+  },
+  {
+   "id": "angermayer-0496",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "can still be very accretive for ENHA.",
+   "context": "Author expects acquiring 77% of DEAG for all stock, even at ENHA's current price, can still be very accretive. Setup: 'I believe acquiring, as a first step, 77% of DEAG for all stock consideration'.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I believe ... can",
+   "entities": [
+    "DEAG",
+    "ENHA",
+    "Enhanced Group"
+   ],
+   "finder_note": "Own-organization call."
+  },
+  {
+   "id": "angermayer-0498",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "And we are only getting started, as the company continues to evaluate further acquisition opportunities.",
+   "context": "Further acquisitions expected by Enhanced Group.",
+   "post_title": "Enhancing Enhanced Group – Because in the Age of AI, Human Connection Matters More Than Ever",
+   "source_url": "https://christianangermayer.substack.com/p/enhancing-enhanced-group-because",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "none",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "none"
+  },
+  {
+   "id": "angermayer-0506",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-12",
+   "quote": "$ATAI is expected to release Open Label Extension (OLE) data for BPL-003 (5-MeO-DMT) by the end of the month.",
+   "context": "atai expected to release BPL-003 OLE data by end of September 2025.",
+   "post_title": "Only 12 more trading days left in September, and $ATAI is expected to release Open Label Extension (OLE) data for BPL-00",
+   "source_url": "https://x.com/C_Angermayer/status/1966524783325045093",
+   "area_guess": "clinical_trial",
+   "horizon_text": "by the end of the month",
+   "confidence_phrase": "is expected",
+   "entities": [
+    "atai",
+    "BPL-003"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0507",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-13",
+   "quote": "Tether is coming to America.",
+   "context": "Tether's planned US-regulated stablecoin USAT.",
+   "post_title": "Tether is coming to America. \n\nFew companies worldwide are as strategically aligned with U.S. interests as @tether. Alre",
+   "source_url": "https://x.com/C_Angermayer/status/1966869090422686079",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "is coming",
+   "entities": [
+    "Tether",
+    "USAT"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0510",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-22",
+   "quote": "Plasma launching its own neobank",
+   "context": "Plasma announced to launch a neobank.",
+   "post_title": "Plasma launching its own neobank 🚀",
+   "source_url": "https://x.com/C_Angermayer/status/1970117733699481809",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "none",
+   "entities": [
+    "Plasma"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0511",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-23",
+   "quote": "Plasma mainnet going live Thursday!",
+   "context": "Plasma mainnet launch date.",
+   "post_title": "Plasma mainnet going live Thursday! 🚀",
+   "source_url": "https://x.com/C_Angermayer/status/1970493392028344817",
+   "area_guess": "company_market",
+   "horizon_text": "Thursday",
+   "confidence_phrase": "going live",
+   "entities": [
+    "Plasma"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0515",
+   "forecaster": "angermayer",
+   "statement_date": "2025-09-30",
+   "quote": "these trends will inflict real, tangible economic damage on the UK and Germany",
+   "context": "Weak IPO markets will harm UK and German economies.",
+   "post_title": "“Capital… is of a timid nature; it flees turmoil and strife.”\n\nDespite European naysayers, the current US administration",
+   "source_url": "https://x.com/C_Angermayer/status/1972997492846252417",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "UK",
+    "Germany"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0525",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-14",
+   "quote": "This combination of strong clinical results and dramatically improved treatment logistics positions atai to redefine the standard of care in mental health.",
+   "context": "atai to redefine standard of care.",
+   "post_title": "According to @JNJNews Q3’25 earnings tables, their “psychedelic-like” blockbuster SPRAVATO is accelerating fast - now cl",
+   "source_url": "https://x.com/C_Angermayer/status/1978093500286611715",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "positions atai to",
+   "entities": [
+    "atai",
+    "BPL-003",
+    "Spravato"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0528",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-20",
+   "quote": "full financing into 2029 - beyond anticipated topline results from the first Phase 3 clinical trial of BPL-003",
+   "context": "atai financed into 2029, beyond Phase 3 topline.",
+   "post_title": "It feels as if Santa came early this year:\n\nOutstanding data for BPL-003, an FDA Breakthrough Therapy Designation as a r",
+   "source_url": "https://x.com/C_Angermayer/status/1980390958090063975",
+   "area_guess": "clinical_trial",
+   "horizon_text": "2029",
+   "confidence_phrase": "anticipated",
+   "entities": [
+    "atai",
+    "BPL-003"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0534",
+   "forecaster": "angermayer",
+   "statement_date": "2025-10-27",
+   "quote": "for every world record broken, we will pay $1 million.",
+   "context": "Enhanced Games record bonus.",
+   "post_title": "For our fans, the @enhanced_games will be a celebration of peak performance.\n\nI expect all world records in our discipli",
+   "source_url": "https://x.com/C_Angermayer/status/1982892160669364292",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Enhanced Games"
+   ],
+   "finder_note": "Commitment."
+  },
+  {
+   "id": "angermayer-0537",
+   "forecaster": "angermayer",
+   "statement_date": "2025-11-17",
+   "quote": "I have a credible expectation that it may demonstrate fewer side effects than racemic MDMA - and greater therapeutic impact.",
+   "context": "EMP-01 Phase 2a result expectation.",
+   "post_title": "Last week, @ataibeckley reported its Q3 results. This year has been incredibly successful so far, and I’m extremely prou",
+   "source_url": "https://x.com/C_Angermayer/status/1990471213509222610",
+   "area_guess": "clinical_trial",
+   "horizon_text": "none",
+   "confidence_phrase": "credible expectation; may",
+   "entities": [
+    "EMP-01",
+    "atai",
+    "MDMA"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0538",
+   "forecaster": "angermayer",
+   "statement_date": "2025-11-17",
+   "quote": "Topline data from this study are expected in Q1 2026.",
+   "context": "EMP-01 Phase 2a topline timing.",
+   "post_title": "Last week, @ataibeckley reported its Q3 results. This year has been incredibly successful so far, and I’m extremely prou",
+   "source_url": "https://x.com/C_Angermayer/status/1990471213509222610",
+   "area_guess": "clinical_trial",
+   "horizon_text": "Q1 2026",
+   "confidence_phrase": "are expected",
+   "entities": [
+    "EMP-01",
+    "atai"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0539",
+   "forecaster": "angermayer",
+   "statement_date": "2025-11-26",
+   "quote": "May 24th, 2026, Las Vegas",
+   "context": "Enhanced Games date alongside SPAC deal.",
+   "post_title": "Sport is about community, fairness, and winning together.\n\nPeople have come to understand the @enhanced_games' stance on",
+   "source_url": "https://x.com/C_Angermayer/status/1993754614471020959",
+   "area_guess": "other",
+   "horizon_text": "May 24th, 2026",
+   "confidence_phrase": "none",
+   "entities": [
+    "Enhanced Games",
+    "APAD"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0540",
+   "forecaster": "angermayer",
+   "statement_date": "2025-12-11",
+   "quote": "if they ever reach the point of commercialization, they’ll run straight into our patents.",
+   "context": "Rivals will hit atai patents.",
+   "post_title": "Important news from $ATAI today: the United States Patent and Trademark Office has granted a new patent covering EMP-01 ",
+   "source_url": "https://x.com/C_Angermayer/status/1999117002061840802",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "they’ll",
+   "entities": [
+    "atai",
+    "patents"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0546",
+   "forecaster": "angermayer",
+   "statement_date": "2026-01-03",
+   "quote": "I bet in 3 years from now the latter number is much more than 50%.",
+   "context": "USD stablecoins vs USD cash in circulation.",
+   "post_title": "If you think 2025 was a strong year for stablecoins, 2026 will blow your mind.\n\nIn almost every serious conversation I h",
+   "source_url": "https://x.com/C_Angermayer/status/2007470495361347916",
+   "area_guess": "company_market",
+   "horizon_text": "in 3 years",
+   "confidence_phrase": "I bet",
+   "entities": [
+    "stablecoins"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0550",
+   "forecaster": "angermayer",
+   "statement_date": "2026-01-07",
+   "quote": "137 days to go. More announcements. Bigger names. Crazy surprises - every week.",
+   "context": "Enhanced Games announcements.",
+   "post_title": "What a way to start the year 🥳🚀\n\nHe killed it in Game of Thrones (quite literally).\nNow he’s coming to dominate the @e",
+   "source_url": "https://x.com/C_Angermayer/status/2008926350883664263",
+   "area_guess": "other",
+   "horizon_text": "every week",
+   "confidence_phrase": "none",
+   "entities": [
+    "Enhanced Games",
+    "APAD"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0551",
+   "forecaster": "angermayer",
+   "statement_date": "2026-01-08",
+   "quote": "Trading is expected to resume shortly.",
+   "context": "European trading of ATAI suspended; expected to resume.",
+   "post_title": "Important information for all German and European AtaiBeckley shareholders:\n\n@ataibeckley's main and primary listing is ",
+   "source_url": "https://x.com/C_Angermayer/status/2009271456643854789",
+   "area_guess": "company_market",
+   "horizon_text": "shortly",
+   "confidence_phrase": "expected",
+   "entities": [
+    "atai",
+    "Clearstream"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0557",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-04",
+   "quote": "I believe the coming years will be a watershed moment for the field as data continue to meet the FDA’s gold-standard approval bar.",
+   "context": "Psychedelics field outlook.",
+   "post_title": "Today’s chatter about @COMPASSPathway's  Comp360 drug being “snubbed” for a National Priority Voucher is making a mounta",
+   "source_url": "https://x.com/C_Angermayer/status/2019150330563379204",
+   "area_guess": "regulatory",
+   "horizon_text": "the coming years",
+   "confidence_phrase": "I believe; will",
+   "entities": [
+    "FDA",
+    "psychedelics"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0561",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-17",
+   "quote": "Management is now openly acknowledging that real-world clinicians adding evidence-based psychotherapy back in should yield even better outcomes.",
+   "context": "Compass real-world outcomes should exceed trial.",
+   "post_title": "New data from @COMPASSPathway is out. Here are my key take aways:\n\n· COMP006 met its primary endpoint – obviously 😉\n\n· ",
+   "source_url": "https://x.com/C_Angermayer/status/2023737943517536269",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "should",
+   "entities": [
+    "Compass Pathways",
+    "COMP360"
+   ],
+   "finder_note": "Management view adopted."
+  },
+  {
+   "id": "angermayer-0562",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-17",
+   "quote": "next-generation treatments with shorter duration and potentially much higher efficacy - such as @ataibeckley's BPL-003 - may become the preferred standard",
+   "context": "BPL-003 may become preferred standard.",
+   "post_title": "New data from @COMPASSPathway is out. Here are my key take aways:\n\n· COMP006 met its primary endpoint – obviously 😉\n\n· ",
+   "source_url": "https://x.com/C_Angermayer/status/2023737943517536269",
+   "area_guess": "practice_adoption",
+   "horizon_text": "as the field matures",
+   "confidence_phrase": "may",
+   "entities": [
+    "BPL-003",
+    "VLS-01",
+    "COMP360",
+    "atai"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0570",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-20",
+   "quote": "I therefore expect inclusion in multiple major indices over the coming months.",
+   "context": "atai index inclusion.",
+   "post_title": "As an added bonus to the fundamentals outlined in my blog post on @AtaiBeckley, index inclusion is now on the horizon.\n\n",
+   "source_url": "https://x.com/C_Angermayer/status/2024835783987769576",
+   "area_guess": "company_market",
+   "horizon_text": "over the coming months",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "atai"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0574",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-26",
+   "quote": "VLS-01 (buccal DMT) – Phase 2 readout expected in the second half of the year",
+   "context": "VLS-01 timing.",
+   "post_title": "And just like that… @ataibeckley has its 3rd lead drug / EMP-01 with positive topline results for Social Anxiety Disorde",
+   "source_url": "https://x.com/C_Angermayer/status/2027006745168519535",
+   "area_guess": "clinical_trial",
+   "horizon_text": "second half of the year",
+   "confidence_phrase": "expected",
+   "entities": [
+    "atai",
+    "VLS-01"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0575",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-26",
+   "quote": "BPL-003 (intranasal 5-MeO-DMT) - going into Phase 3 – with end of P2b FDA meeting notes expected to be published in Q1",
+   "context": "BPL-003 Phase 3 and FDA notes.",
+   "post_title": "And just like that… @ataibeckley has its 3rd lead drug / EMP-01 with positive topline results for Social Anxiety Disorde",
+   "source_url": "https://x.com/C_Angermayer/status/2027006745168519535",
+   "area_guess": "clinical_trial",
+   "horizon_text": "Q1",
+   "confidence_phrase": "expected",
+   "entities": [
+    "atai",
+    "BPL-003",
+    "FDA"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0578",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-27",
+   "quote": "This will entice CEOs who may have hesitated - fearing public backlash around layoffs - to act faster and more decisively.",
+   "context": "CEO layoffs.",
+   "post_title": "A few weeks ago, on German OMR podcast with @Westermeyer, I said that in ~10 years we may no longer need human labor at ",
+   "source_url": "https://x.com/C_Angermayer/status/2027379226182037976",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "AI",
+    "Block"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0579",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-27",
+   "quote": "The final blow for the labour market will come once AI systems truly understand physical reality and seamlessly integrate with robotics.",
+   "context": "Labor market and robotics.",
+   "post_title": "A few weeks ago, on German OMR podcast with @Westermeyer, I said that in ~10 years we may no longer need human labor at ",
+   "source_url": "https://x.com/C_Angermayer/status/2027379226182037976",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "AI",
+    "robotics"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0581",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-27",
+   "quote": "Within five years, there will be only two types of companies: Those that fully embrace AI - and those that are dead.",
+   "context": "Company types.",
+   "post_title": "A few weeks ago, on German OMR podcast with @Westermeyer, I said that in ~10 years we may no longer need human labor at ",
+   "source_url": "https://x.com/C_Angermayer/status/2027379226182037976",
+   "area_guess": "other",
+   "horizon_text": "Within five years",
+   "confidence_phrase": "there will be",
+   "entities": [
+    "AI"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0585",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-27",
+   "quote": "However, given the requirement for behavioral change, it may be hypothesized that patients treated with EMP-01 will continue to improve over time.",
+   "context": "EMP-01 durability.",
+   "post_title": "Dear fellow @ataibeckley shareholders!\n\nSometimes share prices move up and down seemingly detached from fundamentals, wi",
+   "source_url": "https://x.com/C_Angermayer/status/2027419503995342934",
+   "area_guess": "clinical_trial",
+   "horizon_text": "over time",
+   "confidence_phrase": "may be hypothesized; will",
+   "entities": [
+    "EMP-01",
+    "atai"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0586",
+   "forecaster": "angermayer",
+   "statement_date": "2026-02-27",
+   "quote": "If that proves correct, a longer trial duration should demonstrate an even stronger and more durable treatment effect.",
+   "context": "Longer EMP-01 trial.",
+   "post_title": "Dear fellow @ataibeckley shareholders!\n\nSometimes share prices move up and down seemingly detached from fundamentals, wi",
+   "source_url": "https://x.com/C_Angermayer/status/2027419503995342934",
+   "area_guess": "clinical_trial",
+   "horizon_text": "none",
+   "confidence_phrase": "should",
+   "entities": [
+    "EMP-01"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0588",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-03",
+   "quote": "Now BPL-003 is rapidly advancing toward Phase 3 initiation in Q2 2026.",
+   "context": "BPL-003 Phase 3 start.",
+   "post_title": "No surprise - given the excellent data set that @ataibeckley's lead program, BPL-003, delivered in its Phase 2b study la",
+   "source_url": "https://x.com/C_Angermayer/status/2028809259417256119",
+   "area_guess": "clinical_trial",
+   "horizon_text": "Q2 2026",
+   "confidence_phrase": "advancing toward",
+   "entities": [
+    "atai",
+    "BPL-003"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0589",
+   "forecaster": "angermayer",
+   "statement_date": "2026-03-03",
+   "quote": "In my view, BPL-003 is uniquely positioned to become the most commercially viable psychedelic therapy and to redefine the standard of care in treatment-resistant depression, with meaningful expansion potential beyond this initial indication.",
+   "context": "BPL-003 outlook.",
+   "post_title": "Today’s @ataibeckley's news about their successful End-of-Phase 2b meeting with the FDA regarding the development of BPL",
+   "source_url": "https://x.com/C_Angermayer/status/2028822810714325395",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "in my view; positioned to become",
+   "entities": [
+    "BPL-003",
+    "atai",
+    "Spravato"
+   ],
+   "finder_note": ""
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "packet": "screen-03.json",
+ "note": "decision-model gate below 0.1: the screener decides admission only",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "angermayer-0712",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-23",
+   "quote": "AI and robotics will gradually automate more human labor. My belief is that this will ultimately give people significantly more leisure time - and I expect a meaningful part of that time to flow into sports and live entertainment.",
+   "context": "AI automation will free time that flows into sports and live entertainment, supporting Enhanced.",
+   "post_title": "A few @enhanced_games updates I’m particularly excited about:\n\n1) More Wall Street coverage\nThe universe of banks coveri",
+   "source_url": "https://x.com/C_Angermayer/status/2102884128135778612",
+   "area_guess": "other",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "Enhanced"
+   ],
+   "finder_note": "Compound claim; own organization thesis."
+  },
+  {
+   "id": "angermayer-0714",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-25",
+   "quote": "I’m confident the Plasma team will continue delivering on its vision",
+   "context": "Plasma token unlock day; author says he is holding for the long run.",
+   "post_title": "I’ve believed for a long time that stablecoins are one of crypto’s most important use cases, which is what led me to bec",
+   "source_url": "https://x.com/C_Angermayer/status/2103492812800934344",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I'm confident",
+   "entities": [
+    "Plasma"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0715",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-25",
+   "quote": "they will create significant value for the entire plasma:native community.",
+   "context": "Predicts value creation for Plasma token community.",
+   "post_title": "I’ve believed for a long time that stablecoins are one of crypto’s most important use cases, which is what led me to bec",
+   "source_url": "https://x.com/C_Angermayer/status/2103492812800934344",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I'm confident",
+   "entities": [
+    "Plasma",
+    "XPL"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0716",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-26",
+   "quote": "why I believe we have some very shaky times ahead",
+   "context": "Podcast teaser, German podcast Alles auf Aktien.",
+   "post_title": "Being on their podcast for the fourth time, I am officially becoming a regular on \"Alles auf Aktien” with the curious mi",
+   "source_url": "https://x.com/C_Angermayer/status/2103807863550287977",
+   "area_guess": "other",
+   "horizon_text": "ahead",
+   "confidence_phrase": "I believe",
+   "entities": [],
+   "finder_note": "Argument itself is in the podcast."
+  },
+  {
+   "id": "angermayer-0717",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-26",
+   "quote": "why AI might ultimately end capitalism",
+   "context": "Podcast topic.",
+   "post_title": "Being on their podcast for the fourth time, I am officially becoming a regular on \"Alles auf Aktien” with the curious mi",
+   "source_url": "https://x.com/C_Angermayer/status/2103807863550287977",
+   "area_guess": "other",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "might",
+   "entities": [],
+   "finder_note": "Hedged; topic teaser."
+  },
+  {
+   "id": "angermayer-0718",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-27",
+   "quote": "why psychedelics could help us stay truly human in an AI-driven future",
+   "context": "Fireside chat topic at Bits and Pretzels.",
+   "post_title": "Come and join @felixhaas and me for a fireside chat tomorrow, Monday, October 28th, at\n📍 @bitsandpretzels Investors Sta",
+   "source_url": "https://x.com/C_Angermayer/status/2104253361084141824",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [
+    "atai"
+   ],
+   "finder_note": "Topic teaser."
+  },
+  {
+   "id": "angermayer-0719",
+   "forecaster": "angermayer",
+   "statement_date": "2026-09-27",
+   "quote": "why brain-computer interfaces might be the only way to solve the AI alignment problem",
+   "context": "Fireside chat topic.",
+   "post_title": "Come and join @felixhaas and me for a fireside chat tomorrow, Monday, October 28th, at\n📍 @bitsandpretzels Investors Sta",
+   "source_url": "https://x.com/C_Angermayer/status/2104253361084141824",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "might",
+   "entities": [],
+   "finder_note": "Topic teaser."
+  },
+  {
+   "id": "angermayer-0720",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-08",
+   "quote": "BCIs can change that.",
+   "context": "BCIs can restore function for people with paralysis, ALS or stroke.",
+   "post_title": "Brain-Computer Interfaces - the final frontier of technology and humanity\n\nFor all of human history, our body has been t",
+   "source_url": "https://x.com/C_Angermayer/status/2108284900344480180",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "can",
+   "entities": [],
+   "finder_note": "Weak, general capability claim."
+  },
+  {
+   "id": "angermayer-0721",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-08",
+   "quote": "could eventually widen the channel for everyone",
+   "context": "BCI technology could eventually serve healthy users.",
+   "post_title": "Brain-Computer Interfaces - the final frontier of technology and humanity\n\nFor all of human history, our body has been t",
+   "source_url": "https://x.com/C_Angermayer/status/2108284900344480180",
+   "area_guess": "other",
+   "horizon_text": "eventually",
+   "confidence_phrase": "could",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0723",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-08",
+   "quote": "I also believe BCIs could fundamentally change the AI conversation itself.",
+   "context": "BCIs as an alternative path in AI safety debate.",
+   "post_title": "Brain-Computer Interfaces - the final frontier of technology and humanity\n\nFor all of human history, our body has been t",
+   "source_url": "https://x.com/C_Angermayer/status/2108284900344480180",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "could",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0724",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-08",
+   "quote": "BCI today feels to me a lot like AI around 2018.",
+   "context": "Analogy implying BCI is on the cusp of rapid progress.",
+   "post_title": "Brain-Computer Interfaces - the final frontier of technology and humanity\n\nFor all of human history, our body has been t",
+   "source_url": "https://x.com/C_Angermayer/status/2108284900344480180",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "feels to me",
+   "entities": [
+    "reMind Capital",
+    "Bridge Neurotech"
+   ],
+   "finder_note": "Implicit forecast; author's fund led a round in Bridge."
+  },
+  {
+   "id": "angermayer-0725",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-08",
+   "quote": "I believe this will be one of the most important - and most exciting - journeys of our lifetime.",
+   "context": "On BCI field.",
+   "post_title": "Brain-Computer Interfaces - the final frontier of technology and humanity\n\nFor all of human history, our body has been t",
+   "source_url": "https://x.com/C_Angermayer/status/2108284900344480180",
+   "area_guess": "other",
+   "horizon_text": "of our lifetime",
+   "confidence_phrase": "I believe",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0726",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-16",
+   "quote": "I’m not afraid of a post-AGI world. I’m afraid of the transition.",
+   "context": "AI could decentralize power like the end of the Bronze Age; fears a turbulent transition.",
+   "post_title": "The Bronze Age Collapse may hold a cautionary lesson for our AI future.\n\nWhen bronze gave way to iron, the old powers lo",
+   "source_url": "https://x.com/C_Angermayer/status/2111107923787001978",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I’m afraid",
+   "entities": [],
+   "finder_note": "Implicit call that the AI transition will be turbulent."
+  },
+  {
+   "id": "angermayer-0727",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-18",
+   "quote": "these are the industries that will help people make the most of their newly gained free time.",
+   "context": "Apeiron invests in sports, entertainment, hospitality because AI frees time.",
+   "post_title": "I 100% agree with @elonmusk here.\n\nThis is precisely why my family office and investment firm, @ApeironInvests, has been",
+   "source_url": "https://x.com/C_Angermayer/status/2111851127125750142",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will",
+   "entities": [
+    "Apeiron",
+    "ENHA",
+    "Elon Musk"
+   ],
+   "finder_note": "Own organization; agrees with Musk."
+  },
+  {
+   "id": "angermayer-0728",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-18",
+   "quote": "these assets are far more difficult - if not practically impossible - to disrupt at scale",
+   "context": "Sports, entertainment and hospitality assets resistant to AI disruption.",
+   "post_title": "I 100% agree with @elonmusk here.\n\nThis is precisely why my family office and investment firm, @ApeironInvests, has been",
+   "source_url": "https://x.com/C_Angermayer/status/2111851127125750142",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "practically impossible",
+   "entities": [
+    "Apeiron"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0729",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-18",
+   "quote": "I believe the end state could be amazing for humanity, what concerns me is the transition",
+   "context": "AI end state could be positive; the transition is the concern.",
+   "post_title": "I 100% agree with @elonmusk here.\n\nThis is precisely why my family office and investment firm, @ApeironInvests, has been",
+   "source_url": "https://x.com/C_Angermayer/status/2111851127125750142",
+   "area_guess": "other",
+   "horizon_text": "end state",
+   "confidence_phrase": "could",
+   "entities": [
+    "Elon Musk"
+   ],
+   "finder_note": "Quote joined across a clause; verbatim after 'While, like Elon,'."
+  },
+  {
+   "id": "angermayer-0732",
+   "forecaster": "angermayer",
+   "statement_date": "2026-10-20",
+   "quote": "the next event, taking place in Las Vegas December 19",
+   "context": "Next Breakers event announced.",
+   "post_title": "$ENHA not only delivered a globally recognized sporting event last May and is gearing up for the 2nd Enhanced Games in 2",
+   "source_url": "https://x.com/C_Angermayer/status/2112525633246912533",
+   "area_guess": "company_market",
+   "horizon_text": "December 19",
+   "confidence_phrase": "none",
+   "entities": [
+    "ENHA",
+    "Enhanced Breakers"
+   ],
+   "finder_note": "Scheduled event."
+  },
+  {
+   "id": "angermayer-0736",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-02",
+   "quote": "have extended their lock-ups through May 2027",
+   "context": "Commitment by shareholders not to sell until May 2027.",
+   "post_title": "Some very important and positive news for $ENHA  today:\n\nSeveral key shareholders, including my @ApeironInvests, have ex",
+   "source_url": "https://x.com/C_Angermayer/status/2117235107551424984",
+   "area_guess": "company_market",
+   "horizon_text": "through May 2027",
+   "confidence_phrase": "none",
+   "entities": [
+    "ENHA",
+    "Apeiron"
+   ],
+   "finder_note": "Commitment rather than prediction."
+  },
+  {
+   "id": "angermayer-0737",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-02",
+   "quote": "We will continue to assess opportunities to increase our stake where appropriate.",
+   "context": "Apeiron statement of possible further buying of ENHA.",
+   "post_title": "Some very important and positive news for $ENHA  today:\n\nSeveral key shareholders, including my @ApeironInvests, have ex",
+   "source_url": "https://x.com/C_Angermayer/status/2117235107551424984",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will continue to assess",
+   "entities": [
+    "Apeiron",
+    "ENHA"
+   ],
+   "finder_note": "Own organization; intent."
+  },
+  {
+   "id": "angermayer-0740",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-05",
+   "quote": "sports and live entertainment are the flip side of AI and will be among the biggest growth sectors of the coming years.",
+   "context": "Rationale for DEAG deal.",
+   "post_title": "BIG NEWS FOR $ENHA: \n\nEnhanced Group Is Entering Its Next Phase of Growth!\n\nEnhanced Group has just announced the acquis",
+   "source_url": "https://x.com/C_Angermayer/status/2118346234020692382",
+   "area_guess": "company_market",
+   "horizon_text": "of the coming years",
+   "confidence_phrase": "firmly believe",
+   "entities": [
+    "Enhanced Group"
+   ],
+   "finder_note": "Own organization thesis."
+  },
+  {
+   "id": "angermayer-0741",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-05",
+   "quote": "one of the most profound consequences of AI and robotics will be a gradual reduction in the need for human labour",
+   "context": "AI and robotics will reduce need for human labour.",
+   "post_title": "BIG NEWS FOR $ENHA: \n\nEnhanced Group Is Entering Its Next Phase of Growth!\n\nEnhanced Group has just announced the acquis",
+   "source_url": "https://x.com/C_Angermayer/status/2118346234020692382",
+   "area_guess": "other",
+   "horizon_text": "gradual",
+   "confidence_phrase": "will be",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0742",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-05",
+   "quote": "I believe they will increasingly spend it on physical, real-world experiences: sports, concerts, entertainment, and events that bring people together.",
+   "context": "People will spend free time on live experiences.",
+   "post_title": "BIG NEWS FOR $ENHA: \n\nEnhanced Group Is Entering Its Next Phase of Growth!\n\nEnhanced Group has just announced the acquis",
+   "source_url": "https://x.com/C_Angermayer/status/2118346234020692382",
+   "area_guess": "other",
+   "horizon_text": "increasingly",
+   "confidence_phrase": "I believe",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0743",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-05",
+   "quote": "human connection and shared experiences will become more valuable than ever.",
+   "context": "In an AI-driven world.",
+   "post_title": "BIG NEWS FOR $ENHA: \n\nEnhanced Group Is Entering Its Next Phase of Growth!\n\nEnhanced Group has just announced the acquis",
+   "source_url": "https://x.com/C_Angermayer/status/2118346234020692382",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will become",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0744",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-06",
+   "quote": "$ENHA intends to harness radical innovation to transform sports, media, and entertainment",
+   "context": "Stated intent and acquisition strategy.",
+   "post_title": "Enhanced Group is aiming to enter hyper-growth mode - not only by continuing to build the @enhanced_games franchise and ",
+   "source_url": "https://x.com/C_Angermayer/status/2118676974096838807",
+   "area_guess": "company_market",
+   "horizon_text": "Going forward",
+   "confidence_phrase": "intends",
+   "entities": [
+    "ENHA"
+   ],
+   "finder_note": "Own organization."
+  },
+  {
+   "id": "angermayer-0748",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-09",
+   "quote": "The more AI and robotics transform our lives, the less human labour will be required. This should mean more free time - and, in turn, greater demand for real-life, shared human experiences.",
+   "context": "Macro thesis behind ENHA.",
+   "post_title": "I believe last week's announcement of the DEAG acquisition marks a transformative milestone for $ENHA \n\nIt positions Enh",
+   "source_url": "https://x.com/C_Angermayer/status/2119770817269584321",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "should",
+   "entities": [
+    "ENHA"
+   ],
+   "finder_note": "Own organization thesis."
+  },
+  {
+   "id": "angermayer-0750",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-10",
+   "quote": "I remain strongly bullish on copper.",
+   "context": "Copper bullish call tied to investment in Super Copper.",
+   "post_title": "I remain strongly bullish on copper.\n\nElectrification, power grids and AI infrastructure all depend on it, while bringin",
+   "source_url": "https://x.com/C_Angermayer/status/2120166363796791756",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "strongly bullish",
+   "entities": [
+    "Super Copper",
+    "copper"
+   ],
+   "finder_note": "Author is an investor."
+  },
+  {
+   "id": "angermayer-0751",
+   "forecaster": "angermayer",
+   "statement_date": "2026-11-10",
+   "quote": "Electrification, power grids and AI infrastructure all depend on it, while bringing new supply into production takes years.",
+   "context": "Rationale for copper bullishness; implies supply shortage.",
+   "post_title": "I remain strongly bullish on copper.\n\nElectrification, power grids and AI infrastructure all depend on it, while bringin",
+   "source_url": "https://x.com/C_Angermayer/status/2120166363796791756",
+   "area_guess": "other",
+   "horizon_text": "takes years",
+   "confidence_phrase": "none",
+   "entities": [
+    "copper"
+   ],
+   "finder_note": "Implicit forward call."
+  },
+  {
+   "id": "angermayer-0752",
+   "forecaster": "angermayer",
+   "statement_date": "2026-12-03",
+   "quote": "I believe that ENERGY will ultimately emerge as one of the most critical factors shaping the next phase of AI development.",
+   "context": "Investment thesis for Panthalassa.",
+   "post_title": "The rapid adoption of artificial intelligence across virtually every sector of the global economy is driving an unpreced",
+   "source_url": "https://x.com/C_Angermayer/status/2128582865235452076",
+   "area_guess": "other",
+   "horizon_text": "ultimately",
+   "confidence_phrase": "I believe",
+   "entities": [
+    "Panthalassa",
+    "Apeiron"
+   ],
+   "finder_note": "Author's firm invested."
+  },
+  {
+   "id": "angermayer-0753",
+   "forecaster": "angermayer",
+   "statement_date": "2026-12-03",
+   "quote": "the ability to access reliable, cost-efficient and scalable power will increasingly determine where and how the industry can grow",
+   "context": "Power access will determine where AI industry can grow.",
+   "post_title": "The rapid adoption of artificial intelligence across virtually every sector of the global economy is driving an unpreced",
+   "source_url": "https://x.com/C_Angermayer/status/2128582865235452076",
+   "area_guess": "other",
+   "horizon_text": "increasingly",
+   "confidence_phrase": "will",
+   "entities": [
+    "Panthalassa"
+   ],
+   "finder_note": ""
+  }
+ ]
+}

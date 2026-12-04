@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "model": "jev-latest",
+  "endpoint": "https://api.typesafe.ai/v1/systemone",
+  "note": "Questions and thresholds of the decision-model gate. The thresholds were calibrated on these exact words against the committed double-coded labels (scripts/experiments/gate-eval.py and post-gate-eval.py, 2026-12-04). Changing a question means re-running both experiments and re-reading the threshold off the table.",
+  "admit_text": "A checkable forecast: the forecaster asserts in their own sincere voice that a specific observable thing will or will not happen, a third party (not the forecaster's own organization) decides the outcome, it is inside the five areas, and it was not already publicly decided on the statement date.",
+  "statement": {
+    "threshold": 0.1,
+    "gate_instructions": "Read `quote` (use `context` only to fix referents). Could a careful coder plausibly ADMIT this as a scorable forecast under `admission_rule`? Answer yes when it is at least borderline: the forecaster's own sincere expectation about a specific, observable, third-party-decided future outcome in one of `area_definitions`. Answer no only when it clearly fails: a slogan or vague trend, the forecaster's own organization's plans (see `affiliations`), advice (should/must), someone else's view, satire, already decided, outside the areas, or not a forecast at all.",
+    "reason_instructions": "Apply the intake rule to `quote` (read `context` only to fix referents). Pick ADMIT if the statement is a scorable forecast, else the one reason code whose test it fails first.",
+    "calibration": { "n_admitted_or_void": 227, "n_rejected_sampled": 600, "recall_at_threshold": 0.996, "rejects_filtered_at_threshold": 0.517, "missed_at_threshold": 1 },
+    "screen_choices": ["OUT_OF_AREA"],
+    "screen_choices_note": "A statement the gate labels with one of these reason codes goes to the screener even when its score passes. Among statements scoring 0.10 or more and labelled OUT_OF_AREA: 2 of the 227 admitted or void release statements and 62 of the 600 sampled rejections; in the December 2026 round, 73 of 318 statements sent to both coders, none admitted by either. The screener admits when unsure, so the two release statements would still reach both coders.",
+    "screen_choices_calibration": { "release_admitted_or_void": 2, "release_rejected_sampled": 62, "round_2026_12_04_double_coded": 73, "round_2026_12_04_admitted_by_either": 0 }
+  },
+  "post": {
+    "threshold": 0.1,
+    "max_chars": 24000,
+    "instructions": "Does `text` contain at least one sentence where the author, in their own sincere voice, states an expectation that a specific, observable thing will or will not happen in the future, decided by a third party (a regulator, trial, court, payer, company or market), within `area_definitions`? Answer yes even if only one such sentence is present or it is hedged (may, likely, I doubt). Answer no for pure explanation, history, advice, satire, personal news, or plans of the author's own organizations.",
+    "calibration": { "n_posts_with_admitted": 47, "n_other_posts_sampled": 199, "recall_at_threshold": 1.0, "other_posts_skipped_at_threshold": 0.508 }
+  },
+  "social": {
+    "threshold": 0.05,
+    "note": "LinkedIn and X posts, scored with the post question. Short posts score lower than essays, so the threshold is lower. Calibrated on the 230 LinkedIn posts two finder agents read in full on 2026-12-04; the positives are posts in which the finder logged a statement, a looser label than admitted.",
+    "calibration": { "n_posts_with_statement": 63, "kept_at_threshold": 60, "n_posts_with_specific_statement": 41, "specific_kept_at_threshold": 41, "n_other_posts": 167, "other_posts_skipped_at_threshold": 109, "kept_at_0.10": 55 }
+  },
+  "audit_share": 0.2
+}

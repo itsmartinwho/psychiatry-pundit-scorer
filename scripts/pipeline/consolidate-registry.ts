@@ -6,7 +6,7 @@
 //          (existing entries kept, new ones appended with sequential ids) and data/intake/registry-map.json.
 //          A map value of "OUT_OF_AREA" records the scope gate: the proposal lies outside the five area definitions.
 import fs from "node:fs";
-import { rel, readJson, writeJson, appendAudit, norm } from "./common";
+import { rel, readJson, writeJson, appendAudit, norm, forecasterSlugs, today } from "./common";
 import { RegistryEvent } from "../../lib/data/schema";
 
 type Proposal = { ref: string; template?: string; area?: string; asset?: string; entity?: string; title?: string; proposition?: string; criterion?: string; resolution_source?: { name: string; url?: string }; base_rate_class?: string | null; quantity?: unknown; readings?: string[] };
@@ -25,10 +25,14 @@ if (mode === "prep") {
   // refs the registry already mapped (a previous consolidation) are not proposed again
   const mapped = fs.existsSync(rel("data/intake/registry-map.json")) ? readJson<Record<string, string>>(rel("data/intake/registry-map.json")) : {};
   const dates = new Map<string, string>();
-  for (const f of ["owen", "angermayer", "doblin"]) { const p = rel(`data/census/${f}.json`); if (fs.existsSync(p)) for (const r of readJson<{ id: string; statement_date: string }[]>(p)) dates.set(r.id, r.statement_date); }
+  for (const f of forecasterSlugs()) { const p = rel(`data/census/${f}.json`); if (fs.existsSync(p)) for (const r of readJson<{ id: string; statement_date: string }[]>(p)) dates.set(r.id, r.statement_date); }
+  // a statement the tiebreaker rejected has no item, so a proposal one coder wrote for it needs no event
+  const refused = new Set<string>();
+  for (const { coder, file } of coderFiles()) if (coder === "C") for (const r of readJson<{ records: Rec[] }>(file).records ?? []) if (!r.admit) refused.add(r.id.replace(/-[ab]$/, ""));
   for (const { coder, file } of coderFiles()) {
     const out = readJson<{ records: Rec[] }>(file);
     for (const r of out.records ?? []) {
+      if (!r.admit || refused.has(r.id.replace(/-[ab]$/, ""))) continue;
       for (const ev of [r.event, r.condition]) {
         if (!ev || !("ref" in ev) || !String(ev.ref).startsWith("new:")) continue;
         const key = `${coder}:${ev.ref}`;
@@ -48,7 +52,8 @@ if (mode === "prep") {
 } else if (mode === "assemble") {
   // assemble: registry-groups.json (phase 1: canonical groups with the scope gate) plus registry-entries-*.json
   // (phase 2: one full entry per in-scope group, keyed by slug) become registry-consolidated.json { events, map }.
-  type Group = { slug: string; title: string; template: string; area: string; gate: "in" | "OUT_OF_AREA"; gate_reason: string | null; refs: string[]; inverted_refs?: string[]; proposition?: string; statement_ids: string[]; first_date: string };
+  // existing_id: the group is an event the registry already holds; its refs map to that id and no entry is written
+  type Group = { slug: string; title: string; template: string; area: string; gate: "in" | "OUT_OF_AREA"; gate_reason: string | null; existing_id?: string | null; refs: string[]; inverted_refs?: string[]; proposition?: string; statement_ids: string[]; first_date: string };
   type Entry = { slug: string; template: string; area: string; asset: string; entity: string; title: string; proposition: string; criterion: string; resolution_source: { name: string; url?: string }; base_rate_class: string | null; quantity: unknown; readings: string[] };
   // --groups <file> and --entries <prefix> select one consolidation run (default: the release-1.0 files)
   const argAfter = (flag: string, dflt: string): string => { const i = process.argv.indexOf(flag); return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : dflt; };
@@ -63,7 +68,10 @@ if (mode === "prep") {
   const seen = new Map<string, number>();
   for (const g of groups) for (const r of g.refs) seen.set(r, (seen.get(r) ?? 0) + 1);
   for (const p of proposals) { const k = `${p.coder}:${p.ref}`; if (!seen.has(k)) problems.push(`${k}: in no group`); else if (seen.get(k)! > 1) problems.push(`${k}: in ${seen.get(k)} groups`); }
-  const inScope = groups.filter((g) => g.gate === "in").sort((x, y) => (x.first_date < y.first_date ? -1 : x.first_date > y.first_date ? 1 : x.slug < y.slug ? -1 : 1));
+  const known = new Set(existing.map((e) => e.id));
+  const matched = groups.filter((g) => g.gate === "in" && g.existing_id);
+  for (const g of matched) if (!known.has(g.existing_id!)) problems.push(`${g.slug}: existing_id ${g.existing_id} is not in the registry`);
+  const inScope = groups.filter((g) => g.gate === "in" && !g.existing_id).sort((x, y) => (x.first_date < y.first_date ? -1 : x.first_date > y.first_date ? 1 : x.slug < y.slug ? -1 : 1));
   let next = existing.reduce((m, e) => Math.max(m, Number(e.id.slice(2))), 0) + 1;
   const events: Record<string, unknown>[] = [];
   const map: Record<string, string> = {};
@@ -72,18 +80,19 @@ if (mode === "prep") {
     if (!e) { problems.push(`${g.slug}: no entry written`); continue; }
     if (e.template !== g.template || e.area !== g.area) problems.push(`${g.slug}: entry template/area (${e.template}/${e.area}) differ from the group (${g.template}/${g.area})`);
     const id = `E-${String(next++).padStart(4, "0")}`;
-    events.push({ id, template: e.template, area: e.area, asset: e.asset, entity: e.entity, title: e.title, proposition: e.proposition, criterion: e.criterion, resolution_source: e.resolution_source, base_rate_class: e.base_rate_class ?? null, market_ref_id: null, quantity: e.quantity ?? null, readings: e.readings ?? [], created_by: "registry-consolidation", created_at: argAfter("--created", "2026-09-13"), version: argAfter("--version", "1.0.0") });
+    events.push({ id, template: e.template, area: e.area, asset: e.asset, entity: e.entity, title: e.title, proposition: e.proposition, criterion: e.criterion, resolution_source: e.resolution_source, base_rate_class: e.base_rate_class ?? null, market_ref_id: null, quantity: e.quantity ?? null, readings: e.readings ?? [], created_by: "registry-consolidation", created_at: argAfter("--created", today()), version: argAfter("--version", readJson<{ version: string }>(rel("data/rules/version.json")).version) });
     for (const r of g.refs) map[r] = id;
   }
+  for (const g of matched) for (const r of g.refs) map[r] = g.existing_id!;
   for (const g of groups.filter((x) => x.gate !== "in")) for (const r of g.refs) map[r] = "OUT_OF_AREA";
   // refs whose own proposition is the negation of the canonical one: intake-merge flips their asserts and p_stated
   const inverted: string[] = [];
-  for (const g of inScope) for (const r of g.inverted_refs ?? []) { if (!g.refs.includes(r)) problems.push(`${g.slug}: inverted ref ${r} is not in the group`); else inverted.push(r); }
-  for (const slug of entries.keys()) if (!groups.some((g) => g.slug === slug && g.gate === "in")) console.warn(`warning: entry ${slug} matches no in-scope group`);
+  for (const g of [...inScope, ...matched]) for (const r of g.inverted_refs ?? []) { if (!g.refs.includes(r)) problems.push(`${g.slug}: inverted ref ${r} is not in the group`); else inverted.push(r); }
+  for (const slug of entries.keys()) if (!inScope.some((g) => g.slug === slug)) console.warn(`warning: entry ${slug} matches no in-scope group`);
   if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
   writeJson(rel("data/intake/registry-consolidated.json"), { events, map, inverted });
-  appendAudit({ script: "consolidate-registry assemble", groups: groups.length, in_scope: inScope.length, out_of_area: groups.length - inScope.length, events: events.length, mapped_refs: Object.keys(map).length, inverted_refs: inverted.length });
-  console.log(`assembled ${events.length} events from ${inScope.length} in-scope groups (${groups.length - inScope.length} groups refused by the scope gate); map has ${Object.keys(map).length} refs, ${inverted.length} inverted`);
+  appendAudit({ script: "consolidate-registry assemble", groups: groups.length, in_scope: inScope.length, matched_existing: matched.length, out_of_area: groups.length - inScope.length - matched.length, events: events.length, mapped_refs: Object.keys(map).length, inverted_refs: inverted.length });
+  console.log(`assembled ${events.length} events from ${inScope.length} new in-scope groups (${matched.length} groups matched an existing event, ${groups.length - inScope.length - matched.length} refused by the scope gate); map has ${Object.keys(map).length} refs, ${inverted.length} inverted`);
 } else if (mode === "apply") {
   const cons = readJson<{ events: Record<string, unknown>[]; map: Record<string, string>; inverted?: string[] }>(rel("data/intake/registry-consolidated.json"));
   const proposals = readJson<{ proposals: { ref: string; coder: string }[] }>(rel("data/intake/registry-proposals.json")).proposals;

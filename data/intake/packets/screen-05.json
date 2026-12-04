@@ -1,0 +1,632 @@
+{
+ "packet": "screen-05.json",
+ "note": "decision-model gate below 0.1 or labelled OUT_OF_AREA: the screener decides admission only",
+ "affiliations": {
+  "owen": [
+   {
+    "entity": "Radial",
+    "role": "Chief Medical Officer",
+    "aliases": [
+     "Radial Health"
+    ]
+   },
+   {
+    "entity": "Neurolief",
+    "role": "executive and advisor",
+    "aliases": [
+     "Relivion",
+     "Proliv Rx",
+     "eCOT-AS"
+    ]
+   },
+   {
+    "entity": "Fermata",
+    "role": "co-founder",
+    "aliases": [
+     "Fermata Health"
+    ]
+   },
+   {
+    "entity": "Acacia Clinics",
+    "role": "clinician and trial site",
+    "aliases": [
+     "Acacia"
+    ]
+   },
+   {
+    "entity": "Ampa",
+    "role": "trial site",
+    "aliases": [
+     "ONE-D"
+    ]
+   },
+   {
+    "entity": "Psyrin",
+    "role": "strategic advisor",
+    "aliases": []
+   },
+   {
+    "entity": "Videra Health",
+    "role": "strategic advisor",
+    "aliases": [
+     "TDscreen",
+     "TDetect"
+    ]
+   },
+   {
+    "entity": "Yung Sidekick",
+    "role": "strategic advisor",
+    "aliases": [
+     "Yung Therapist Sidekick"
+    ]
+   },
+   {
+    "entity": "Outro Health",
+    "role": "advisor",
+    "aliases": [
+     "Outro"
+    ]
+   },
+   {
+    "entity": "iRxReminder",
+    "role": "Chief Medical Officer (2024)",
+    "aliases": []
+   },
+   {
+    "entity": "Osmind",
+    "role": "spouse employed",
+    "aliases": []
+   },
+   {
+    "entity": "RAMHT",
+    "role": "organizer",
+    "aliases": [
+     "Rapid-Acting Mental Health Treatment"
+    ]
+   },
+   {
+    "entity": "SWIFT trial",
+    "role": "site investigator and co-author of its papers (BrainsWay accelerated Deep TMS)",
+    "aliases": [
+     "SWIFT"
+    ]
+   }
+  ],
+  "angermayer": [
+   {
+    "entity": "atai Life Sciences",
+    "role": "co-founder and chairman",
+    "aliases": [
+     "atai",
+     "AtaiBeckley",
+     "Beckley Psytech",
+     "BPL-003",
+     "VLS-01",
+     "EMP-01",
+     "PCN-101",
+     "Perception Neuroscience",
+     "Recognify",
+     "DemeRx"
+    ]
+   },
+   {
+    "entity": "Compass Pathways",
+    "role": "investor",
+    "aliases": [
+     "COMP360",
+     "Compass"
+    ]
+   },
+   {
+    "entity": "Apeiron Investment Group",
+    "role": "founder",
+    "aliases": [
+     "Apeiron"
+    ]
+   }
+  ],
+  "doblin": [
+   {
+    "entity": "MAPS",
+    "role": "founder and president",
+    "aliases": [
+     "Multidisciplinary Association for Psychedelic Studies"
+    ]
+   },
+   {
+    "entity": "Lykos Therapeutics",
+    "role": "founder, former board member",
+    "to": "2024-08-31",
+    "aliases": [
+     "MAPS PBC",
+     "MAPS Public Benefit Corporation",
+     "Resilient Pharmaceuticals",
+     "midomafetamine",
+     "MDMA-assisted therapy"
+    ]
+   }
+  ]
+ },
+ "statements": [
+  {
+   "id": "owen-2592",
+   "forecaster": "owen",
+   "statement_date": "2026-09-20",
+   "quote": "If we had systems to put medically experienced eyes in the home, we’d rely less on hospitals and suffer less tragedy.",
+   "context": "Finding One: conditional claim that in-home medical observation would reduce hospital reliance and tragedy.",
+   "post_title": "Treatment Is the Easy Part: Part V of the Lindsey Clancy Series",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/treatment-is-the-easy-part-part-v",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "we’d",
+   "entities": [
+    "Winnicott Program"
+   ],
+   "finder_note": "Conditional; may read as counterfactual."
+  },
+  {
+   "id": "owen-2594",
+   "forecaster": "owen",
+   "statement_date": "2026-09-20",
+   "quote": "and, pending FDA approval, plan on psychedelic medicines as an option.",
+   "context": "Disclosure about Radial: plans to offer psychedelic medicines once FDA approves.",
+   "post_title": "Treatment Is the Easy Part: Part V of the Lindsey Clancy Series",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/treatment-is-the-easy-part-part-v",
+   "area_guess": "company_market",
+   "horizon_text": "pending FDA approval",
+   "confidence_phrase": "plan on",
+   "entities": [
+    "Radial",
+    "FDA"
+   ],
+   "finder_note": "Own organization (Radial)."
+  },
+  {
+   "id": "owen-2599",
+   "forecaster": "owen",
+   "statement_date": "2026-09-20",
+   "quote": "Health information exchanges, zero-data-retention contracts with AI vendors, ambient scribes (I use mdhub ), and a network that works together by design would avoid many of the pitfalls seen in this case.",
+   "context": "Finding Three: claim that HIEs, AI vendor contracts, scribes and a collaborative network would have avoided pitfalls like those in the Clancy case.",
+   "post_title": "Treatment Is the Easy Part: Part V of the Lindsey Clancy Series",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/treatment-is-the-easy-part-part-v",
+   "area_guess": "practice_adoption",
+   "horizon_text": "none",
+   "confidence_phrase": "would avoid",
+   "entities": [
+    "mdhub",
+    "HIPAA"
+   ],
+   "finder_note": "Largely counterfactual."
+  },
+  {
+   "id": "owen-2601",
+   "forecaster": "owen",
+   "statement_date": "2026-09-20",
+   "quote": "Expect a coda as the facts emerge.",
+   "context": "Owen announces a follow-up coda to the Clancy series.",
+   "post_title": "Treatment Is the Easy Part: Part V of the Lindsey Clancy Series",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/treatment-is-the-easy-part-part-v",
+   "area_guess": "other",
+   "horizon_text": "as the facts emerge",
+   "confidence_phrase": "Expect",
+   "entities": [
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Own newsletter."
+  },
+  {
+   "id": "owen-2603",
+   "forecaster": "owen",
+   "statement_date": "2026-10-04",
+   "quote": "He’ll probably get a book deal.",
+   "context": "Owen on the Clancy trial holdout juror.",
+   "post_title": "The Lindsay Clancy Mistrial, Part VI: Proving the Negative",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "probably",
+   "entities": [
+    "holdout juror"
+   ],
+   "finder_note": "Wry tone but reads as a real expectation."
+  },
+  {
+   "id": "owen-2604",
+   "forecaster": "owen",
+   "statement_date": "2026-10-04",
+   "quote": "I have never practiced forensic psychiatry in the state of Massachusetts, and don’t plan to.",
+   "context": "Owen states he does not plan to practice forensic psychiatry in Massachusetts.",
+   "post_title": "The Lindsay Clancy Mistrial, Part VI: Proving the Negative",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "don’t plan to",
+   "entities": [
+    "Owen Muir"
+   ],
+   "finder_note": "Statement of intent."
+  },
+  {
+   "id": "owen-2605",
+   "forecaster": "owen",
+   "statement_date": "2026-10-04",
+   "quote": "Part 7 picks up here: who actually hires a forensic expert, what a federal jury did with three experts and a brain scan, what Jeff suspects about the holdout juror, and why nobody found not criminally responsible walks out of the courtroom free.",
+   "context": "Owen previews the content of Part VII of the series.",
+   "post_title": "The Lindsay Clancy Mistrial, Part VI: Proving the Negative",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "picks up here",
+   "entities": [
+    "Jeff Rouse",
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Own newsletter."
+  },
+  {
+   "id": "owen-2606",
+   "forecaster": "owen",
+   "statement_date": "2026-10-05",
+   "quote": "There is a motion hearing on November 2 to determine what the judge thinks of this question.",
+   "context": "Scheduled motion hearing on whether the holdout juror nullified; hearing date announced.",
+   "post_title": "The Lindsay Clancy Mistrial Part VII: The Thicket",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part-2ce",
+   "area_guess": "other",
+   "horizon_text": "November 2",
+   "confidence_phrase": "There is a motion hearing on",
+   "entities": [
+    "holdout juror",
+    "Commonwealth v. Clancy"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "owen-2607",
+   "forecaster": "owen",
+   "statement_date": "2026-10-05",
+   "quote": "On November 2, 2026, those people meet again. I might have more to say at the time.",
+   "context": "Owen says the participants reconvene on November 2 and he may write more.",
+   "post_title": "The Lindsay Clancy Mistrial Part VII: The Thicket",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part-2ce",
+   "area_guess": "other",
+   "horizon_text": "November 2, 2026",
+   "confidence_phrase": "might",
+   "entities": [
+    "Commonwealth v. Clancy",
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Own newsletter."
+  },
+  {
+   "id": "owen-2610",
+   "forecaster": "owen",
+   "statement_date": "2026-10-05",
+   "quote": "The Frontier Psychiatrist live event is coming to New York City November 12, 2026.",
+   "context": "Announcement of the RAMHT/Frontier Psychiatrists live event in New York City.",
+   "post_title": "The Lindsay Clancy Mistrial Part VII: The Thicket",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part-2ce",
+   "area_guess": "company_market",
+   "horizon_text": "November 12, 2026",
+   "confidence_phrase": "is coming",
+   "entities": [
+    "RAMHT",
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Own organization (RAMHT, newsletter)."
+  },
+  {
+   "id": "owen-2611",
+   "forecaster": "owen",
+   "statement_date": "2026-10-05",
+   "quote": "Expect rapid-fire conversations and panels, big questions, provocative ideas, and candid conversations about the future of psychiatry and the breakthroughs moving from science into real-world patient care.",
+   "context": "Promotional description of what the RAMHT live event will deliver.",
+   "post_title": "The Lindsay Clancy Mistrial Part VII: The Thicket",
+   "source_url": "https://thefrontierpsychiatrists.substack.com/p/the-lindsay-clancy-mistrial-part-2ce",
+   "area_guess": "company_market",
+   "horizon_text": "November 12, 2026",
+   "confidence_phrase": "Expect",
+   "entities": [
+    "RAMHT",
+    "The Frontier Psychiatrists"
+   ],
+   "finder_note": "Own organization; promotional."
+  },
+  {
+   "id": "owen-2613",
+   "forecaster": "owen",
+   "statement_date": "2021-09-08",
+   "quote": "The power of the NFT space will shake the foundations of finance and healthcare.",
+   "context": "Author predicts NFTs will disrupt finance and healthcare.",
+   "post_title": "The power of the NFT space will shake the foundations of finance and healthcare. Mark my words",
+   "source_url": "https://x.com/ScottMuirMD/status/1435394745702961152",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "will ... Mark my words",
+   "entities": [
+    "NFT"
+   ],
+   "finder_note": "Followed by 'Mark my words'."
+  },
+  {
+   "id": "owen-2615",
+   "forecaster": "owen",
+   "statement_date": "2021-12-18",
+   "quote": "OnlyCritics is my bet",
+   "context": "Reply naming OnlyCritics as his bet for an unstated outcome (likely a future trend or product). Referent unclear.",
+   "post_title": "OnlyCritics is my bet",
+   "source_url": "https://x.com/ScottMuirMD/status/1472106170685042688",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "my bet",
+   "entities": [
+    "OnlyCritics"
+   ],
+   "finder_note": "Possibly a joke; question being answered is not in packet."
+  },
+  {
+   "id": "owen-2616",
+   "forecaster": "owen",
+   "statement_date": "2022-04-06",
+   "quote": "this is a prime area for goodness rewards with data I expect",
+   "context": "Tagging ProofofGoodDAO; expects in-flight medical help to be an area for goodness rewards with data.",
+   "post_title": "@UnitedAirlines\n “is there a doctor on board?”….yes, yes there is.  \n@ProofofGoodDAO\n this is a prime area for goodness ",
+   "source_url": "https://x.com/ScottMuirMD/status/1511679088192212995",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "ProofofGoodDAO",
+    "United Airlines"
+   ],
+   "finder_note": "Quote spans a line break in the post; borderline."
+  },
+  {
+   "id": "owen-2618",
+   "forecaster": "owen",
+   "statement_date": "2022-10-20",
+   "quote": "Bold prediction of the day: this will make a metric ton of money as long as it makes no difference!",
+   "context": "Sarcastic reply: something (unnamed) will make a lot of money as long as it changes nothing.",
+   "post_title": "Bold prediction of the day: this will make a metric ton of money as long as it makes no difference!",
+   "source_url": "https://x.com/ScottMuirMD/status/1583152239467978752",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "Bold prediction",
+   "entities": [],
+   "finder_note": "Wry/cynical; referent not named."
+  },
+  {
+   "id": "owen-2620",
+   "forecaster": "owen",
+   "statement_date": "2023-10-01",
+   "quote": "Republicans will be \"hunting\". Not hunted. In that context, pretty accurate prediction",
+   "context": "Reply correcting a typo in someone else's prediction about Republicans and endorsing it as pretty accurate.",
+   "post_title": "I think there is a typo.  Republicans will be \"hunting\".   Not hunted.  In that context, pretty accurate prediction",
+   "source_url": "https://x.com/ScottMuirMD/status/1708477350944358485",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "will; pretty accurate prediction",
+   "entities": [
+    "Republicans"
+   ],
+   "finder_note": "Endorsed restatement of another's forecast; original not in packet."
+  },
+  {
+   "id": "angermayer-0758",
+   "forecaster": "angermayer",
+   "statement_date": "2018-11-05",
+   "quote": "Senate is safe for Republicans, and House is 50/50",
+   "context": "2018 US midterm prediction: Republicans keep the Senate; House is a coin flip.",
+   "post_title": "My prediction for the midterms: Senate is safe for Republicans, and House is 50/50. If you’d force me to make a predicti",
+   "source_url": "https://x.com/C_Angermayer/status/1059548548423933952",
+   "area_guess": "other",
+   "horizon_text": "midterms",
+   "confidence_phrase": "is safe; 50/50",
+   "entities": [
+    "Republicans",
+    "US Senate",
+    "US House"
+   ],
+   "finder_note": "Compound; the next statement is his forced call on the House."
+  },
+  {
+   "id": "angermayer-0759",
+   "forecaster": "angermayer",
+   "statement_date": "2018-11-05",
+   "quote": "Republicans will actually hold the House by 1 or 2 seats",
+   "context": "Forced call: Republicans retain the House with a margin of 1 or 2 seats in the 2018 midterms.",
+   "post_title": "My prediction for the midterms: Senate is safe for Republicans, and House is 50/50. If you’d force me to make a predicti",
+   "source_url": "https://x.com/C_Angermayer/status/1059548548423933952",
+   "area_guess": "other",
+   "horizon_text": "midterms",
+   "confidence_phrase": "will actually",
+   "entities": [
+    "Republicans",
+    "US House"
+   ],
+   "finder_note": "Numeric call."
+  },
+  {
+   "id": "angermayer-0760",
+   "forecaster": "angermayer",
+   "statement_date": "2021-01-04",
+   "quote": "I expect Bitcoin to be one of the best assets for the next decade",
+   "context": "Expects Bitcoin to be one of the best-performing assets over the next decade; promotes Northern Data bitcoin mining.",
+   "post_title": "With an ever-rising #Bitcoin price – and I expect Bitcoin to be one of the best assets for the next decade - the need fo",
+   "source_url": "https://x.com/C_Angermayer/status/1346143072447569920",
+   "area_guess": "company_market",
+   "horizon_text": "the next decade",
+   "confidence_phrase": "I expect",
+   "entities": [
+    "Bitcoin",
+    "Northern Data AG"
+   ],
+   "finder_note": "Northern Data is a company the author is linked to."
+  },
+  {
+   "id": "angermayer-0762",
+   "forecaster": "angermayer",
+   "statement_date": "2025-04-01",
+   "quote": "my bet on $ATAI is bold, but for me it's very logical and a once in a lifetime opportunity",
+   "context": "States his investment in ATAI is a once-in-a-lifetime opportunity; implies expectation of large future gains.",
+   "post_title": "Always a great pleasure speaking with Jake and \n@PsychedVantage\n. \n\nSome might say my bet on $ATAI is bold, but for me i",
+   "source_url": "https://x.com/C_Angermayer/status/1907042690476147161",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "once in a lifetime opportunity",
+   "entities": [
+    "ATAI",
+    "Jake",
+    "PsychedVantage"
+   ],
+   "finder_note": "Implicit return expectation; own organization (ATAI)."
+  },
+  {
+   "id": "angermayer-0763",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "over the coming years, AI will to a certain extent disrupt its own",
+   "context": "Believes AI will disrupt the software and tech sector over the coming years.",
+   "post_title": "The world is ever changing. Generative AI – especially when paired with Robotics - is the most profound civilizational d",
+   "source_url": "https://x.com/C_Angermayer/status/1927413066280439983",
+   "area_guess": "company_market",
+   "horizon_text": "over the coming years",
+   "confidence_phrase": "I believe ... will to a certain extent",
+   "entities": [
+    "generative AI",
+    "software sector",
+    "tech sector"
+   ],
+   "finder_note": "Quote cut before 'fathers' because of curly quotes in source."
+  },
+  {
+   "id": "angermayer-0764",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "Wealth creation in tech will be harder overall than it had been over the last 10-20 years",
+   "context": "Believes wealth creation in tech will be harder than in the past two decades and more winner-take-all.",
+   "post_title": "The world is ever changing. Generative AI – especially when paired with Robotics - is the most profound civilizational d",
+   "source_url": "https://x.com/C_Angermayer/status/1927413066280439983",
+   "area_guess": "company_market",
+   "horizon_text": "over the coming years",
+   "confidence_phrase": "I believe ... will",
+   "entities": [
+    "tech sector"
+   ],
+   "finder_note": "Compound with winner-takes-all distribution claim."
+  },
+  {
+   "id": "angermayer-0765",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "I also believe humans will practically stop working.",
+   "context": "Predicts humans will practically stop working because of AI and robotics.",
+   "post_title": "The world is ever changing. Generative AI – especially when paired with Robotics - is the most profound civilizational d",
+   "source_url": "https://x.com/C_Angermayer/status/1927413066280439983",
+   "area_guess": "other",
+   "horizon_text": "none",
+   "confidence_phrase": "I also believe ... will",
+   "entities": [],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0766",
+   "forecaster": "angermayer",
+   "statement_date": "2025-05-27",
+   "quote": "I expect an unimaginable productivity boost which will create the biggest economic boom in human industry.",
+   "context": "Expects AI to produce an enormous productivity boost and the biggest economic boom in human history.",
+   "post_title": "The world is ever changing. Generative AI – especially when paired with Robotics - is the most profound civilizational d",
+   "source_url": "https://x.com/C_Angermayer/status/1927413066280439983",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I expect ... will",
+   "entities": [
+    "generative AI",
+    "robotics"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0767",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-04",
+   "quote": "I bet more and more companies will follow.",
+   "context": "Bets more companies will add Bitcoin to their treasuries, following atai Life.",
+   "post_title": "A great read from @PanteraCapital: “THE CASE FOR DIGITAL ASSET TREASURY COMPANIES”\n\nhttps://panteracapital.com/blockchai",
+   "source_url": "https://x.com/C_Angermayer/status/1930293512076943456",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "I bet",
+   "entities": [
+    "Bitcoin",
+    "atai Life",
+    "Pantera Capital"
+   ],
+   "finder_note": "atai is an author-linked company; claim is about other companies."
+  },
+  {
+   "id": "angermayer-0768",
+   "forecaster": "angermayer",
+   "statement_date": "2025-06-04",
+   "quote": "Bitcoin is unstoppable.",
+   "context": "Closing assertion that Bitcoin cannot be stopped; read as a future-oriented claim about Bitcoin's persistence.",
+   "post_title": "A great read from @PanteraCapital: “THE CASE FOR DIGITAL ASSET TREASURY COMPANIES”\n\nhttps://panteracapital.com/blockchai",
+   "source_url": "https://x.com/C_Angermayer/status/1930293512076943456",
+   "area_guess": "company_market",
+   "horizon_text": "none",
+   "confidence_phrase": "unstoppable",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": "Slogan-like; borderline."
+  },
+  {
+   "id": "angermayer-0771",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-14",
+   "quote": "this is a company that will be even more dominant in 5 years than it is today",
+   "context": "Predicts pump.fun will be more dominant in five years.",
+   "post_title": "The @pumpdotfun team is hands down one of the best in all of tech - not just crypto. Flawless execution, hyper-growth & ",
+   "source_url": "https://x.com/C_Angermayer/status/1944791720362639423",
+   "area_guess": "company_market",
+   "horizon_text": "in 5 years",
+   "confidence_phrase": "Mark my words ... will",
+   "entities": [
+    "pump.fun",
+    "PUMP"
+   ],
+   "finder_note": ""
+  },
+  {
+   "id": "angermayer-0772",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-16",
+   "quote": "most serious companies will own Bitcoin",
+   "context": "Predicts that in 2-3 years most serious companies will hold Bitcoin.",
+   "post_title": "There’s a lot of talk right now about Bitcoin treasury companies - (listed) companies whose sole purpose is to accumulat",
+   "source_url": "https://x.com/C_Angermayer/status/1945465518816948591",
+   "area_guess": "company_market",
+   "horizon_text": "2-3 years from now",
+   "confidence_phrase": "Mark my words ... will",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": "Preceded by 'Mark my words: 2-3 years from now, we'll look back'."
+  },
+  {
+   "id": "angermayer-0773",
+   "forecaster": "angermayer",
+   "statement_date": "2025-07-16",
+   "quote": "will look foolish at best",
+   "context": "Companies without Bitcoin in treasury will look foolish, or negligent, in 2-3 years.",
+   "post_title": "There’s a lot of talk right now about Bitcoin treasury companies - (listed) companies whose sole purpose is to accumulat",
+   "source_url": "https://x.com/C_Angermayer/status/1945465518816948591",
+   "area_guess": "company_market",
+   "horizon_text": "2-3 years from now",
+   "confidence_phrase": "will",
+   "entities": [
+    "Bitcoin"
+   ],
+   "finder_note": "Companion to the prior statement; judgmental."
+  }
+ ]
+}

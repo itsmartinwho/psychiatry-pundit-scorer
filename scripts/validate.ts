@@ -52,12 +52,13 @@ function duplicates(ids: string[]): string[] {
 }
 
 /** Raw post text by slug: null when no raw file exists (free or paid). */
-function rawTextReader(root: string): (slug: string) => string | null {
+function rawTextReader(root: string): (slug: string, forecaster?: string) => string | null {
   const memo = new Map<string, string | null>();
-  return (slug) => {
-    if (memo.has(slug)) return memo.get(slug)!;
+  return (slug, forecaster) => {
+    const key = `${forecaster ?? ""}|${slug}`;
+    if (memo.has(key)) return memo.get(key)!;
     let text: string | null = null;
-    for (const rel of rawPostFiles(slug)) {
+    for (const rel of rawPostFiles(slug, forecaster)) {
       const abs = dataFile(root, rel);
       if (!fs.existsSync(abs)) continue;
       const read = readJsonFile(abs);
@@ -66,7 +67,7 @@ function rawTextReader(root: string): (slug: string) => string | null {
       text = typeof post.text === "string" ? post.text : typeof post.body_html === "string" ? post.body_html.replace(/<[^>]+>/g, " ") : "";
       break;
     }
-    memo.set(slug, text);
+    memo.set(key, text);
     return text;
   };
 }
@@ -129,7 +130,7 @@ function referentialRules(ds: Dataset, root: string, freeze: FreezeRelease[], er
     if (s.quote.length > th.quote_max_chars) warn(`${file} [${s.id}]: quote longer than ${th.quote_max_chars} chars`);
     if (s.status === "admitted" && !items.has(s.id)) err(`${file} [${s.id}]: admitted statement has no intake item`);
     if (s.source.post_slug) {
-      const text = rawText(s.source.post_slug);
+      const text = rawText(s.source.post_slug, s.forecaster);
       if (text === null) rawMissing.push(`${file} [${s.id}]: raw post ${s.source.post_slug} not found; quote unchecked`);
       else {
         rawChecked += 1;
@@ -190,7 +191,7 @@ function referentialRules(ds: Dataset, root: string, freeze: FreezeRelease[], er
     }
     if (it.p_origin === "stated" && !it.tags.includes("stated_number")) warn(`${file} [${id}]: stated p without the stated_number tag`);
     if (it.source.post_slug && it.quote !== s?.quote) {
-      const text = rawText(it.source.post_slug);
+      const text = rawText(it.source.post_slug, it.forecaster);
       if (text !== null && !quoteFound(it.quote, text)) err(`${file} [${id}]: quote is not in raw post ${it.source.post_slug}`);
     }
   }

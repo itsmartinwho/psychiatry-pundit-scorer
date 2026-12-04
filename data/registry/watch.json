@@ -1,0 +1,555 @@
+{
+ "checked_at": "2026-12-04",
+ "events": {
+  "E-0001": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22+OR+openfda.substance_name:%22midomafetamine%22+OR+products.active_ingredients.name:%22midomafetamine%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0002": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT03537014?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2020-08-11|complete 2020-08-21|results true",
+    "hash": "a9f2b46efe580d39da135da389e357cb8102ce126f2c9e2910ec9e8d49df39af"
+   }
+  ],
+  "E-0003": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22+OR+openfda.substance_name:%22psilocybin%22+OR+products.active_ingredients.name:%22psilocybin%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0006": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05228457?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2024-02-19|complete 2024-02-19|results true",
+    "hash": "267cdae4b899275ab6ed22abb4ecf6e07c432cf668880167cb377edfc9e9467f"
+   }
+  ],
+  "E-0009": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04077437?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2022-10-30|complete 2022-11-02|results true",
+    "hash": "86abadafc4274535cf482468307724cb87e503518aaf76358d0c77d74a1fbf5e"
+   }
+  ],
+  "E-0010": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05624268?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2025-05-28|complete 2026-04-15|results false",
+    "hash": "6c3ce22c0aecb3b5768c221e84f8a3ccc02bbb983719e628d3f60587c0d4bd82"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05163496?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2023-12-30|complete 2024-06-30|results true",
+    "hash": "451c68333a9777231c2b0d46e1173414d1bba92c0484123a4f142804a5315c99"
+   }
+  ],
+  "E-0019": [
+   {
+    "url": "https://api.fda.gov/device/classification.json?search=product_code:SIG",
+    "kind": "openfda",
+    "status": 200,
+    "total": 1,
+    "newest": "",
+    "hash": "0e392fb2940b38981fa537d718b0280934e342e5f1a050b1663954adec130926"
+   },
+   {
+    "url": "https://api.fda.gov/device/510k.json?search=product_code:(OBP+QCI+QMD+OKP+SIG)+AND+decision_date:%5B2024-01-05+TO+2026-09-13%5D&limit=100",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0020": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05870540?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2025-03-28|complete 2025-07-03|results true",
+    "hash": "a63c4437e418d368326d76feb7dbbcb268d28ca955aa7a8a77b9948a809c1051"
+   }
+  ],
+  "E-0022": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06117306?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "ACTIVE_NOT_RECRUITING|primary 2027-03|complete 2027-03|results false",
+    "hash": "432f08247ebfb76d8a7495b7f07ca5277c52f56238d8409cd7e3b3c737c6ca5d"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07118839?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "RECRUITING|primary 2030-05-01|complete 2030-05-30|results false",
+    "hash": "195d4c994638b48c14af32c02472068af54b0c8360b2343b69b8b5cf4a39d90a"
+   }
+  ],
+  "E-0023": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22+OR+products.active_ingredients.name:%22psilocybin%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   },
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22+OR+products.active_ingredients.name:%22midomafetamine%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0024": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22+OR+products.active_ingredients.name:%22psilocybin%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   },
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22+OR+products.active_ingredients.name:%22midomafetamine%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0035": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06545474?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "RECRUITING|primary 2027-07-31|complete 2027-12-31|results false",
+    "hash": "30960b00d63a2e5bd36d0752400367aaca22e315675c25760a6ed3f3e22e6be5"
+   }
+  ],
+  "E-0038": [
+   {
+    "url": "https://api.fda.gov/device/510k.json?search=applicant:%22GRAYMATTERS%22&limit=20",
+    "kind": "openfda",
+    "status": 200,
+    "total": 1,
+    "newest": "2023-03-17",
+    "hash": "203e5e99f7e31c3ba2be6b0b145a7b1babec11fdd8e02d0d8b6a23d9c18ba349"
+   }
+  ],
+  "E-0042": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06693609?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2025-12-10|complete 2025-12-10|results false",
+    "hash": "a16d17f3e4617250720202f4e9b870027f51fa36d2d221ddf65b8a8a3b19dd52"
+   }
+  ],
+  "E-0045": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04593875?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2024-07-24|complete 2024-07-31|results true",
+    "hash": "2e39e2bb82bfc1248645cea11b8286f3e673005ac1cb913453bf95bdea6fefa4"
+   }
+  ],
+  "E-0047": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22PSILOCYBIN%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0048": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22KETAMINE+HYDROCHLORIDE%22&limit=100",
+    "kind": "openfda",
+    "status": 200,
+    "total": 13,
+    "newest": "20261117",
+    "hash": "8c9b6fa56340f5e2df02fa992f7a2e0e7595bbdd6f1a8d982ed7ef8ec5f0a7a8"
+   }
+  ],
+  "E-0057": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT02155608?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2018-05-30|complete 2018-05-30|results true",
+    "hash": "a14ce6cf031eefb8d59384baba115053331a436369a96ee0f60278213357e363"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05374187?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2026-04-10|complete 2026-04-10|results false",
+    "hash": "1ff85e7062c204968330526ac73404074e44cb92cb391158668fe62df3880776"
+   }
+  ],
+  "E-0058": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0060": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05377177?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "RECRUITING|primary 2029-08-01|complete 2030-07-30|results false",
+    "hash": "6de724785d2a02bea7c5ee63d785b10ce021d2d5b67c6597420deed58617c89c"
+   }
+  ],
+  "E-0063": [
+   {
+    "url": "https://api.fda.gov/device/classification.json?search=definition:%22attention+deficit%22&limit=20",
+    "kind": "openfda",
+    "status": 200,
+    "total": 2,
+    "newest": "",
+    "hash": "e097be8f15954ffa34b35f900139189a288a79af567818b08b0f6d8ad809d1e0"
+   },
+   {
+    "url": "https://api.fda.gov/device/classification.json?search=device_name:%22transcranial+magnetic%22&limit=50",
+    "kind": "openfda",
+    "status": 200,
+    "total": 7,
+    "newest": "",
+    "hash": "e799ac2c27e4d303ad85ac1d135ffedfb8d776b84d65fe518b8c39a3286ae938"
+   },
+   {
+    "url": "https://api.fda.gov/device/510k.json?search=openfda.device_name:%22transcranial+magnetic%22&sort=decision_date:desc&limit=100",
+    "kind": "openfda",
+    "status": 200,
+    "total": 91,
+    "newest": "2026-11-19",
+    "hash": "ccda567dc1d973aeff59b29e1b557499c4a9ee83566523cbf1f03a68c142655d"
+   }
+  ],
+  "E-0065": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06741228?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "ACTIVE_NOT_RECRUITING|primary 2026-07-15|complete 2027-04|results false",
+    "hash": "f9852aaebc5b6b98460f18317ebde1154dd1d34c00b50dcc1f9f2a98d728a670"
+   }
+  ],
+  "E-0066": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0067": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0070": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22CANNABIS%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0071": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22CANNABIS%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0074": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT03537014?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2020-08-11|complete 2020-08-21|results true",
+    "hash": "a9f2b46efe580d39da135da389e357cb8102ce126f2c9e2910ec9e8d49df39af"
+   }
+  ],
+  "E-0076": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22MIDOMAFETAMINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0077": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22MIDOMAFETAMINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0081": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05979844?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2025-11-14|complete 2025-11-14|results true",
+    "hash": "e895ed1fbbcf5b90e4fd566fbe338268982194c4f609cdebe9487f51078890dc"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06117306?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "ACTIVE_NOT_RECRUITING|primary 2027-03|complete 2027-03|results false",
+    "hash": "432f08247ebfb76d8a7495b7f07ca5277c52f56238d8409cd7e3b3c737c6ca5d"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06394284?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "RECRUITING|primary 2027-12-31|complete 2028-12-31|results false",
+    "hash": "79d5ea3383f8a66ab3f4246cf46fd53931557da3227cc2230303e18ce52ebc7a"
+   },
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07118839?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "RECRUITING|primary 2030-05-01|complete 2030-05-30|results false",
+    "hash": "195d4c994638b48c14af32c02472068af54b0c8360b2343b69b8b5cf4a39d90a"
+   }
+  ],
+  "E-0084": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04784143?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "TERMINATED|primary 2024-06-25|complete 2024-06-27|results true",
+    "hash": "df31786f2ec2dd785a17c34de15ec650d959039ecbda840dc6d52827aa45c134"
+   }
+  ],
+  "E-0087": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22MIDOMAFETAMINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   },
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22PSILOCYBIN%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0093": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22IBOGAINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0101": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0105": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebufotenin%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0107": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebufotenin%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0109": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06524830?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2026-07-30|complete 2026-10-16|results false",
+    "hash": "da8c0b16b8f3847ec14cf699223fbb2ea4a89e140460fccb34b9c8a2a5c265ce"
+   }
+  ],
+  "E-0116": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22MIDOMAFETAMINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0117": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22MIDOMAFETAMINE%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   },
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.substance_name:%22PSILOCYBIN%22&limit=5",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0120": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MEBUFOTENIN%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0121": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22LYSERGIDE%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0122": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MIDOMAFETAMINE%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0124": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22PSILOCYBIN%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ],
+  "E-0126": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05624268?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2025-05-28|complete 2026-04-15|results false",
+    "hash": "6c3ce22c0aecb3b5768c221e84f8a3ccc02bbb983719e628d3f60587c0d4bd82"
+   }
+  ],
+  "E-0128": [
+   {
+    "url": "https://api.fda.gov/device/510k.json?search=decision_date:%5B2026-03-24+TO+2026-12-31%5D+AND+product_code:%22OBP%22&limit=100",
+    "kind": "openfda",
+    "status": 200,
+    "total": 6,
+    "newest": "2026-11-19",
+    "hash": "1137c88f7ddd2faff4697e5ecc0e1b8fdd5dbccf2e626a0ff70568775fb12b38"
+   }
+  ],
+  "E-0130": [
+   {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05228457?fields=NCTId,OverallStatus,PrimaryCompletionDate,CompletionDate,HasResults",
+    "kind": "ctgov",
+    "status": 200,
+    "fields": "COMPLETED|primary 2024-02-19|complete 2024-02-19|results true",
+    "hash": "267cdae4b899275ab6ed22abb4ecf6e07c432cf668880167cb377edfc9e9467f"
+   }
+  ],
+  "E-0138": [
+   {
+    "url": "https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:%22MIDOMAFETAMINE%22&limit=3",
+    "kind": "openfda",
+    "status": 404,
+    "total": 0,
+    "newest": "",
+    "hash": "45df2ce32575ddf0d31918f6244e32301eb010f94a2f6c39be8f9bffe42178ff"
+   }
+  ]
+ }
+}

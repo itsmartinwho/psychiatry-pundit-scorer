@@ -1,0 +1,568 @@
+{
+ "packet": "recheck-6-01.json",
+ "cases": [
+  {
+   "event": {
+    "id": "E-0001",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder",
+    "entity": "US Food and Drug Administration (FDA)",
+    "title": "FDA approval of midomafetamine (MDMA-assisted therapy) for PTSD",
+    "proposition": "The FDA approves midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder.",
+    "criterion": "TRUE on the date the FDA approval letter or Drugs@FDA entry (or the sponsor's approval announcement) for midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder is dated, on any review cycle and under any sponsor name. A complete response letter, a positive advisory vote, a filing acceptance, a breakthrough designation or an expanded-access program is not an approval. A label narrower than PTSD (for example a PTSD subgroup or severity band) counts if the claim's indication reasonably includes it and the reading is logged at intake; a label that requires a REMS or a psychological-intervention component counts. Resolution source: Drugs@FDA, with the sponsor's press release as a secondary source. FALSE at the deadline when no such approval appears in Drugs@FDA.",
+    "resolution_source": {
+     "name": "Drugs@FDA; sponsor press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": "phase3_to_approval_psychiatry",
+    "market_ref_id": "M-002",
+    "quantity": null,
+    "readings": [
+     "Approval under any sponsor name (Lykos Therapeutics, MAPS PBC or a successor) counts; the entry is on the asset.",
+     "Eventual approval on any review cycle counts; the first-cycle proposal for the Lykos NDA under review in June 2024 (owen-1072, owen-1090, owen-1137, doblin-0031) is merged into this event.",
+     "'As it stands' (owen-1072) and 'at this stage' (owen-1090) refer to the NDA review cycle pending on the statement date; in the merged event a complete response letter is not an approval and does not by itself resolve the event.",
+     "MDMA-assisted therapy, MDMA-AT and midomafetamine name the same asset.",
+     "'MDMA' and 'get over the line' = FDA approval of the midomafetamine (MDMA-assisted therapy) NDA for PTSD that the post discusses; approval of MDMA for any other indication does not count.",
+     "A label with a REMS or a mandated psychological-intervention component counts as approval."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0001",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22+OR+openfda.substance_name:%22midomafetamine%22+OR+products.active_ingredients.name:%22midomafetamine%22&limit=5",
+      "title": "openFDA Drugs@FDA API query for midomafetamine (response: NOT_FOUND, 'No matches found!')",
+      "publisher": "US Food and Drug Administration (openFDA / Drugs@FDA)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "title": "Novel Drug Approvals for 2026",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-09-11",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://maps.org/2026/08/10/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda/",
+      "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2026-08-10",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://psychedelicalpha.com/news/two-years-after-rejection-resilient-quietly-refiles-mdma-for-ptsd-application/",
+      "title": "Two Years After Rejection, Resilient Quietly Refiles MDMA for PTSD Application",
+      "publisher": "Psychedelic Alpha",
+      "date": "2026-08-12",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Not approved as of 2026-09-13. The Drugs@FDA data (openFDA mirror) return no application for midomafetamine, while the same query returns NDA 211243 for esketamine as a control; FDA's 2026 novel drug approvals list (current to 2026-09-11) has no MDMA, midomafetamine or Rysanso entry. History: the Lykos NDA 215455 received a complete response letter in August 2024, which is not an approval under the criterion. Resilient Pharmaceuticals (successor to MAPS PBC and Lykos) resubmitted the NDA in early August 2026 (MAPS statement 2026-08-10; Psychedelic Alpha 2026-08-12); that review is pending and no approval letter, Drugs@FDA entry or sponsor approval announcement exists.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0003",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "psilocybin (any psilocybin drug product, any sponsor, any indication)",
+    "entity": "US Food and Drug Administration (FDA)",
+    "title": "FDA approval of a psilocybin drug product",
+    "proposition": "The FDA approves a drug product whose active ingredient is psilocybin for any indication.",
+    "criterion": "TRUE on the date of the first FDA approval letter or Drugs@FDA entry (or the sponsor's approval announcement) for a drug product whose active ingredient is psilocybin, for any indication and under any sponsor (COMP360 by Compass Pathways, or another psilocybin product). A complete response letter, a positive advisory vote, a breakthrough therapy designation, a filing acceptance or a state program that permits psilocybin use is not an FDA approval. Approval of a psilocybin analogue (for example a deuterated psilocybin) or of another tryptamine (5-MeO-DMT, DMT) does not count. Resolution source: Drugs@FDA. FALSE at the deadline when no such approval appears in Drugs@FDA.",
+    "resolution_source": {
+     "name": "Drugs@FDA",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": "phase2_to_approval_all",
+    "market_ref_id": "M-004",
+    "quantity": null,
+    "readings": [
+     "The forecaster names no indication or sponsor, so any psilocybin product for any indication counts.",
+     "'behind us' reads as reaching FDA approval after MDMA-assisted therapy; the event resolves on the FDA approval of psilocybin alone, without reference to the MDMA approval date.",
+     "'These substances' (MDMA and psilocybin, with 'psilocybin soon to follow' in the same passage) names the substance, not a sponsor or indication, so any psilocybin NDA approval for a psychiatric indication counts.",
+     "The event is on products whose active ingredient is psilocybin (as COMP360 is), not on analogues or other tryptamines."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0003",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22+OR+openfda.substance_name:%22psilocybin%22+OR+products.active_ingredients.name:%22psilocybin%22&limit=5",
+      "title": "openFDA Drugs@FDA API query for psilocybin (response: NOT_FOUND, 'No matches found!')",
+      "publisher": "US Food and Drug Administration (openFDA / Drugs@FDA)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "title": "Novel Drug Approvals for 2026",
+      "publisher": "US Food and Drug Administration",
+      "date": "2026-09-11",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000059/q22026pressrelease.htm",
+      "title": "Compass Pathways Announces Second Quarter and First Half 2026 Financial Results and Business Highlights (Form 8-K exhibit)",
+      "publisher": "Compass Pathways plc via SEC EDGAR",
+      "date": "2026-08-05",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Granted-NDA-Rolling-Review-Request-and-Awarded-Commissioners-National-Priority-Voucher/default.aspx",
+      "title": "Compass Pathways Announces FDA Granted NDA Rolling Review Request and Awarded Commissioner's National Priority Voucher",
+      "publisher": "Compass Pathways plc",
+      "date": "2026-04-24",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Not approved as of 2026-09-13. Drugs@FDA (openFDA mirror) returns no drug product with psilocybin as active ingredient, and FDA's 2026 novel drug approvals list (current to 2026-09-11) contains no psilocybin product. The most advanced application, Compass Pathways' COMP360 for treatment-resistant depression, is a rolling NDA: the 2026-08-05 Q2 results say final submission is expected in Q4 2026 and launch in H1 2027 if approved. Rolling review, the Commissioner's National Priority Vouchers (Compass, Usona), breakthrough designations, and state or foreign psilocybin programmes are not FDA approvals; deuterated analogues (CYB003/HLP003) are excluded by the criterion.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0004",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "midomafetamine (MDMA-assisted therapy) for PTSD, EU marketing authorisation",
+    "entity": "European Medicines Agency (CHMP) and European Commission",
+    "title": "EU approval of midomafetamine (MDMA-assisted therapy) for PTSD",
+    "proposition": "The European Medicines Agency's CHMP gives a positive opinion, or the European Commission grants a marketing authorisation, for midomafetamine (MDMA-assisted therapy) for post-traumatic stress disorder.",
+    "criterion": "TRUE on the earlier of the date of a CHMP positive opinion recommending marketing authorisation, or the date of the European Commission marketing authorisation decision, for a midomafetamine (MDMA) product for post-traumatic stress disorder, under any sponsor name. A negative opinion, a withdrawal of the application, a PRIME designation, a national compassionate-use scheme or a single-country authorisation is not EU approval. A label narrower than PTSD counts if it names a PTSD population and the reading is logged. Resolution source: the EMA medicines database (EPAR pages), with the European Commission Union Register as the secondary source for the Commission decision date. FALSE at the deadline when neither a CHMP positive opinion nor a Commission authorisation for midomafetamine for PTSD is recorded there.",
+    "resolution_source": {
+     "name": "EMA medicines database (EPAR); European Commission Union Register as a secondary source",
+     "url": "https://www.ema.europa.eu/en/medicines"
+    },
+    "base_rate_class": "phase3_to_approval_psychiatry",
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'approval by the European Medicines Agency' reads as the EU centralised route: a CHMP positive opinion or the Commission decision that follows it, whichever comes first.",
+     "Approval under any sponsor name (MAPS Europe, MAPS PBC, Lykos Therapeutics or a successor) counts; the entry is on the asset."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0004",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+      "title": "Medicines for human use under evaluation (monthly CHMP list, latest September 2026)",
+      "publisher": "European Medicines Agency",
+      "date": "2026-09-09",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.ema.europa.eu/en/documents/report/applications-new-human-medicines-under-evaluation-september-2026_en.xlsx",
+      "title": "Applications for new human medicines under evaluation by the CHMP, September 2026 (spreadsheet)",
+      "publisher": "European Medicines Agency",
+      "date": "2026-09-09",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://ec.europa.eu/health/documents/community-register/html/reg_hum_act.htm",
+      "title": "Union Register of medicinal products for human use: authorised products (active list)",
+      "publisher": "European Commission, DG SANTE",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://maps.org/2026/08/10/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda/",
+      "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2026-08-10",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Not occurred as of 2026-09-13. The September 2026 CHMP list of initial marketing authorisation applications under evaluation (published 2026-09-09) contains no midomafetamine, MDMA or PTSD entry, and the Commission's Union Register of authorised products contains no midomafetamine product (esketamine/Spravato appears, as a control). No EPAR, CHMP opinion or Commission decision exists. The sponsor line (MAPS PBC, Lykos, now Resilient Pharmaceuticals) has publicly pursued only the FDA route, with an NDA resubmission in August 2026. The EMA full-text search page returned HTTP 401 to the fetch, so the monthly under-evaluation list and the Union Register were used as the database checks.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0007",
+    "template": "rule_or_policy",
+    "area": "regulatory",
+    "asset": "DEA per-state physical-location registration requirement for prescribing controlled substances",
+    "entity": "US Drug Enforcement Administration (DEA)",
+    "title": "DEA per-state physical-location registration requirement for controlled-substance prescribing is rescinded",
+    "proposition": "The DEA adopts a final rule that lets a practitioner prescribe controlled substances to patients located in a state outside the states where the practitioner holds a registration at a physical location.",
+    "criterion": "TRUE on the Federal Register publication date of a DEA final rule (or the effective date of an enacted statute that the DEA implements) that permits a practitioner to prescribe controlled substances to patients located in a state where the practitioner holds no DEA registration at a physical location, on a non-emergency basis. A proposed rule, a temporary emergency exception, or the extension of an emergency exception is not adoption. Resolution source: the Federal Register. FALSE at the deadline when no such final rule has been published in the Federal Register.",
+    "resolution_source": {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'the fundamental rules around DEA licensure' read as the per-state physical-office registration requirement the post describes",
+     "'Not going to go down without a drawn out fight' is read as no removal within the undated 24-month window."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0007",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=drug-enforcement-administration&conditions%5Bterm%5D=telemedicine&conditions%5Btype%5D%5B%5D=RULE&order=newest&per_page=40",
+      "title": "Federal Register API: DEA documents of type Rule matching 'telemedicine' (13 documents, newest 2026-06-09; no special-registration final rule)",
+      "publisher": "Office of the Federal Register (federalregister.gov API)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/documents/2025/12/31/2025-24123/fourth-temporary-extension-of-covid-19-telemedicine-flexibilities-for-prescription-of-controlled",
+      "title": "Fourth Temporary Extension of COVID-19 Telemedicine Flexibilities for Prescription of Controlled Medications (90 FR 61301; effective 2026-01-01 through 2026-12-31)",
+      "publisher": "Federal Register (DEA and HHS)",
+      "date": "2025-12-31",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/documents/2025/01/17/2025-01099/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+      "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations (proposed rule)",
+      "publisher": "Federal Register (DEA)",
+      "date": "2025-01-17",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://connectwithcare.org/dea-prescribing-of-controlled-substances/",
+      "title": "DEA Prescribing of Controlled Substances (status tracker: final special registration rule under OMB/OIRA review since 2026-08-25, release expected November 2026)",
+      "publisher": "Alliance for Connected Care",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Not occurred as of 2026-09-13. No DEA final rule published in the Federal Register lets a practitioner prescribe controlled substances to patients in a state where the practitioner holds no registration at a physical location. The Federal Register API (DEA, type Rule, term telemedicine) lists 13 documents, newest 2026-06-09; the only telemedicine rules since 2023 are four temporary extensions of the COVID-19 flexibilities (latest 2025-12-31, in force through 2026-12-31), excluded by the criterion as emergency exceptions, and the January 2025 buprenorphine and VA rules, which do not change per-state registration. The 'Special Registrations for Telemedicine and Limited State Telemedicine Registrations' rule is still a proposed rule (2025-01-17); it entered OIRA review on 2026-08-25 with final action expected in November 2026. No enacted statute found (TREATS Act still a bill).",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0011",
+    "template": "company_event",
+    "area": "company_market",
+    "asset": "BetterHelp (online therapy platform, subsidiary of Teladoc Health)",
+    "entity": "Teladoc Health",
+    "title": "BetterHelp or Teladoc Health ceases operations",
+    "proposition": "BetterHelp or its parent Teladoc Health ceases operations (shuts down, files for bankruptcy or is dissolved).",
+    "criterion": "TRUE on the date of the definitive public announcement (SEC filing, press release or court filing) that BetterHelp ceases operations, or that Teladoc Health files for bankruptcy or is dissolved. A fine, a settlement, a stock decline, a write-down or a sale of BetterHelp as a going concern does not count. Resolution source: SEC EDGAR filings of Teladoc Health, with the company press release or bankruptcy docket as a secondary source. FALSE at the deadline when BetterHelp still operates and Teladoc Health has not filed for bankruptcy or been dissolved.",
+    "resolution_source": {
+     "name": "SEC EDGAR (Teladoc Health filings); company press release or bankruptcy docket as a secondary source",
+     "url": "https://www.sec.gov/edgar/search/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'extinction level event' = BetterHelp ceases operations, or Teladoc Health files for bankruptcy or is dissolved. Fines, settlements, write-downs and stock declines do not count.",
+     "'the company' = BetterHelp and its parent Teladoc Health, per the post context and title ('Will It Destroy Teladoc?'). Either counts: 'A or B' is one event."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0011",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1477449/000147744926000036/tdoc-20260630xexx991.htm",
+      "title": "Exhibit 99.1 to Form 8-K: Teladoc Health Reports Second Quarter 2026 Results",
+      "publisher": "Teladoc Health, Inc. (via SEC EDGAR)",
+      "date": "2026-07-29",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://data.sec.gov/submissions/CIK0001477449.json",
+      "title": "SEC EDGAR filing index for Teladoc Health, Inc. (CIK 0001477449), filings through 2026-09-11",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.healthcaredive.com/news/teladoc-lowers-revenue-guide-betterhelp-insurance-capacity-demand-q2-2026/826604/",
+      "title": "Teladoc lowers revenue outlook amid BetterHelp demand headwinds",
+      "publisher": "Healthcare Dive",
+      "date": "2026-07-30",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "Criterion: a definitive SEC filing, press release or court filing that BetterHelp ceases operations, or that Teladoc Health files for bankruptcy or is dissolved. Checked 2026-09-13: EDGAR shows Teladoc Health (NYSE: TDOC) filing normally through 2026-09-11 (Forms 3, 4 and 144, and the 8-K of 2026-07-29), with no Item 1.03 bankruptcy 8-K, Form 15 or dissolution notice. The Q2 2026 results exhibit reports BetterHelp segment revenue of $212.6M (down 12%) and full-year 2026 BetterHelp guidance of $770-830M, so the platform is operating. Guidance cuts, a securities-law investigation and stock declines do not count. No shutdown or sale of BetterHelp was found in news through 2026-09-13. This states the position as of today only.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0018",
+    "template": "coverage_decision",
+    "area": "payer_policy",
+    "asset": "Medicare NTAP for a psychedelic medicine (a psychedelic-class drug, or a therapy that administers one)",
+    "entity": "Centers for Medicare & Medicaid Services (CMS)",
+    "title": "Medicare new technology add-on payment for a psychedelic medicine",
+    "proposition": "CMS approves a Medicare new technology add-on payment (NTAP) for a psychedelic medicine (a psychedelic-class drug, or a therapy that administers one) in an inpatient prospective payment system final rule.",
+    "criterion": "TRUE on the effective date (1 October of the fiscal year) of the Medicare inpatient prospective payment system (IPPS) final rule, published in the Federal Register by CMS, that approves a new technology add-on payment for a psychedelic-class drug (psilocybin, MDMA, LSD, DMT or a related compound) or for a therapy that administers one. An NTAP application, a proposed rule, a CPT code, an FDA approval, a Medicaid or commercial payer decision, or a payment for ketamine or esketamine does not count. Resolution source: the Federal Register, Medicare IPPS final rule, new technology add-on payment section. FALSE at the deadline when no such NTAP approval has been published.",
+    "resolution_source": {
+     "name": "Federal Register (Medicare IPPS final rule, new technology add-on payment section)",
+     "url": "https://www.federalregister.gov/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'this' = the Medicare new technology add-on payment (NTAP) mechanism that the post describes for SAINT; the event is written on that mechanism, not on any payment model in general.",
+     "'psychedelic medicine' = a psychedelic-class drug (psilocybin, MDMA, LSD, DMT and related compounds) or a therapy that administers one; ketamine and esketamine are not counted.",
+     "'paid for' = approval of the add-on payment in a final rule; an application or a proposed rule is not payment."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0018",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
+      "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates (final rule, CMS-1849-F)",
+      "publisher": "Federal Register (CMS)",
+      "date": "2026-08-04",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/documents/2025/08/04/2025-14681/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
+      "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2026 Rates (final rule)",
+      "publisher": "Federal Register (CMS)",
+      "date": "2025-08-04",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/documents/2024/08/28/2024-17021/medicare-and-medicaid-programs-and-the-childrens-health-insurance-program-hospital-inpatient",
+      "title": "Medicare and Medicaid Programs and the Children's Health Insurance Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year 2025 Rates (final rule)",
+      "publisher": "Federal Register (CMS)",
+      "date": "2024-08-28",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Btype%5D%5B%5D=RULE&conditions%5Bpublication_date%5D%5Bgte%5D=2024-07-01&conditions%5Bterm%5D=psilocybin",
+      "title": "Federal Register API full-text search: CMS rules published since 2024-07-01 containing 'psilocybin' (0 documents)",
+      "publisher": "Federal Register",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=centers-for-medicare-medicaid-services&conditions%5Btype%5D%5B%5D=RULE&conditions%5Bpublication_date%5D%5Bgte%5D=2024-07-01&conditions%5Bterm%5D=psychedelic",
+      "title": "Federal Register API full-text search: CMS rules published since 2024-07-01 containing 'psychedelic' (0 documents)",
+      "publisher": "Federal Register",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/new-medical-services-and-new-technologies",
+      "title": "New Medical Services and New Technologies (new technology add-on payments)",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "title": "Novel Drug Approvals for 2026",
+      "publisher": "U.S. Food and Drug Administration",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "The IPPS final rules for FY2025 (published 2024-08-28), FY2026 (2025-08-04) and FY2027 (2026-08-04, effective 2026-10-01) approve no new technology add-on payment for a psychedelic-class drug or a therapy that administers one. Federal Register full-text searches of CMS rules published since 2024-07-01 for psilocybin, MDMA, midomafetamine, psychedelic, lysergide and COMP360 each return 0 documents. No psychedelic-class drug holds FDA approval as of 2026-09-13 (FDA Novel Drug Approvals 2026 lists none through 2026-09-11), and NTAP requires an FDA-authorized product. The SAINT device NTAP (FY2025) and any ketamine or esketamine payment are excluded by the criterion. Next possible qualifying event: the FY2028 IPPS final rule (about August 2027, effective 2027-10-01). Not occurred as of 2026-09-13.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0021",
+    "template": "company_event",
+    "area": "clinical_trial",
+    "asset": "PCN-101 (arketamine, R-ketamine) clinical program",
+    "entity": "atai Life Sciences (Perception Neuroscience)",
+    "title": "PCN-101 (arketamine) development is discontinued",
+    "proposition": "The sponsor of PCN-101 (arketamine) announces that clinical development of the program is discontinued.",
+    "criterion": "TRUE on the date of the first definitive public statement by the sponsor of PCN-101 (atai Life Sciences, its subsidiary Perception Neuroscience, or a successor owner or licensee of the asset), in a press release, SEC filing or investor presentation, that development of PCN-101 (arketamine, R-ketamine) is discontinued or terminated, or that the program has been removed from the pipeline with no further development planned. A missed endpoint, a pause pending data, a search for a partner, or a deprioritization that keeps the program under evaluation is not discontinuation. Development that continues under a licensee or new owner of the asset is not discontinuation. Resolution source: atai Life Sciences press releases and SEC filings (EDGAR). FALSE at the deadline when no such discontinuation statement has been made.",
+    "resolution_source": {
+     "name": "atai Life Sciences press releases and SEC filings (EDGAR)",
+     "url": "https://www.sec.gov/edgar/search/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": null,
+    "quantity": null,
+    "readings": [
+     "'The arketamine story is over' is read as the sponsor discontinuing the PCN-101 (arketamine) program, the only arketamine program in the post. The forecaster says this is unlikely.",
+     "The event is written on the asset, so it follows PCN-101 through a rename, a partnership or a sale; continued development by a licensee or new owner keeps the event FALSE."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0021",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/2081043/000119312526096926/atai-20251231.htm",
+      "title": "AtaiBeckley Inc. Annual Report on Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "AtaiBeckley Inc. via SEC EDGAR",
+      "date": "2026-03-06",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1840904/000095017025040244/atai-20241231.htm",
+      "title": "ATAI Life Sciences N.V. Annual Report on Form 10-K for the fiscal year ended December 31, 2024",
+      "publisher": "ATAI Life Sciences N.V. via SEC EDGAR",
+      "date": "2025-03-17",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/2081043/000119312526344720/atai-20260630.htm",
+      "title": "AtaiBeckley Inc. Quarterly Report on Form 10-Q for the quarter ended June 30, 2026",
+      "publisher": "AtaiBeckley Inc. via SEC EDGAR",
+      "date": "2026-08-11",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22PCN-101%22+OR+%22arketamine%22&dateRange=custom&startdt=2024-01-01&enddt=2026-09-13",
+      "title": "EDGAR full-text search: \"PCN-101\" OR \"arketamine\", filings 2024-01-01 to 2026-09-13 (15 hits, all reviewed)",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/AtaiBeckley",
+      "title": "AtaiBeckley (lists arketamine (PCN-101) among previous candidates, without a sponsor source)",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "No sponsor statement of discontinuation was found; all 15 EDGAR full-text hits for PCN-101/arketamine since 2024 were reviewed. The FY2024 10-K (2025-03-17) says atai is 'seeking strategic partnership options, for example, with ... Perception Neuroscience' and reports Otsuka's January 2025 notice terminating its Japan arketamine license effective 2025-04-24 (a licensee action, not sponsor discontinuation). The FY2025 10-K (2026-03-06) and Q2 2026 10-Q (2026-08-11) still report direct R&D expenses for PCN-101 and Perception Neuroscience as a 59.2%-owned controlled VIE; PCN-101 is absent from the pipeline text, but no filing or release says development is discontinued or removed with no further development planned. A partner search or deprioritization is not discontinuation under the criterion. Wikipedia's 'previous candidate' label has no sponsor source. Not occurred as of 2026-09-13.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  },
+  {
+   "event": {
+    "id": "E-0024",
+    "template": "drug_approval",
+    "area": "regulatory",
+    "asset": "Psychedelic medicines as a class (MDMA, psilocybin, ibogaine, other psychedelics or entactogens)",
+    "entity": "FDA",
+    "title": "First FDA approval of a psychedelic medicine (class)",
+    "proposition": "The FDA approves at least one psychedelic medicine (class reading) for any indication.",
+    "criterion": "TRUE on the date of the first FDA approval letter or Drugs@FDA entry (the sponsor's approval announcement is the secondary source) for a drug in the psychedelic class: MDMA (midomafetamine), psilocybin, ibogaine, or another compound that its sponsor or the FDA describes as a psychedelic or an entactogen; esketamine and ketamine are excluded. Any indication counts. A complete response letter, a positive advisory vote, a filing acceptance or a breakthrough therapy designation is not an approval. FALSE when no such approval appears in Drugs@FDA by the deadline.",
+    "resolution_source": {
+     "name": "Drugs@FDA; sponsor press release as a secondary source",
+     "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+    },
+    "base_rate_class": null,
+    "market_ref_id": "M-005",
+    "quantity": null,
+    "readings": [
+     "Same class reading as the main event.",
+     "Novel psychedelics reaching clinical care = FDA approval of a psychedelic for a psychiatric indication."
+    ],
+    "created_by": "registry-consolidation",
+    "created_at": "2026-09-13",
+    "version": "1.0.0"
+   },
+   "outcome": {
+    "event_id": "E-0024",
+    "state": "not_occurred",
+    "date": null,
+    "checked_through": "2026-09-13",
+    "realized_value": null,
+    "evidence": [
+     {
+      "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+      "title": "Novel Drug Approvals for 2026 (39 approvals through 2026-09-11; no psychedelic-class drug)",
+      "publisher": "U.S. Food and Drug Administration",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22psilocybin%22+OR+products.active_ingredients.name:%22psilocybin%22",
+      "title": "openFDA Drugs@FDA query: psilocybin (no matches)",
+      "publisher": "U.S. Food and Drug Administration (openFDA)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22midomafetamine%22+OR+products.active_ingredients.name:%22midomafetamine%22",
+      "title": "openFDA Drugs@FDA query: midomafetamine (no matches)",
+      "publisher": "U.S. Food and Drug Administration (openFDA)",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000059/q22026pressrelease.htm",
+      "title": "Compass Pathways Announces Second Quarter and First Half 2026 Financial Results and Business Highlights (Form 8-K exhibit)",
+      "publisher": "COMPASS Pathways plc via SEC EDGAR",
+      "date": "2026-08-05",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://maps.org/2026/08/10/maps-responds-to-report-of-progress-for-mdma-assisted-therapy-for-ptsd-with-fda/",
+      "title": "MAPS Responds to Report of Progress for MDMA-assisted therapy for PTSD with FDA",
+      "publisher": "Multidisciplinary Association for Psychedelic Studies (MAPS)",
+      "date": "2026-08-10",
+      "accessed": "2026-09-13"
+     },
+     {
+      "url": "https://finance.yahoo.com/healthcare/articles/definium-therapeutics-announces-positive-topline-110000715.html",
+      "title": "Definium Therapeutics Announces Positive Topline Results from Phase 3 Voyage Study of DT120 ODT in Generalized Anxiety Disorder",
+      "publisher": "Definium Therapeutics via Business Wire (Yahoo Finance)",
+      "date": "2026-08-12",
+      "accessed": "2026-09-13"
+     }
+    ],
+    "note": "No FDA approval letter or Drugs@FDA entry exists for any psychedelic-class drug as of 2026-09-13 (esketamine and ketamine excluded). openFDA Drugs@FDA returns no match for psilocybin, psilocin, midomafetamine/MDMA, lysergide, ibogaine, mebufotenin or DMT, and FDA Novel Drug Approvals 2026 lists 39 approvals through 2026-09-11, none in the class. Closest programs: COMP360 (psilocybin) NDA in rolling submission, all modules due Q4 2026, launch expected H1 2027 subject to approval (Compass, 2026-08-05); midomafetamine NDA resubmitted August 2026 by Resilient Pharmaceuticals (formerly Lykos), decision pending (MAPS, 2026-08-10); DT120/MM120 (lysergide) has two positive Phase 3 readouts (June and August 2026) and no NDA; BPL-003 is at Phase 2b. CRLs, priority vouchers, rolling review and breakthrough designations are not approvals. Not occurred as of 2026-09-13.",
+    "resolver": "R1",
+    "resolved_at": "2026-09-13",
+    "version": 1
+   }
+  }
+ ]
+}

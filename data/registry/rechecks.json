@@ -394,5 +394,275 @@
   "applied": false,
   "rechecker": "X2",
   "rechecked_at": "2026-09-13"
+ },
+ {
+  "event_id": "E-0001",
+  "challenged": "state",
+  "argument": "Attack: the August 2026 resubmission by Resilient could have been approved since 13 Sep. Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for midomafetamine while esketamine returns NDA 211243 as a control; FDA Novel Drug Approvals 2026 (current to 2026-11-24, 57 approvals) has no MDMA/midomafetamine/Rysanso entry; openFDA NDA/BLA original approvals 1 Nov to 4 Dec list none; FDA press announcements through 2026-12-03 name no PTSD or MDMA approval; web search finds only the August resubmission reports and no acceptance, action date or sponsor approval announcement. A class 2 resubmission filed in August has a goal date around February 2027. No earlier approval exists (CRL August 2024). Recorded state stands as of 2026-12-04.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0003",
+  "challenged": "state",
+  "argument": "Attack: Compass completed the COMP360 NDA on 2026-11-09 under a National Priority Voucher with a 1-2 month review target, so an approval could already exist. Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for psilocybin and psilocin; NDA/BLA original approvals 1 Nov to 4 Dec contain no psilocybin product; FDA Novel Drug Approvals 2026 (current to 2026-11-24) and FDA press announcements through 2026-12-03 have none; Compass's EDGAR index shows its latest 8-K on 2026-11-30 (legal officer appointment), whose release still says launch in H1 2027 'subject to FDA approval'; a 2026-12-03 analyst note still treats approval as pending. Usona's psilocybin filing is unconfirmed and unapproved. Recorded state stands as of 2026-12-04, but a decision is plausible within weeks: recheck soon.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0004",
+  "challenged": "state",
+  "argument": "Attack: an EU filing or CHMP opinion could have appeared since September. Checked today: EMA's downloadable medicines table (generated 2026-12-04 18:00) contains no midomafetamine, MDMA or PTSD-indicated product in any status (esketamine present as control), so no positive or negative opinion, authorisation or withdrawal is recorded; the CHMP lists of initial applications under evaluation for October and November 2026 contain no midomafetamine, MDMA or PTSD entry, so no application is even under review; web search finds no EU marketing authorisation application by Resilient/Lykos/MAPS. A CHMP opinion cannot precede a validated application. Recorded state stands as of 2026-12-04.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0007",
+  "challenged": "state",
+  "argument": "Overturn. DEA published the final rule 'Special Registrations for Telemedicine and Limited State Telemedicine Registrations' on 2026-12-02 (91 FR 77660, doc 2026-24421; effective 2027-01-01). It is permanent, not an emergency extension. A special registrant with one ordinary registration in a home state may prescribe schedule II-V (III-V for the basic tier) by telemedicine to patients in any other state after obtaining a $55 DEA-issued State Telemedicine Registration, which the rule says 'will not require a physical location'; the proposed same-state limit for schedule II was dropped. That meets the criterion as written: prescribing to patients in a state where the practitioner holds no registration at a physical location, true on the FR publication date. Caveat: a per-state DEA registration survives in non-physical form, so the title word 'rescinded' fits less well than the criterion text. No earlier qualifying final rule found (prior rules: temporary extensions, buprenorphine, VA).",
+  "verdict": "overturned",
+  "applied": true,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0011",
+  "challenged": "state",
+  "argument": "Attack: a shutdown, bankruptcy or dissolution could have followed the Q2 guidance cut. Checked today: EDGAR index for Teladoc Health (CIK 1477449, still NYSE: TDOC) shows routine filings through 2026-12-03 (Forms 4 and 144), a 10-Q on 2026-10-29, and 8-Ks on 2026-09-25 (Item 5.02) and 2026-10-28 (Items 2.02, 9.01); no Item 1.03 bankruptcy 8-K, Form 15 or Form 25. The Q3 2026 results exhibit (2026-10-28) reports BetterHelp segment revenue of $206.6M (down 13%) with management describing progress on insurance-covered services, so BetterHelp operates as a segment. Web search finds no sale, wind-down or closure of BetterHelp. Revenue decline alone does not count. Recorded state stands as of 2026-12-04.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0018",
+  "challenged": "state",
+  "argument": "Attack: an NTAP for a psychedelic could sit in an IPPS final rule or correction the resolver missed. Checked today: Federal Register API full-text searches of CMS rules published since 2024-07-01 for psilocybin, psychedelic, midomafetamine, MDMA and lysergide each return 0 documents, covering the FY2025, FY2026 and FY2027 IPPS final rules and anything since. NTAP requires an FDA-authorised product, and openFDA Drugs@FDA (last_updated 2026-12-04) has no psilocybin, midomafetamine, lysergide, ibogaine, mebufotenin or DMT product. The FY2027 rule took effect 2026-10-01 without such a payment; the next rule that could qualify is FY2028 (about August 2027, effective 2027-10-01). Recorded state stands as of 2026-12-04.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0021",
+  "challenged": "state",
+  "argument": "Attack: the sponsor changed hands and may have dropped the asset. Found: Eli Lilly completed its acquisition of AtaiBeckley on 2026-09-11 (8-K Item 2.01), and AtaiBeckley filed Form 15 on 2026-09-21, so the named EDGAR source has gone quiet; the outcome note does not mention this. But no discontinuation statement exists: EDGAR full-text search for 'PCN-101' OR 'arketamine' from 2026-06-01 to 2026-12-04 returns only the 2026-08-11 10-Q (which still lists PCN-101 direct R&D expense and Perception as a 59.2% controlled VIE), covering Lilly's filings too; the merger proxy (DEFM14A, 2026-08-10) does not mention PCN-101 or Perception; Perception Neuroscience's site carries no wind-down notice; web search finds none. Silence and absence from a pipeline are not a definitive statement under the criterion. Recorded state stands; future checks must use Lilly as successor owner.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0024",
+  "challenged": "state",
+  "argument": "Attack: any psychedelic-class approval since September would flip this, and three candidates are close (COMP360 NDA completed 2026-11-09 under a priority voucher; midomafetamine resubmitted August 2026; methylone and Usona psilocybin hold vouchers). Checked today: openFDA Drugs@FDA (last_updated 2026-12-04) returns NOT_FOUND for psilocybin, psilocin, midomafetamine, lysergide, ibogaine, mebufotenin, dimethyltryptamine and methylone; openFDA NDA/BLA original approvals from 1 Nov to 4 Dec (15 entries) contain no psychedelic or entactogen; FDA Novel Drug Approvals 2026 (current to 2026-11-24, 57 approvals) and FDA press announcements through 2026-12-03 have none; Compass's 2026-11-30 release still says 'subject to FDA approval'. Esketamine and ketamine are excluded by the criterion. Recorded state stands as of 2026-12-04; recheck within weeks given the COMP360 review clock.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0025",
+  "challenged": "state",
+  "argument": "Argued a second prosecution exists. Checked DOJ, DEA and HHS-OIG releases through search (justice.gov site search returns 403) and Arnold & Porter digital health digests dated 2026-10-27 and 2026-11-30. Best candidate: DOJ release of 2026-10-02 on Jonathan Decker (W.D. Mich.), convicted of distributing over 2 million stimulant pills on the Done platform. He is an individual prescriber and DOJ calls him the 11th defendant convicted in the Done Global scheme, so it is neither a company or executive case nor a non-Done case. Other candidates fail: Qayum (Texas, in-person pill mill); TelevisitMD, Kimble and Quality Healthcare Services (billing fraud, no controlled-substance counts). No DOJ indictment or complaint against another telehealth or digital health company, or its executives, for platform prescribing found through 2026-12-04. Gap: district-only or sealed matters not indexed by search.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0026",
+  "challenged": "state",
+  "argument": "Argued a PTSD or nightmare indication was added. openFDA Drugs@FDA (updated 2026-12-04) lists 30 prazosin applications: the newest actions are generic ANDA approvals (latest 2024-09-17); NDA 017442's last supplements are labeling (2015-02-27) and manufacturing (2016-01-08); no efficacy supplement on any application. openFDA label set (72 current prazosin labels, newest effective 2026-11-24): every indications section is hypertension only, and a query for PTSD, post-traumatic or nightmares in prazosin indications returns no match. Web search finds no sponsor approval announcement and no new NDA. Use for PTSD nightmares remains off-label.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0028",
+  "challenged": "state",
+  "argument": "Argued a close at or above US$10B was missed. EDGAR XBRL cover-page share counts (CIK 1840904 and 2081043) peak at 370,864,669 (10-Q filed 2026-08-11); they were 155M-168M in 2021-2024, when the price peaked. The largest share count ever times the all-time high close ($19.89, June 2021) gives about $7.4B, so no close can have reached $10B on the named series. EDGAR shows the closing 8-K (items 2.01, 3.01) and Form 25-NSE on 2026-09-11 and Form 15 on 2026-09-21; Lilly's closing release gives $6.75 cash per share plus a CVR, about $2.8B upfront equity value. Shares were cancelled for cash, so there is no successor listing. The all-time-high close rests on the recorded price source and my own recollection of the 2021 IPO range; I did not re-fetch a price series.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0030",
+  "challenged": "state",
+  "argument": "Argued the FDA granted the appeal or approved on existing data. openFDA Drugs@FDA (updated 2026-12-04) holds no midomafetamine application; FDA's 2026 novel approvals page (current as of 2026-11-24) lists none. Psychedelic Alpha (2026-08-12) and DoubleBlind (2026-08-24) on Resilient's August 2026 resubmission report no FDA statement withdrawing the Phase 3 request, no reconsideration or dispute-resolution decision, no acceptance for review and no goal date. Healing Maps (updated 2026-11-19) still reports no FDA decision, and searches for October-December 2026 return nothing later. Resubmitting without a new Phase 3 is the sponsor's choice, not an FDA grant, and acceptance for review would not count in any case. Gap: Resilient publishes nothing and FDA dispute letters are not public.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0033",
+  "challenged": "state",
+  "argument": "Argued a qualifying action was missed. Opened today: Massachusetts Division of Insurance parity exam report on UnitedHealthcare (2026-05-15, exam year 2022), which never mentions pre-payment or post-service review and notes no concerns on retrospective review; Connecticut Insurance Department release (2026-04-22) opening enforcement against UnitedHealthcare and four others, on documentation, network access and reimbursement, not pre-payment review; Delaware release (2025-09-17), same. Economic Liberties' UnitedHealth tracker lists J.B. v. UBH (2026-08-20, level-of-care guidelines), Maryland's suit (False Claims Act, Medicaid payments) and Massachusetts' suit (2026-05-29, upcoding): none pleads parity over pre-payment review. Searches for a provider or class suit over Optum's 2024 pre-payment reviews found only the October 2024 APA letters and Optum's pause. CourtListener returned 403/401 today, so the recorded docket searches were not re-run.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0034",
+  "challenged": "state",
+  "argument": "Argued a bipolar indication was approved. Drugs@FDA for NDA 216158 (opened today) and openFDA (updated 2026-12-04) show two actions: ORIG-1 on 2024-09-26 and SUPPL-5 on 2026-11-25, classed Labeling-Container/Carton Labels; no efficacy supplement. I read the SUPPL-5 label PDF: the only indication is schizophrenia in adults and the word bipolar does not appear. ClinicalTrials.gov lists all four KarXT bipolar mania trials (NCT06951698, NCT06951711, NCT07140913, NCT06929273) as recruiting with no results, updated October-November 2026. Searches found no BMS topline result, filing or approval announcement for bipolar disorder.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0035",
+  "challenged": "state",
+  "argument": "Argued the primary result was reported. ClinicalTrials.gov API for NCT06545474 (last update posted 2026-11-10): status Recruiting, actual start 2024-09-15, primary completion estimated 2027-07-31, no results posted. PubMed queries on the NCT number and on the trial's rTMS-versus-SSRI early-treatment terms return only the protocol (PMID 39985658); Becker-Sadzio's 2025-2026 papers report other trials (EEG-triggered rTMS; theta burst for hallucinations). No investigator topline release found. The recorded registry facts are now stale (the record moved from 'Not yet recruiting' to 'Recruiting' and completion slipped from 2026-12-31 to 2027-07-31), which strengthens not_occurred. The registry still lists antidepressant-naive adults aged 18-65, so the proposition's 'pregnant women' wording remains wrong, as the resolver noted.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0047",
+  "challenged": "state",
+  "argument": "Argued approval landed after the September check. Compass completed its rolling NDA on 2026-11-09 (Psychiatric Times, same date) under a priority voucher with a 1-2 month review target, so an approval by today was plausible. None found: openFDA Drugs@FDA (updated 2026-12-04) has no psilocybin application and no Compass sponsor; FDA's 2026 novel approvals page (current as of 2026-11-24) lists none; on EDGAR, Compass's latest 8-K (2026-11-30) is a legal-officer appointment, followed only by Forms 3 and 4 on 2026-12-02, with no approval 8-K. News searches for early December show no acceptance, goal date or decision. Caveat: an action dated 2026-12-03 or 2026-12-04 might not yet show in EDGAR or Drugs@FDA; given the voucher clock this event should be rechecked soon.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X2",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0067",
+  "challenged": "state",
+  "argument": "Argued that a psilocybin, LSD or MDMA product was approved with retail dispensing. Checked 2026-12-04: openFDA Drugs@FDA (last updated 2026-12-04) returns no product for psilocybin, midomafetamine or lysergide and no Compass, Resilient or Lykos application, while the esketamine control returns NDA 211243; the openFDA label set has none; the REMS@FDA list contains none of these names (Spravato is present). Compass's SEC filings since the NDA was completed on 2026-11-09 show no approval 8-K (the 2026-11-30 8-K is an officer change), and news searches find no FDA action on COMP360 or on the MDMA resubmission of August 2026. No approval exists, so no label or REMS permits retail dispensing. The recorded state stands; the presupposition (at least one approval) is still unmet, as the note says.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0072",
+  "challenged": "state",
+  "argument": "Argued that the DEA registered Craker or a UMass Amherst facility after the September check. Checked 2026-12-04: the Federal Register API for DEA documents naming 'Craker' or 'University of Massachusetts' with marihuana or bulk manufacturer returns nothing after 2020 (latest hits are the 2019 application notices and the 2020 cultivation rule; the 2009 denial stands); the DEA Diversion bulk-manufacturer Notice of Registration list, 2019 through its latest entry of 2026-11-09, has no UMass, Amherst or Craker entry. No registration was issued. Recorded state stands.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0078",
+  "challenged": "state",
+  "argument": "Argued that the FDA approved midomafetamine for PTSD since the 2026-09-14 check. Checked 2026-12-04: openFDA Drugs@FDA (last updated 2026-12-04) has no midomafetamine or MDMA product and no Resilient or Lykos application; the openFDA label set has none; the REMS@FDA list has no midomafetamine REMS. Searches find only the August 2026 resubmission (MAPS 2026-08-10, HCPLive, Psychedelic Alpha), with no action date, approval or second complete response reported since. With no approval there is no labeling or REMS to read, so the event is still unresolved under the criterion, which the registry records as not_occurred with a null date. That stands as of today.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0098",
+  "challenged": "state",
+  "argument": "Argued that the Elumina topline was reported in Q4 2026 as guided. Checked 2026-12-04: ClinicalTrials.gov NCT06524830 is Completed (primary completion 2026-07-30, study completion 2026-10-16, last update posted 2026-10-30) with no results posted; Lilly, owner since 2026-09-11, does not mention VLS-01 or any DMT readout in its Q3 release of 2026-10-29; repeated searches for a VLS-01/Elumina topline, publication or abstract return only the 2026-07-06 last-patient-dosed release and its Q4 2026 guidance. ir.atai.com no longer resolves, so the former sponsor site could not be read. No topline result is public. Recorded state stands; the guided window runs to 2026-12-31, so recheck soon.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0109",
+  "challenged": "state",
+  "argument": "Argued that the sponsor reported the primary endpoint (MADRS change at day 29) as met. Checked 2026-12-04: ClinicalTrials.gov NCT06524830 shows the trial Completed (last update posted 2026-10-30) with no results posting; Lilly's Q3 release of 2026-10-29 names the AtaiBeckley acquisition but no VLS-01 data; searches for a topline release, publication or conference report of the primary endpoint, met or missed, find nothing after the 2026-07-06 last-patient-dosed release. No primary-endpoint result in either direction has been reported, so neither TRUE nor the sponsor-reported-miss branch applies. Recorded state stands as of today.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0111",
+  "challenged": "state",
+  "argument": "Argued that a named body published a first-line psychedelic listing. Checked 2026-12-04: the VA/DoD MDD guideline page still shows the 2022 version (page updated 2025-11-14), whose work group recommended against psilocybin and MDMA outside trials; searches show the VA/DoD PTSD guideline neutral on psychedelics and negative on MDMA; CANMAT's 2023 MDD update and its psychedelics task force keep psilocybin to trials or special access; searches find no 2026 APA practice guideline, NICE guideline or WFSBP guideline listing a psychedelic first-line. The 2026 Monash/NHMRC MDMA guideline and the 2024 EPA paper are not from named bodies and place the treatment after first-line failure. No psychedelic is FDA-approved, which makes a first-line listing implausible. Recorded state stands.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X3",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0124",
+  "challenged": "state",
+  "argument": "Tried to make it true: looked for any FDA-approved psilocybin product whose dispensed prescriptions could reach classic-antidepressant volume. openFDA Drugs@FDA (data updated 2026-12-04) still returns no product with psilocybin as active ingredient, and the NDC directory has none. Compass completed its COMP360 NDA only on 2026-11-09 (Psychiatric Times, HCPLive); no approval is reported as of today and launch is guided to H1 2027. With no approved product, no calendar year through 2025 can show dispensed psilocybin prescriptions, so the ratio is 0 for every published year. Weak point that remains: the IQVIA NPA is a subscription series and nobody read its tables; the zero is an inference from the absence of an approved product, which I judge airtight. Recorded state stands.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0134",
+  "challenged": "state",
+  "argument": "Tried to make it true via Colorado and anything after 2026-09-14. Read the final act text of Colorado HB26-1325 (effective 2026-08-12): the limited regulated natural medicine sales licence may transfer product to a participant 'only for purposes of consumption during a facilitated administration session' at the co-located healing center, and 'administration session' stays under facilitator supervision. So it is a supervised-use sale, excluded by the criterion. Checked later developments: MAPS Q3 2026 legislative wrap-up (2026-10-06) lists only research and trigger laws (Louisiana SB 43, California budget funding); November 2026 ballots carried no psychedelic access measure (Idaho HJR 4 rejected, Oregon local bans, Alaska initiative did not qualify). No federal or state licence to buy for unsupervised use was found as of 2026-12-04. Recorded state stands.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0139",
+  "challenged": "date",
+  "argument": "Attacked the date both ways. Earlier: SEC full-text search of atai filings (June-Dec 2021) for RL-007 with 'interim' returns only the IPO prospectus, 10-Qs and a 2021-11-15 8-K, no data release before November (hit list read, filings not opened); ClinicalTrials.gov NCT04822883 started 2021-04-26, completed 2021-10-28 and has no results posted, so it fixes no earlier date. The 2021-11-01 release (opened via Stock Titan copy, 9:00 AM EDT) is the first sponsor report. Later: the release gives no figures, only that qEEG and ERP in the first 8 patients showed changes consistent with improved cognition; one could argue that is not 'data' and the date is 2021-12-14 (32-patient topline). But the criterion excludes only timing, enrolment and completion announcements, and the release reports a direction of result from trial patients under the title 'interim data'. State is not in doubt on either reading. Recorded date stands; 2021-12-14 is the fallback if interim qualitative data are ruled out.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0142",
+  "challenged": "date",
+  "argument": "Attacked the date and the home-use element. openFDA PMA database (updated 2026-11-23): P250010, ProlivRx System, Neurolief Ltd., received 2025-03-26, decision 2025-12-31, code APPR; approval order statement says 'for use at home or in clinic'. Searching all Neurolief records gives one PMA and two 510(k)s: K203419 (2021-02-16) and K212106 (2021-08-02), both trade name 'Relivion', product code PCC, the migraine stimulator. An earlier date would need those to count as ProlivRx; they are a differently named product on a different regulation, and the criterion asks for an authorization for ProlivRx, so they do not move the date. The FDA accessdata page itself refused automated fetches (HTTP 400); the openFDA export of the same database was read instead, and the SSED snippet gives notice of approval 2025-12-31. Recorded state and date stand.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0143",
+  "challenged": "date",
+  "argument": "Attacked the date and the thin evidence. Opened the Frankfurt notice copy (FinanzNachrichten, published 2026-02-23 19:03): ATAIBECKLEY INC. O.N., B72, US04650F1012, resumed 'from 23.02.2026 18:58 CET'. Opened the Xetra suspension notice of 2026-01-05 (until further notice). Searched for an earlier resumption on Xetra, Tradegate, gettex, Stuttgart or Lang & Schwarz and for an AtaiBeckley statement: none found; the adjacent notice IDs hold no Xetra resumption for this ISIN. A wallstreet-online thread shows holders still unable to trade on 2026-02-06 and one user reporting shares tradable at Trade Republic only from 2026-03-04, which argues against an earlier date, not for one. Remaining weakness: no issuer release and no Deutsche Boerse original, only a venue notice via an aggregator, which the criterion accepts as a secondary source. Recorded state and date stand.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0146",
+  "challenged": "date",
+  "argument": "Attacked the match, an earlier paper, and the date. PubMed PMID 42957088 (MEDLINE, RCT): Brain Stimul 19(6):103247, 12-month durability of accelerated iTBS vs standard H1-coil deep TMS, 65 of 89 parent-trial completers, BrainsWay authors; this matches BrainsWay's SWIFT durability release of 2026-06-09. Earlier papers from the same trial (PMIDs 41672280, 41781301, 42628575; Feb, Mar, Aug 2026) report week-6 or suicidality outcomes, not 12-month data. Date: PubMed Epub, Europe PMC and OpenAlex all give 2026-10-30. Two hints of 2026-10-29: the PubMed record was created 2026-10-29 20:33 (NLM time) and Crossref lists the version-of-record licence start as 2026-10-29. The publisher page refused fetches (HTTP 403), so its 'available online' date was not read. The criterion names PubMed as the source, so the recorded date stands; a one-day earlier publisher date cannot be excluded.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "X4",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0050",
+  "challenged": "criterion",
+  "argument": "Adjudicated the escalation on BCBS Federal Employee Program policy 2.01.50 (effective 2026-01-01; versions back to 2021 read). Its policy statement makes TMS including theta burst medically necessary for major depression. The only mention of accelerated delivery is one descriptive line in the Policy Guidelines, there since the version effective 2022-01-01: theta burst \"may be administered using an accelerated protocol\", with SAINT as an example. No sentence lists an accelerated protocol as covered or medically necessary, the policy carries no codes, and its footer says medical necessity is no representation that the plan pays. Blues plans with the identical line split: Louisiana (00121, eff. 2026-03-01) holds multiple sessions per day investigational, Mississippi lists the SAINT codes as covered. No evidence FEP pays; the Clinical TMS Society coverage notice of April 2026 names Premera, Highmark and Evernorth, not FEP. Clause (a) asks for a policy that lists an accelerated protocol as covered or medically necessary; a description of how a covered modality may be given is not that. Recorded state stands.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "J1",
+  "rechecked_at": "2026-12-04"
+ },
+ {
+  "event_id": "E-0082",
+  "challenged": "evidence",
+  "argument": "Adjudicated the escalation on the 2021 MAPS posts. Expanded Access: FDA let it proceed on 2019-12-20 (release 2020-01-17) but required a doctorate-level therapist in each pair, against the MAPS proposal of 2019-12-20 that the lead facilitator need only be licensed for psychotherapy. Therapist study MT2: appeal granted (post 2021-04-16), hold lifted 2021-05-11; the post says investigators \"should not be required to have a doctoral level degree\", stated for MT2 only, and the 2021-05-12 release calls wider use a precedent for future studies. MAPS repeated the Expanded Access doctorate rule in Research News Spring and Autumn 2020; Doblin on 2021-03-15 listed therapist credentialing as still ahead; an Expanded Access site described the rule as in force in July 2022. No MAPS statement was found that the rule was lifted or that all three proposals were accepted. The criterion needs MAPS to report all three accepted; the credential proposal was accepted for one study and refused for Expanded Access. Recorded state stands. The earlier note should also cite the 2021-04-16 post.",
+  "verdict": "upheld",
+  "applied": false,
+  "rechecker": "J1",
+  "rechecked_at": "2026-12-04"
  }
 ]

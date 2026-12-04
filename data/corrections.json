@@ -22,5 +22,21 @@
   "reason": "With fewer than ten dated claims resolved per person, the rules 1.0 headline could not show a score before 2027. The 24-month window was already a fixed, pre-registered rule and the pooled score was already published as a sensitivity variant; making it the headline shows a score that the data supports while keeping the dated-only number in view.",
   "version_from": "1.0.2",
   "version_to": "1.1.0"
+ },
+ {
+  "date": "2026-12-04",
+  "scope": "December 2026 data round: new statements, outcomes and the as-of date",
+  "change": "Scores are now as of 2026-12-04. 738 statements were added (Muir 120, Angermayer 578, Doblin 40) from Substack, LinkedIn and X; 32 became scored items (Muir 3, Angermayer 22, Doblin 7) and 6 are void. Nine events joined the registry (E-0138 to E-0146). 13 events were resolved or re-resolved and 30 score-moving outcomes were rechecked: 29 upheld, 1 overturned (E-0007, no score changes). Headline Brier: Muir 0.201 to 0.229, Angermayer 0.520 to 0.374, Doblin 0.361 to 0.354.",
+  "reason": "First data round after release 1. Rules stay at 1.1.0. From this round a decision model chooses which posts and statements get the full reading, with a 20 percent audit sample and a screener behind it (H14, L12).",
+  "version_from": "1.1.2",
+  "version_to": "1.2.0"
+ },
+ {
+  "date": "2026-12-04",
+  "scope": "Prospective tag set by one rule; two escalated outcomes ruled on",
+  "change": "A script now sets the prospective tag from the dates for every item: 80 items carry it, 71 of them from release 1, where the check date fell after the coding date and the event had not yet happened. No other field of a release-1 item, statement or event entry changed. The two outcomes the recheck escalated (E-0050, E-0082) were checked against the primary documents and upheld. One round item (owen-2556) was withdrawn: the forecaster was an investigator on the trial it concerns.",
+  "reason": "Release 1 had tagged every item retrospective by hand, which understated the share coded before the outcome was public. An escalation is a question, not a result, so each one gets a ruling before the snapshot is published.",
+  "version_from": "1.2.0",
+  "version_to": "1.2.1"
  }
 ]
